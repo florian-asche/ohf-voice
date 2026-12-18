@@ -11,6 +11,9 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).
 - The overview of topics is in the README on `proposals`. `main` shows no epics, topics or goals.
 
+## Suggestions by florian-asche
+- A new suggestion or issue by florian-asche is also listed in `docs/improvements/florian-asche.md` on `proposals`.
+
 ## Ideas
 - When Claude has an idea (an improvement, a design proposal), it is recorded as a GitHub issue in this repository (`florian-asche/ohf-voice`), not only mentioned in chat.
 - It is also listed in [docs/improvements/suggestions.md](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/suggestions.md) with the issue link and "Claude" as the source of the idea.
