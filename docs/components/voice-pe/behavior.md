@@ -9,12 +9,69 @@ Reference satellite: ESP32-S3 with an XMOS audio processor.
 | Pre-release | 26.12.0 (2026-12-18) |
 | Alternative firmware | [OHF-Voice/voice-pe-alt-firmware](https://github.com/OHF-Voice/voice-pe-alt-firmware) (experimental) |
 
-## Behavior
+Described here: the default branch of the firmware.
 
-- Audio from the XMOS chip in two channels; the second has no automatic gain and is raised before sending.
-- Wake words on the device: Okay Nabu, Hey Jarvis, Hey Mycroft; plus "stop" (internal) and a VAD model. Sensitivity has three steps.
-- Wake word detected: if a timer rings, it is stopped; if a run or announcement is active, it is stopped; otherwise a run starts.
-- Standard: optional wake sound, then streaming after 300 ms.
-- With wake word verification (firmware 26.12.0): no wake sound, 1.5 s pre-roll is sent, the ring shows "waiting for command"; the detector runs more sensitive.
-- `duplicate_wake_up_detected` and `stt-no-text-recognized` show no error.
-- A mute switch disables listening; the software mute also blocks a detection.
+## Connections
+
+| With | How |
+|---|---|
+| Home Assistant | ESPHome API: voice assistant, media player, switches, events |
+| Music Assistant | Sendspin player on the device |
+
+## Inside
+
+```mermaid
+flowchart LR
+  MIC[Microphones] --> X["XMOS (voice kit)<br/>echo, noise, gain"]
+  X -->|channel 0| VA[voice_assistant]
+  X -->|channel 1, raised| VA
+  X --> WW[micro_wake_word]
+  WW --> VA
+  VA <--> HA[Home Assistant]
+  VA --> MP["Media player:<br/>announcements, music"]
+  MP --> SPK[Speaker / jack]
+  VA --> LED[LED ring]
+```
+
+- The XMOS chip has its own firmware (1.3.1), which the ESP32 updates.
+- The media player mixes music and announcements; music is lowered by 20 dB during interactions.
+
+## Wake words
+
+- Okay Nabu, Hey Jarvis, Hey Mycroft; "stop" (internal) and a voice activity model.
+- **Sensitivity** has three steps. While Home Assistant verifies wake words the cutoffs are lowered (to 0.30–0.50), except while a timer rings.
+- "stop" is only enabled while a timer rings or a reply plays longer than about a second.
+
+## What happens on a wake word
+
+```mermaid
+flowchart TD
+  W[Wake word] --> M{Muted?}
+  M -->|yes| N[Nothing]
+  M -->|no| T{Timer ringing?}
+  T -->|yes| T1[Stop timer]
+  T -->|no| R{Run active?}
+  R -->|yes| R1[Stop run]
+  R -->|no| A{Announcement playing?}
+  A -->|yes| A1[Stop it]
+  A -->|no| S["Start run<br/>(wake sound, unless verification)"]
+```
+
+## Center button
+
+| Press | Effect |
+|---|---|
+| Single | stops in this order: timer, run, announcement, music (pause); otherwise starts a run |
+| Double, triple, long | plays a sound and sends an event to Home Assistant for automations |
+| 10 s and more | factory reset with warning |
+
+**Dial:** volume. With the button held: LED color, or the group volume while Sendspin plays.
+**Mute:** a hardware switch overrides the Home Assistant switch.
+
+## LED phases
+
+idle → waiting for command → listening → thinking → replying; also not ready (no Home Assistant), error, muted, timer.
+
+## Timers
+
+Ringing repeats the sound and stops after 15 minutes at the latest.
