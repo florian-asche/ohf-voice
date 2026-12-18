@@ -46,7 +46,7 @@ sequenceDiagram
   end
 ```
 
-Cancelling a running timer already works. Synchronizing after a reconnect is not part of this. The issue text goes further than that, see the [draft for a new text](drafts/backlog-138.md).
+Cancelling a running timer already works. Synchronizing after a reconnect is not part of this.
 
 **Already there:**
 
