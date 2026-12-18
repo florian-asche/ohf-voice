@@ -5,7 +5,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Branches
 - `main`: current state only. `proposals`: target state (everything that does not exist yet). `design/future-architecture`: overall design.
 - Changes reach each of them by pull request. When `main` changes, merge it into `proposals`.
-- A new or removed epic is also updated in the table of the README on `main`.
+- A new, changed or removed epic or topic is also updated in the overview of the README on `main` (topics in plain words, no issue numbers, with state).
 
 ## Ideas
 - When Claude has an idea (an improvement, a design proposal), it is recorded as a GitHub issue in this repository (`florian-asche/ohf-voice`), not only mentioned in chat.
