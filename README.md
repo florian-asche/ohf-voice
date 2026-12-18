@@ -12,6 +12,7 @@ This is a private documentation project, not an official Open Home Foundation re
 
 - [Applications and their connections](docs/architecture/connections.md): who talks to whom, over which protocol and port.
 - [Flows](docs/architecture/flows.md): what happens step by step, from the wake word to the answer.
+- [Improvements](docs/improvements/README.md): table of open improvement issues, and what they change compared to today.
 
 ## Applications
 
