@@ -1,8 +1,8 @@
-# ohf-voice
+# ohf-voice: target state
+
+> **You are on the branch `proposals`.** It describes how Home Assistant Voice **should** work. Nothing under [Improvements](docs/improvements/README.md) exists unless its status says so. The current state is on [`main`](https://github.com/florian-asche/ohf-voice/tree/main).
 
 Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.
-
-`main` describes the **current state**. The design of a future architecture happens on the branch `design/future-architecture`, see [TODO.md](TODO.md).
 
 **Snapshot: 2026-12-19.** Written from the documentation and the default branches of the upstream repositories ([sources](docs/sources.md)). Nothing here was verified on hardware.
 
