@@ -5,11 +5,11 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Branches
 - `main`: current state only. `proposals`: target state (everything that does not exist yet). `design/future-architecture`: overall design.
 - Changes reach each of them by pull request. When `main` changes, merge it into `proposals`.
-- A new or removed epic is also updated in the table of the README on `main`.
+- `main` shows no epics, topics or goals, only the links to the other branches.
 
 ## Improvement topics
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).
-- The overview of topics is in the README on `proposals`. `main` shows no topics and nothing about what is wanted beyond the epic table.
+- The overview of topics is in the README on `proposals`. `main` shows no epics, topics or goals.
 
 ## Ideas
 - When Claude has an idea (an improvement, a design proposal), it is recorded as a GitHub issue in this repository (`florian-asche/ohf-voice`), not only mentioned in chat.
