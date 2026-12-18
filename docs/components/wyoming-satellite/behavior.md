@@ -1,0 +1,13 @@
+# Wyoming Satellite
+
+Earlier Linux satellite; the repository is archived.
+
+| | |
+|---|---|
+| Repository | [rhasspy/wyoming-satellite](https://github.com/rhasspy/wyoming-satellite) (archived) |
+| Latest release | v1.4.1 (2025-02-10) |
+
+## Behavior
+
+- Linux program that exposed microphone and speaker to Home Assistant over Wyoming, with optional local wake word.
+- Its successor on Linux is [LVA](../linux-voice-assistant/behavior.md), which uses the ESPHome protocol.
