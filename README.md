@@ -2,7 +2,7 @@
 
 Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.
 
-`main` describes the **current state**. What should change is on [its own branch](#-where-it-should-go).
+`main` describes the **current state**. What should change is on the branch [`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals).
 
 **Snapshot: 2026-12-19.** Written from the documentation and the default branches of the upstream repositories ([sources](docs/sources.md)). Nothing here was verified on hardware.
 
@@ -22,21 +22,6 @@ flowchart LR
   P --> D["design/future-architecture<br/>the big picture"]
 ```
 
-## 🎯 Where it should go
-
-Everything that does not exist yet lives on [`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals). Start with the [overview of all improvements](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/README.md) or the [suggestions](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/suggestions.md).
-
-| Epic | Goal | Backlog issues | Read more |
-|---|---|---|---|
-| ⏱️ Timers | Timers visible and controllable in Home Assistant | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137), [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/timers.md) |
-| 🗣️ Wake word and transcripts | Fewer false and missed wakes, custom wake words | [#87](https://github.com/OHF-Voice/backlog-issues/issues/87), [#113](https://github.com/OHF-Voice/backlog-issues/issues/113), [#124](https://github.com/OHF-Voice/backlog-issues/issues/124), [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/wake-word.md) |
-| 🧑 Voice ID | Voice knows who is speaking | [#128](https://github.com/OHF-Voice/backlog-issues/issues/128), [#129](https://github.com/OHF-Voice/backlog-issues/issues/129), [#130](https://github.com/OHF-Voice/backlog-issues/issues/130), [#131](https://github.com/OHF-Voice/backlog-issues/issues/131) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/voice-id.md) |
-| 💬 Conversation | Follow-ups and better local understanding | [#2](https://github.com/OHF-Voice/backlog-issues/issues/2), [#11](https://github.com/OHF-Voice/backlog-issues/issues/11), [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92), [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/conversation.md) |
-| 🏗️ Architecture and media | Voice in an app, media separate from the satellite | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84), [#132](https://github.com/OHF-Voice/backlog-issues/issues/132), [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/architecture.md) |
-| 🎚️ Audio and speech-to-text | Better captured audio and recognition | [#86](https://github.com/OHF-Voice/backlog-issues/issues/86), [#88](https://github.com/OHF-Voice/backlog-issues/issues/88), [#145](https://github.com/OHF-Voice/backlog-issues/issues/145) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/audio.md) |
-| 📡 Audio transport | Decide how answer audio reaches the satellite | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/suggestions.md#streaming-answer-audio) |
-| 🔧 Device setup | A satellite that sets itself up well | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) | [today → proposed](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/suggestions.md#automatic-device-setup) |
-
 ## Start here
 
 | I want to know… | Page |
@@ -44,7 +29,7 @@ Everything that does not exist yet lives on [`proposals`](https://github.com/flo
 | who talks to whom, over which protocol and port | [Applications and their connections](docs/architecture/connections.md) |
 | what happens from the wake word to the answer | [Flows](docs/architecture/flows.md) |
 | how one application works | [Applications](#applications) below |
-| what should change | [Where it should go](#-where-it-should-go) |
+| what should change | [Branch `proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals) |
 
 ## Applications
 
