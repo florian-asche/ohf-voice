@@ -12,13 +12,21 @@
 
 **Proposed:** speech-to-text sends partial text while the user speaks, and the wake phrase in it confirms the detection.
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
 ```mermaid
 flowchart LR
   S[Satellite] --> HA[Assist pipeline]
-  HA --> STT[Speech-to-text]
+  HA --> STT["Speech-to-text with partial text"]
   STT -. "partial: okay" .-> HA
   STT -. "partial: okay nabu (confirmed)" .-> HA
   STT -. "partial: okay nabu turn on" .-> HA
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class S,HA now
+  class STT wip
 ```
 
 | Step | Issue | State |

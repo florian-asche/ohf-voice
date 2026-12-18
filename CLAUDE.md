@@ -8,6 +8,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - `main` shows no epics, topics or goals, only the links to the other branches.
 
 ## Improvement topics
+- Every topic has a diagram: what exists today neutral, new parts colored by state (🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).
 - The overview of topics is in the README on `proposals`. `main` shows no epics, topics or goals.
 

@@ -6,6 +6,20 @@
 |---|---|
 | "stop", echo and gain problems | Fixes in XMOS and ESPHome |
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
+```mermaid
+flowchart LR
+  MIC["Microphones"]:::now --> X["XMOS: echo and gain"]:::now --> E["ESPHome"]:::now
+  F1["Echo cancellation follows volume"]:::wip -.-> X
+  F2["Gain no longer gets stuck"]:::wip -.-> X
+  F3["Ignore own stop in playback"]:::wip -.-> E
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+```
+
 ## Details
 
 | Problem | Fix | State |

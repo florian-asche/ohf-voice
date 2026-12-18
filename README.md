@@ -39,7 +39,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 | [📡 Audio transport](#epic-transport) | Decide how answer audio reaches the satellite | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
 | [🔧 Device setup](#epic-setup) | A satellite that sets itself up well | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
 
-🟡 in progress · 🔵 filed as issue · ⚪ idea
+🟡 in progress · 🔵 filed as issue · 🟣 idea
 
 <a name="epic-timers"></a>
 
@@ -49,7 +49,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 |:-:|---|---|---|
 | 🟡 | **[Timers on dashboards](docs/improvements/timers/on-dashboards.md)** | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app |
 | 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped |
-| ⚪ | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | Voice PE forgets its timers | Loads them at start and rings again, like LVA |
+| 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | Voice PE forgets its timers | Loads them at start and rings again, like LVA |
 
 <a name="epic-wake-word"></a>
 
@@ -109,7 +109,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 | | Topic | Today | Wanted |
 |:-:|---|---|---|
 | 🟡 | **[Reachable answer audio](docs/improvements/transport/reachable-answer-audio.md)** | Satellite may get an unreachable URL and stays silent | The internal URL is preferred |
-| ⚪ | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection |
+| 🟣 | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection |
 
 <a name="epic-setup"></a>
 
@@ -118,7 +118,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 | | Topic | Today | Wanted |
 |:-:|---|---|---|
 | 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience |
-| ⚪ | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more |
+| 🟣 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more |
 
 ## Start here
 
