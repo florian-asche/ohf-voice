@@ -8,12 +8,43 @@ Documentation of **Home Assistant Voice**: the applications, how they are connec
 
 This is a private documentation project, not an official Open Home Foundation repository.
 
+## Three branches, three questions
+
+| Branch | Question | Contains | State |
+|---|---|---|---|
+| **[`main`](https://github.com/florian-asche/ohf-voice/tree/main)** | How does it work **today**? | Applications, connections, flows | maintained |
+| **[`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals)** (you are here) | How **should** it work? | Improvement issues, suggestions, today vs. proposed | maintained |
+| **[`design/future-architecture`](https://github.com/florian-asche/ohf-voice/tree/design/future-architecture)** | What does the **architecture of the future** look like? | Overall design | not started |
+
+```mermaid
+flowchart LR
+  M["main<br/>today"] --> P["proposals<br/>target state, step by step"]
+  P --> D["design/future-architecture<br/>the big picture"]
+```
+
+## 🎯 Where it should go
+
+Everything that does not exist yet is on this branch. Start with the [overview of all improvements](docs/improvements/README.md) or the [suggestions](docs/improvements/suggestions.md).
+
+| Epic | Goal | Backlog issues | Read more |
+|---|---|---|---|
+| ⏱️ Timers | Timers visible and controllable in Home Assistant | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137), [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) | [today → proposed](docs/improvements/timers.md) |
+| 🗣️ Wake word and transcripts | Fewer false and missed wakes, custom wake words | [#87](https://github.com/OHF-Voice/backlog-issues/issues/87), [#113](https://github.com/OHF-Voice/backlog-issues/issues/113), [#124](https://github.com/OHF-Voice/backlog-issues/issues/124), [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) | [today → proposed](docs/improvements/wake-word.md) |
+| 🧑 Voice ID | Voice knows who is speaking | [#128](https://github.com/OHF-Voice/backlog-issues/issues/128), [#129](https://github.com/OHF-Voice/backlog-issues/issues/129), [#130](https://github.com/OHF-Voice/backlog-issues/issues/130), [#131](https://github.com/OHF-Voice/backlog-issues/issues/131) | [today → proposed](docs/improvements/voice-id.md) |
+| 💬 Conversation | Follow-ups and better local understanding | [#2](https://github.com/OHF-Voice/backlog-issues/issues/2), [#11](https://github.com/OHF-Voice/backlog-issues/issues/11), [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92), [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) | [today → proposed](docs/improvements/conversation.md) |
+| 🏗️ Architecture and media | Voice in an app, media separate from the satellite | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84), [#132](https://github.com/OHF-Voice/backlog-issues/issues/132), [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) | [today → proposed](docs/improvements/architecture.md) |
+| 🎚️ Audio and speech-to-text | Better captured audio and recognition | [#86](https://github.com/OHF-Voice/backlog-issues/issues/86), [#88](https://github.com/OHF-Voice/backlog-issues/issues/88), [#145](https://github.com/OHF-Voice/backlog-issues/issues/145) | [today → proposed](docs/improvements/audio.md) |
+| 📡 Audio transport | Decide how answer audio reaches the satellite | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) | [today → proposed](docs/improvements/suggestions.md#streaming-answer-audio) |
+| 🔧 Device setup | A satellite that sets itself up well | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) | [today → proposed](docs/improvements/suggestions.md#automatic-device-setup) |
+
 ## Start here
 
-- [Applications and their connections](docs/architecture/connections.md): who talks to whom, over which protocol and port.
-- [Flows](docs/architecture/flows.md): what happens step by step, from the wake word to the answer.
-- [Improvements](docs/improvements/README.md): table of open improvement issues, and what they change compared to today.
-- [Suggestions](docs/improvements/suggestions.md): further ideas and who had them.
+| I want to know… | Page |
+|---|---|
+| who talks to whom, over which protocol and port | [Applications and their connections](docs/architecture/connections.md) |
+| what happens from the wake word to the answer | [Flows](docs/architecture/flows.md) |
+| how one application works | [Applications](#applications) below |
+| what should change | [Where it should go](#-where-it-should-go) |
 
 ## Applications
 
