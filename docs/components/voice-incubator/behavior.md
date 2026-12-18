@@ -13,41 +13,53 @@ Experimental app that recognizes and answers voice commands itself. Not supporte
 | With | How | Data |
 |---|---|---|
 | [Incubator satellites](../voice-incubator-firmware/behavior.md) | app connects to port 6055, found by mDNS | wake word models out; call audio in; playback and events out |
-| Home Assistant | websocket API | names, scripts, scenes, actions, STT/TTS engines, conversation agent |
-| [Integration](../voice-incubator-integration/behavior.md) | app subscribes through the websocket API | requests for intents, streamed conversation and TTS |
+| Home Assistant | one long-lived websocket | names, scripts, scenes, actions, STT/TTS engines, conversation agent |
+| [Integration](../voice-incubator-integration/behavior.md) | app subscribes through that websocket | requests from automations, streamed conversation and TTS, timers |
 | Other satellites, via Home Assistant | Wyoming, port 10800 | STT, TTS, conversation agent |
 | Browser | web UI through ingress | commands, names, people, wake words, sessions |
 
-## Inside: one call
+## Inside
 
 ```mermaid
-sequenceDiagram
-  participant S as Satellite
-  participant A as App
-  participant HA as Home Assistant
-  S->>A: call start, 1.5 s pre-roll, audio
-  A->>A: verify wake word
-  A-->>S: listening
-  A->>A: detect end, identify speaker, recognize
-  A-->>S: processing, recognized
-  A->>HA: script, scene or action
-  A-->>S: spoken answer
-  A->>S: hang up (or listen again)
+flowchart TD
+  D[Discovery] --> SRV["Server:<br/>one call per satellite"]
+  SRV --> ARB[Arbitration]
+  ARB --> WAKE[Wake word check]
+  WAKE --> END[Endpointing]
+  WAKE --> SPK[Speaker identification]
+  END --> ENG[Command recognition]
+  ENG -->|match| ACT[Action]
+  ENG -->|no match| FB["Skills, meaning, GLiNER,<br/>conversation agent"]
+  FB --> ACT
+  ACT --> TTS[Answer: Piper or HA TTS]
+  ACT --> HASS[Home Assistant]
+  STORE["Store: commands,<br/>satellites, settings"] --> ENG
+  WEB[Web UI] --> STORE
+  WY[Wyoming server] --> ENG
 ```
 
-1. **Verification** with Kaldi plus a Parakeet second opinion; yields where the command starts.
-2. **Endpointing** with Silero VAD and/or microVAD; 8 s without speech ends the call.
-3. **Recognition** of the user's commands on Parakeet's output, against area and device names.
-4. **When nothing matches:** skills, meaning (embeddings), GLiNER, conversation agent, closest command.
-5. **Action** in Home Assistant, **answer** with its own Piper or a Home Assistant TTS.
+## One call, step by step
 
-## Behavior
+1. **Arbitration:** if several satellites heard one utterance, one answers.
+2. **Verification** with Kaldi plus a Parakeet second opinion; yields where the command starts.
+3. **Endpointing** with Silero VAD and/or microVAD; 8 s without speech ends the call.
+4. **Speaker** recognized from the echo-cancelled capture.
+5. **Recognition** of the user's commands on Parakeet's output, against area and device names; examples and keywords as further tries.
+6. **When nothing matches:** skills, meaning (embeddings), GLiNER, conversation agent, closest command.
+7. **Action** in Home Assistant (script, scene, action, intent).
+8. **Answer:** template per outcome, spoken sentence by sentence.
+9. **Follow-up:** the microphone opens again for a confirmation or a question of the agent.
 
-- Commands are made by the user or taken from a library (lights, timers, music, climate, lists, announcements, intercom and more), for the home or an area.
-- Enrolled voices make "my list" or "remind me" personal.
-- One of nine languages, set in the app configuration (app docs; the source README on `main` still says English).
+## Features
+
+- **Commands:** made by the user or from a library; for the whole home or one area; optionally with a confirmation.
+- **Areas:** an area's own command wins over the whole home's.
+- **People:** enrolled voices make "my list" or "remind me" personal.
+- **Timers and alarms** per area, also reminders, announcements, intercom (audio relayed between two satellites).
+- **Night mode and do not disturb** per area.
+- **Sessions:** every call with each step and its duration.
+- **Languages:** one of nine, set in the app configuration (app docs; the source README on `main` still says English).
 - With a signed-in Home Assistant Cloud its STT and TTS are used by default.
-- Every call can be inspected step by step.
 - Satellites over Wyoming get no verification, speaker identification or app timers.
 - First start downloads about 530 MB of models (English).
 

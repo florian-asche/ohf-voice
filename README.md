@@ -10,7 +10,8 @@ This is a private documentation project, not an official Open Home Foundation re
 
 ## Start here
 
-[Applications and their connections](docs/architecture/connections.md): who talks to whom, over which protocol and port.
+- [Applications and their connections](docs/architecture/connections.md): who talks to whom, over which protocol and port.
+- [Flows](docs/architecture/flows.md): what happens step by step, from the wake word to the answer.
 
 ## Applications
 

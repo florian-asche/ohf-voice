@@ -1,6 +1,6 @@
 # Voice Incubator integration
 
-Home Assistant side of the incubator: a device and timers per satellite.
+Home Assistant side of the incubator.
 
 | | |
 |---|---|
@@ -8,10 +8,36 @@ Home Assistant side of the incubator: a device and timers per satellite.
 | Latest release | 0.3.2 (2026-12-16) |
 | User guide | [GUIDE.md](https://github.com/OHF-Voice/integration-voice-incubator/blob/main/GUIDE.md) |
 
+## Connections
+
+The app is a websocket **client** of Home Assistant, so Home Assistant cannot call it. The app subscribes to requests and answers them.
+
+```mermaid
+sequenceDiagram
+  participant A as App
+  participant I as Integration
+  participant Au as Automation
+  A->>I: subscribe requests
+  Au->>I: voice_incubator.ask_question
+  I->>A: request (event)
+  A->>A: satellite asks, listens
+  A->>I: result
+  I-->>Au: matched answer
+```
+
+It also offers the app streaming commands for conversation agent answers and TTS on a media player.
+
+## What it creates
+
+- A device per satellite.
+- A **timer list** per area (shared by its satellites), or per satellite without area.
+- Per area three switches: **Timer ringing**, **Do not disturb**, **Night mode**.
+- Triggers such as `voice_incubator.timer_finished`.
+- The action `voice_incubator.ask_question`.
+- The satellite's Music Assistant player, through its Sendspin client.
+
 ## Behavior
 
-- Set up automatically when the app connects (single instance).
-- Gives each satellite a device and its timers.
+- Set up automatically when the app connects (single instance, nothing to enter).
 - Runs Assist's intents for the app, so the app does not reimplement them.
-- Provides actions such as `voice_incubator.ask_question`.
 - Depends on `conversation`, `intent`, `timer_list`, `tts`, `websocket_api`.

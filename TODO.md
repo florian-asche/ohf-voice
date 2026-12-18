@@ -4,6 +4,6 @@
 
 ## Current-state documentation
 
-- [ ] Verify the connections on real hardware.
-- [ ] Deepen the application pages one by one: ESPHome, Voice PE, incubator firmware and integration, speech services.
+- [ ] Verify the connections and flows on real hardware.
+- [ ] Deepen the remaining pages: Home Assistant, Assist Satellite app, Script Agent, intents.
 - [ ] Music and media playback next to voice (Sendspin, Music Assistant).
