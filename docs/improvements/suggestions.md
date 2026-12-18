@@ -4,6 +4,7 @@ Ideas that go beyond the text of the filed backlog issues. None of them is decid
 
 | Epic | Suggestion | Idea by | Where raised | Affects | Status |
 |---|---|---|---|---|---|
+| Timers | [Voice PE loads its timers at start, like LVA](timers.md#voice-pe-loads-its-timers-at-start-suggestion) | florian-asche | this repository | ESPHome, Voice PE | Gap seen in the code, not tested |
 | Audio transport | [Stream the answer audio instead of fetching and playing a file](#streaming-answer-audio) | florian-asche | [comment on backlog#139](https://github.com/OHF-Voice/backlog-issues/issues/139#issuecomment-7856233367) | ESPHome, Voice PE, Home Assistant | Waiting for an answer |
 | Device setup | [Device setup that sets gain, echo cancellation and more automatically](#automatic-device-setup) | florian-asche | this repository | Satellites, setup wizard | Idea |
 
