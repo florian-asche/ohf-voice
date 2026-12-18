@@ -1,5 +1,7 @@
 # ohf-voice: target state
 
+> 💡 **[Suggestions by florian-asche](docs/improvements/florian-asche.md):** my own ideas and filed issues on one page.
+
 > **You are on the branch `proposals`.** It describes how Home Assistant Voice **should** work. Nothing under [Improvements](docs/improvements/README.md) exists unless its status says so. The current state is on [`main`](https://github.com/florian-asche/ohf-voice/tree/main).
 
 Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.
