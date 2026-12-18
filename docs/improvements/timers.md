@@ -27,23 +27,26 @@ sequenceDiagram
   S->>S: stopped only on the device
 ```
 
-**Proposed:**
+**Proposed:** two things, nothing else.
 
 ```mermaid
 sequenceDiagram
-  participant D as Dashboard or automation
+  participant U as Home Assistant UI
   participant HA as Home Assistant
   participant S as Satellite
   HA-->>S: timer finished
   S->>S: rings
-  D->>HA: acknowledge_timer (new)
-  HA->>HA: stores acknowledged_at (new)
-  HA-->>S: stop ringing
-  HA-->>D: trigger and event (new)
-  Note over HA,S: stopped while offline: satellite reports it after reconnecting
+  alt stopped on the device
+    S->>HA: ringing stopped (new)
+    HA-->>U: timer no longer ringing
+  else stopped in Home Assistant
+    U->>HA: X on the ringing timer
+    HA->>S: stop ringing (new)
+    S->>S: stops
+  end
 ```
 
-Open questions: how the stop reaches the satellite, and whether an unattended timer stops by itself (and who sets the time).
+Cancelling a running timer already works. Synchronizing after a reconnect is not part of this. The issue text goes further than that, see the [draft for a new text](drafts/backlog-138.md).
 
 **Already there:**
 
@@ -52,3 +55,14 @@ Open questions: how the stop reaches the satellite, and whether an unattended ti
 - The [Incubator integration](../components/voice-incubator-integration/behavior.md) has a "Timer ringing" switch per area.
 
 Related: announcing the timer's name when it finishes ([voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676)).
+
+## Voice PE loads its timers at start (suggestion)
+
+Idea by florian-asche: like LVA, a Voice PE should get its timers from Home Assistant when it starts, and ring again.
+
+| | Today, from the code (not tested on a device) |
+|---|---|
+| [LVA](../components/linux-voice-assistant/behavior.md) | Stores its timers; after every connect asks Home Assistant for the list (`timer_list.get_timers`, needs the option to perform Home Assistant actions) and rings again |
+| [ESPHome](../components/esphome/behavior.md) / [Voice PE](../components/voice-pe/behavior.md) | Keeps timers in memory only and does not ask for them; Home Assistant sends changes only, none on connect. After a restart the device has no timers |
+
+To do: confirm on a device.
