@@ -1,10 +1,23 @@
 # Stream the answer
 
-⚪ idea · Epic: 📡 Audio transport · Idea by florian-asche · Issues: [#139](https://github.com/OHF-Voice/backlog-issues/issues/139)
+🟣 idea · Epic: 📡 Audio transport · Idea by florian-asche · Issues: [#139](https://github.com/OHF-Voice/backlog-issues/issues/139)
 
 | Today | Wanted |
 |---|---|
 | The device fetches a URL | Audio comes over the open connection |
+
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
+```mermaid
+flowchart LR
+  HA["Home Assistant"]:::now -->|URL| S["Satellite"]:::now
+  S -->|HTTP fetch| HA
+  HA -.-> ST["Audio over the open connection"]:::idea -.-> S
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+```
 
 ## Details
 

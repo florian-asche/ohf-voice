@@ -24,6 +24,8 @@ sequenceDiagram
 
 **Proposed:** two things, nothing else.
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
 ```mermaid
 sequenceDiagram
   participant U as Home Assistant UI
@@ -31,6 +33,7 @@ sequenceDiagram
   participant S as Satellite
   HA-->>S: timer finished
   S->>S: rings
+  rect rgba(59, 130, 246, 0.25)
   alt stopped on the device
     S->>HA: ringing stopped (new)
     HA-->>U: timer no longer ringing
@@ -38,6 +41,7 @@ sequenceDiagram
     U->>HA: X on the ringing timer
     HA->>S: stop ringing (new)
     S->>S: stops
+  end
   end
 ```
 

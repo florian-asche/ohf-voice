@@ -8,14 +8,18 @@
 
 ## Details
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
 ```mermaid
 sequenceDiagram
   actor U as User
   participant A as Assist
   U->>A: Set a timer
+  rect rgba(59, 130, 246, 0.25)
   A-->>U: For how long?
   U->>A: Five minutes
   A-->>U: Timer started
+  end
 ```
 
 [← All improvements](../../../README.md#epic-conversation)

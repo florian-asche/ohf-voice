@@ -1,10 +1,24 @@
 # Timers survive a restart
 
-⚪ idea · Epic: ⏱️ Timers · Idea by florian-asche
+🟣 idea · Epic: ⏱️ Timers · Idea by florian-asche
 
 | Today | Wanted |
 |---|---|
 | Voice PE forgets its timers | Loads them at start and rings again, like LVA |
+
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
+```mermaid
+flowchart LR
+  B["Voice PE restarts"]:::now --> C["connects to Home Assistant"]:::now
+  C -.-> L["loads its timers"]:::idea
+  L -.-> R["rings again"]:::idea
+  TL["timer_list in Home Assistant"]:::now -.-> L
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+```
 
 ## Details
 

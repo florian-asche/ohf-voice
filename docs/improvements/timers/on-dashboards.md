@@ -6,6 +6,21 @@
 |---|---|
 | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app |
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+
+```mermaid
+flowchart LR
+  ESP["ESPHome timers"]:::now --> TL["timer_list in Home Assistant"]:::now
+  WY["Wyoming timers"]:::now --> TL
+  VOIP["VoIP timers"]:::wip -.-> TL
+  MOB["Mobile app timers"]:::wip -.-> TL
+  TL --> UI["Dashboards and automations"]:::now
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+```
+
 ## Details
 
 | Before | Now / proposed |
