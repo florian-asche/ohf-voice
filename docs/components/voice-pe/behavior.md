@@ -75,3 +75,5 @@ idle → waiting for command → listening → thinking → replying; also not r
 ## Timers
 
 Ringing repeats the sound and stops after 15 minutes at the latest.
+
+Timers are kept in memory only and are not loaded from Home Assistant at start, so a restart loses them on the device (from the code, not tested).
