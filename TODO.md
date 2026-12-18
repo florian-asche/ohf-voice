@@ -4,7 +4,6 @@
 
 ## Current-state documentation
 
-- [ ] Verify the pipelines on real hardware (timings, events, fallbacks).
-- [ ] Deepen component pages one by one (configuration, entities, failure cases).
-- [ ] Sequence diagrams for follow-up questions, announcements and timers.
+- [ ] Verify the connections on real hardware.
+- [ ] Deepen the application pages one by one: ESPHome, Voice PE, incubator firmware and integration, speech services.
 - [ ] Music and media playback next to voice (Sendspin, Music Assistant).

@@ -8,11 +8,17 @@ Runs LVA on a Home Assistant OS machine with a USB microphone and speaker.
 | Runtime | [Linux Voice Assistant](../linux-voice-assistant/behavior.md) |
 | Version | 2.2.2 |
 
+## Connections
+
+| With | How |
+|---|---|
+| Home Assistant | ESPHome API, port 6053, Supervisor discovery |
+| Peripherals | websocket, port 6055, on **all addresses** by default, without authentication |
+| Local Audio (Sendspin) app | control socket under `/run/sendspin-cli` |
+
 ## Behavior
 
-- LVA packaged as a Home Assistant app for the machine Home Assistant runs on; audio devices must be available to it (pass-through in a VM).
-- Discovered by the ESPHome integration (otherwise added by IP, port 6053).
-- Exposes media player, two assistants with their own wake words, mute, thinking sound, microphone volume, noise suppression, auto gain and sensitivities.
+- Audio devices must be available to the machine (pass-through in a VM).
+- The app options are LVA's settings; how it works inside is on the LVA page.
 - Wake words live in `/share/assist_satellite/wakewords` (`internal`, `downloaded`, `custom`).
-- Can duck a Music Assistant Local Audio (Sendspin) player on the same speaker.
 - The app repository has to be added manually for now.
