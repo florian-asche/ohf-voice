@@ -2,6 +2,16 @@
 
 # Whisper
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Partial transcripts over Wyoming, if the engine supports them | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
+> | 🟡 | Without the voice app the engine has to detect the end of speech itself | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 General speech-to-text.
 
 | | |
@@ -18,11 +28,21 @@ General speech-to-text.
 
 ## Inside
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   A[Audio] --> E["Endpointing<br/>(optional)"] --> B{Backend by language}
   N[Home names] -.-> B
   B --> F[Filter unsure segments] --> T[Text]
+  B -.-> PT["Partial text while you speak"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class A,B,N,F,T now
+  class E,PT wip
 ```
 
 The name "Whisper" is broader than the model: with `auto` the backend depends on the language.

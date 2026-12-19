@@ -2,6 +2,9 @@
 
 # Voice Incubator integration
 
+> **What changes here:** nothing planned.
+
+
 Home Assistant side of the incubator.
 
 | | |

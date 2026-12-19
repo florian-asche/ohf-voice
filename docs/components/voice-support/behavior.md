@@ -2,6 +2,19 @@
 
 # Voice Support app
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Out of preview, tested with Voice PE | [Wake word verification for everyone](../../improvements/wake-word/verification-rollout.md) |
+> | 🟡 | Takes over splitting and end of speech from Home Assistant | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+> | 🟡 | Second check by partial transcript | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
+> | 🔵 | Gain and noise filtering | [Audio processing in the app](../../improvements/audio/processing-in-app.md) |
+> | 🔵 | Voice ID | [Set up your voice](../../improvements/voice-id/set-up-your-voice.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 A second opinion on what satellites hear: was it the wake word, and where does the command begin and end.
 
 | | |
@@ -22,6 +35,8 @@ It never talks to satellites directly. Home Assistant asks a satellite for the a
 
 ## Inside
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   R[run socket] --> B[audio buffer]
@@ -29,6 +44,17 @@ flowchart LR
   AR --> K["Kaldi verifier<br/>4 decodes"]
   K --> P["Parakeet second opinion<br/>and command start"]
   B --> V["Silero VAD + microVAD<br/>command end"]
+  B -.-> AP["Gain and noise filtering"]
+  B -.-> ID["Who is speaking"]
+  P -.-> PT["Check by partial transcript"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class R,B,AR,K,P now
+  class V,PT wip
+  class AP,ID filed
 ```
 
 - **Server** reads audio and analyzes it in separate tasks.

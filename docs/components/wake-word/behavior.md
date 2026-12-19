@@ -2,6 +2,17 @@
 
 # Wake word engines
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Verification for everyone | [Wake word verification for everyone](../../improvements/wake-word/verification-rollout.md) |
+> | 🔴 | Streaming detection in Home Assistant goes away | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+> | 🔵 | Your own wake word | [Your own wake word](../../improvements/wake-word/own-wake-word.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 microWakeWord (small, on devices) and openWakeWord (on a server).
 
 | | |
@@ -21,10 +32,24 @@ microWakeWord (small, on devices) and openWakeWord (on a server).
 
 ## How detection works
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   A[16 kHz audio] --> F[Features] --> M[Streaming model] --> P[Probability] --> D{Above threshold<br/>long enough?}
   D -->|yes| W[Detection]
+  CW["Your own wake word"] -.-> M
+  W -.-> V["Verification"]
+  HS["Streaming detection in Home Assistant"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class A,F,M,P,D,W now
+  class CW filed
+  class V wip
+  class HS gone
 ```
 
 - **microWakeWord:** 40 spectrogram features per 10 ms; detection when the average over a sliding window reaches the cutoff. Models are trained from synthetic samples.

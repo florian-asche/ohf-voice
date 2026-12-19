@@ -2,6 +2,17 @@
 
 # Linux Voice Assistant (LVA)
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
+> | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
+> | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Voice satellite for Linux that speaks the ESPHome protocol. It comes as a program or container, as the [Assist Satellite app](#assist-satellite-app) for Home Assistant, and with the [Peripheral Controller](#peripheral-controller) for LEDs and buttons.
 
 | | |
@@ -21,6 +32,8 @@ Voice satellite for Linux that speaks the ESPHome protocol. It comes as a progra
 
 ## Inside
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   M[Microphone] --> V[Mic volume] --> P["Noise suppression /<br/>auto gain (optional)"]
@@ -28,9 +41,18 @@ flowchart LR
   P --> S[Stop word]
   P --> C[Conversation handling]
   W --> C
-  C <--> A[ESPHome API server] <--> HA[Home Assistant]
+  C <--> A["ESPHome API server<br/>stop ringing, both directions"] <--> HA[Home Assistant]
   C --> O["Players: music,<br/>assistant, alarm"]
   C <--> X[Peripheral API]
+  C -.->|voice activity| SS["Sendspin: playback and ducking"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class M,V,W,S,C,HA,X now
+  class P idea
+  class A,O,SS filed
 ```
 
 - One **audio loop** records blocks of 1024 samples, applies mic volume and optionally WebRTC noise suppression and gain, then feeds conversation handling, wake words and stop word.

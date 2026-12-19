@@ -6,7 +6,7 @@
 |---|---|
 | Wizard lags behind ESPHome | Matches the current experience |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

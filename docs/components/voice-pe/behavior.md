@@ -2,6 +2,21 @@
 
 # Home Assistant Voice Preview Edition firmware
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Fixes for echo, gain and own playback | [Better Voice PE audio](../../improvements/audio/voice-pe-audio.md) |
+> | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
+> | 🔵 | Say which timer finished | [Say which timer finished](../../improvements/timers/name-the-timer.md) |
+> | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
+> | 🟣 | Load timers at start | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
+> | 🟣 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
+> | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Reference satellite: ESP32-S3 with an XMOS audio processor.
 
 | | |
@@ -22,6 +37,8 @@ Described here: the default branch of the firmware.
 
 ## Inside
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   MIC[Microphones] --> X["XMOS (voice kit)<br/>echo, noise, gain"]
@@ -33,6 +50,15 @@ flowchart LR
   VA --> MP["Media player:<br/>announcements, music"]
   MP --> SPK[Speaker / jack]
   VA --> LED[LED ring]
+  VA -.->|voice activity| SS["Sendspin: playback and ducking"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class MIC,VA,HA,SPK,LED now
+  class X,WW wip
+  class MP,SS filed
 ```
 
 - The XMOS chip has its own firmware (1.3.1), which the ESP32 updates.
@@ -46,17 +72,26 @@ flowchart LR
 
 ## What happens on a wake word
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart TD
   W[Wake word] --> M{Muted?}
   M -->|yes| N[Nothing]
   M -->|no| T{Timer ringing?}
-  T -->|yes| T1[Stop timer]
+  T -->|yes| T1["Stop timer<br/>and tell Home Assistant"]
   T -->|no| R{Run active?}
   R -->|yes| R1[Stop run]
   R -->|no| A{Announcement playing?}
   A -->|yes| A1[Stop it]
   A -->|no| S["Start run<br/>(wake sound, unless verification)"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class W,M,N,T,R,R1,A,A1,S now
+  class T1 filed
 ```
 
 ## Center button
@@ -78,6 +113,8 @@ idle → waiting for command → listening → thinking → replying; also not r
 
 Timers are created by voice and belong to Home Assistant. The device gets every change as an event and keeps its own copy in memory, which is what it displays and rings.
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 sequenceDiagram
   actor U as User
@@ -87,12 +124,22 @@ sequenceDiagram
   V->>HA: voice command
   HA-->>V: timer started
   V->>V: counts down every second, LED ring shows it
+  rect rgba(147, 51, 234, 0.25)
+  V->>HA: idea: get my timers after a restart
+  end
   HA-->>V: timer updated or cancelled
   HA-->>V: timer finished
   V->>V: "Timer ringing" on, repeats the sound
+  rect rgba(59, 130, 246, 0.25)
+  Note over V: filed: say the timer's name
+  end
   U->>V: "stop", wake word or center button
   V->>V: "Timer ringing" off
   V-->>HA: state of the "Timer ringing" switch
+  rect rgba(59, 130, 246, 0.25)
+  V->>HA: filed: this timer stopped ringing
+  HA->>V: filed: X in Home Assistant stops the ringing
+  end
 ```
 
 **While running**

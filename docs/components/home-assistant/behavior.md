@@ -2,6 +2,26 @@
 
 # Home Assistant (voice parts)
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Timer lists for all satellites, visible on dashboards | [Timers on dashboards](../../improvements/timers/on-dashboards.md) |
+> | 🟡 | Audio processing moves out of the pipeline | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+> | 🟡 | Partial transcripts in the pipeline | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
+> | 🟡 | Internal URL for satellite media | [Reachable answer audio](../../improvements/transport/reachable-answer-audio.md) |
+> | 🟡 | Clean-up of debug recordings | [Clean up debug recordings](../../improvements/other/debug-recordings.md) |
+> | 🔵 | Stop a ringing timer from the UI | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
+> | 🔵 | Voice ID per person | [Set up your voice](../../improvements/voice-id/set-up-your-voice.md) |
+> | 🔵 | Activity shows who spoke | [See who spoke](../../improvements/voice-id/see-who-spoke.md) |
+> | 🔵 | Sentences and automations per person | [Personal commands](../../improvements/voice-id/personal-commands.md) |
+> | 🔵 | Sentence triggers move to the conversation agent | [Flexible sentence triggers](../../improvements/conversation/sentence-triggers.md) |
+> | 🔵 | Template function `exposed_entities` | [Template function for exposed entities](../../improvements/other/exposed-entities.md) |
+> | 🔵 | Better setup wizard | [A better setup wizard](../../improvements/setup/setup-wizard.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 The hub: connects satellites and speech services.
 
 | | |

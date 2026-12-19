@@ -29,7 +29,7 @@ To consider: [backlog#144](https://github.com/OHF-Voice/backlog-issues/issues/14
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

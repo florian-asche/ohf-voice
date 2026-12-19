@@ -2,6 +2,9 @@
 
 # Voice Incubator firmware
 
+> **What changes here:** nothing planned.
+
+
 ESPHome firmware for incubator satellites.
 
 | | |

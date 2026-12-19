@@ -6,17 +6,25 @@
 |---|---|
 | Home Assistant processes audio itself | Audio work moves into the voice app |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
-  S["Satellite"]:::now --> HA["Assist pipeline"]:::now --> STT["Speech-to-text"]:::now
-  S -.-> VS["Voice app: split, clean-up, end of speech"]:::wip -.-> HA
-  S -.-> A2A["Audio-to-audio agents"]:::wip
+  S["Satellite"] --> HA["Assist pipeline"] --> STT["Speech-to-text"]
+  S -.-> VS["Voice app: split, clean-up, end of speech"] -.-> HA
+  S -.-> A2A["Audio-to-audio agents"]
+  UDP["ESPHome UDP audio"]
+  SPK["Answer audio for speaker:"]
+  CL["Audio processing and streaming wake word in Home Assistant"]
+  WY["Wyoming satellites"]
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
   classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class S,HA,STT now
+  class VS,A2A wip
+  class UDP,SPK,CL,WY gone
 ```
 
 ## Details

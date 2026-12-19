@@ -37,7 +37,7 @@ To consider: ESPHome's `speaker:` can receive answer audio over the API today, a
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram

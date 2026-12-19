@@ -2,7 +2,7 @@
 
 My own suggestions for Home Assistant Voice in one place. Each links to its page with the details.
 
-🟡 in progress · 🔵 filed as issue · 🟣 idea
+🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 | | Suggestion | In short | Raised in |
 |:-:|---|---|---|

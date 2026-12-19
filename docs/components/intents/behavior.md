@@ -2,6 +2,17 @@
 
 # Intents and HassIL
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🔵 | Ask for missing details | [Ask for missing details](../../improvements/conversation/missing-details.md) |
+> | 🔵 | Local engines by hardware | [Smarter local understanding](../../improvements/conversation/local-understanding.md) |
+> | 🔵 | Sentence triggers handled by the agent | [Flexible sentence triggers](../../improvements/conversation/sentence-triggers.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Sentences and matcher of the built-in conversation agent.
 
 | | |

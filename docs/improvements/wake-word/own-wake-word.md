@@ -6,7 +6,7 @@
 |---|---|
 | A fixed set of words | Custom words, verification, streaming detection |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

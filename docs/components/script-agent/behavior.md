@@ -2,6 +2,9 @@
 
 # Script Agent
 
+> **What changes here:** nothing planned.
+
+
 Local conversation agent that runs your scripts, powered by an LLM.
 
 | | |

@@ -2,6 +2,15 @@
 
 # Speech-to-Phrase
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🔵 | Built-in speech-to-text | [Built-in speech-to-text](../../improvements/audio/built-in-speech-to-text.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Speech-to-text that only recognizes sentences known in advance.
 
 | | |
@@ -19,6 +28,8 @@ Speech-to-text that only recognizes sentences known in advance.
 
 ## Inside
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 flowchart LR
   subgraph Training["Training (on saving)"]
@@ -34,6 +45,14 @@ flowchart LR
     Q -->|yes| T[Text]
     Q -->|no| E[Empty result]
   end
+  D -.-> EMB["Embedded in the voice app"]
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class B,G,C,N,HS,A,D,Q,T,E now
+  class EMB filed
 ```
 
 ## Behavior
