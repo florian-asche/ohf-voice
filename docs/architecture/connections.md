@@ -13,6 +13,7 @@
 > | 🔵 | Stop a ringing timer over the satellite connection | [Stop the ringing from anywhere](../improvements/timers/stop-ringing.md) |
 > | 🔵 | A separate Voice V2 alpha app | [Voice V2 alpha](../improvements/architecture/voice-v2-alpha.md) |
 > | 🔵 | Voice ID in the voice app | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
+> | 🟣 | Voice app synchronizes timers with Core and proxies announcements | [Timers and announcements move into the voice app](../improvements/timers/timers-in-the-voice-app.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

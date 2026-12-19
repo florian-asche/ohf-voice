@@ -10,6 +10,7 @@
 > | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
 > | 🔵 | Say which timer finished | [Say which timer finished](../../improvements/timers/name-the-timer.md) |
 > | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
+> | 🟣 | Chime from the announcement pipeline instead of the own ringtone | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Load timers at start | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
 > | 🟣 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
 > | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
@@ -139,6 +140,9 @@ sequenceDiagram
   rect rgba(59, 130, 246, 0.25)
   V->>HA: filed: this timer stopped ringing
   HA->>V: filed: X in Home Assistant stops the ringing
+  end
+  rect rgba(147, 51, 234, 0.25)
+  Note over V,HA: idea: the voice app holds the timers and plays chime and announcement
   end
 ```
 

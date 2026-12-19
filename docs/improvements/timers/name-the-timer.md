@@ -19,4 +19,6 @@ flowchart LR
   classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
 
+Further idea: [Timers and announcements move into the voice app](timers-in-the-voice-app.md).
+
 [← All improvements](../../../README.md#epic-timers)

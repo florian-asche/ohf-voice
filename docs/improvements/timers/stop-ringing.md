@@ -22,7 +22,7 @@ sequenceDiagram
   S->>S: stopped only on the device
 ```
 
-The "Timer ringing" switch of Voice PE ([voice-pe#677](https://github.com/esphome/home-assistant-voice-pe/pull/677)) and [LVA](../../components/linux-voice-assistant/behavior.md) stops the ringing from Home Assistant, but it belongs to the device, not to a timer. The [Incubator integration](../../components/voice-incubator-integration/behavior.md) has such a switch per area.
+The "Timer ringing" switch of Voice PE ([voice-pe#677](https://github.com/esphome/home-assistant-voice-pe/pull/677)) and [LVA](../../components/linux-voice-assistant/behavior.md) stops the ringing from Home Assistant, but it belongs to the device, not to a timer. The [Incubator integration](../../components/voice-incubator-integration/behavior.md) has such a switch per area. The maintainer sees the switch as a temporary solution ([comment on backlog#138](https://github.com/OHF-Voice/backlog-issues/issues/138)); the goal is a ringing state per timer and a command that sets it to stopped.
 
 ## 2. What changes
 

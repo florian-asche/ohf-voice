@@ -14,6 +14,7 @@
 > | 🔵 | Sendspin ducks the room (flows 2 and 6) | [Music independent of the satellite](../improvements/architecture/separate-media-player.md) |
 > | 🔵 | Recognize the speaker (flow 2) | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
 > | 🔵 | Ask for missing details (flow 2) | [Ask for missing details](../improvements/conversation/missing-details.md) |
+> | 🟣 | Voice app handles announcements and timers (flows 6 and 7) | [Timers and announcements move into the voice app](../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Stream the answer (flow 2) | [Stream the answer](../improvements/transport/stream-the-answer.md) |
 > | 🟣 | Timers loaded at start (flow 1) | [Timers survive a restart](../improvements/timers/survive-restart.md) |
 >
@@ -221,6 +222,9 @@ sequenceDiagram
   Note over S: filed: Sendspin ducks instead of the satellite
   end
   S-->>HA: announcement finished
+  rect rgba(147, 51, 234, 0.25)
+  Note over HA,S: idea: announcements go through the voice app
+  end
   Note over S,HA: start_conversation: flow 5 follows
 ```
 
@@ -246,6 +250,9 @@ sequenceDiagram
   S->>HA: filed: ringing stopped
   U->>HA: filed: X on the ringing timer
   HA->>S: filed: stop ringing
+  end
+  rect rgba(147, 51, 234, 0.25)
+  Note over S,HA: idea: the voice app holds the timers, synced with Core, and plays chime and announcement
   end
 ```
 
