@@ -20,3 +20,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 
 ## Planning
 - Improvements are ordered as epic → issue → sub-issue. Start with the top-level (epic) view in ["Where it should go" in the README](https://github.com/florian-asche/ohf-voice/blob/proposals/README.md#-where-it-should-go); break an epic down only when asked.
+
+## Model
+
+- The maintainer runs the work in this repository with Claude Sonnet 5.5 at medium effort.
