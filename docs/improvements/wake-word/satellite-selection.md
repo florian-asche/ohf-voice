@@ -28,7 +28,7 @@ ESPHome sends the wake word probability with a run that includes wake word audio
 
 ```mermaid
 flowchart LR
-  A["Satellite A<br/>wake word + score"]:::idea --> HA["Home Assistant<br/>waits briefly, picks the best"]:::idea
+  A["Satellite A<br/>wake word + score"]:::idea --> HA["Home Assistant<br/>collects for a set time, picks the nearest"]:::idea
   B["Satellite B<br/>wake word + score"]:::idea --> HA
   HA --> W["Best satellite listens"]:::now
   HA --> L["Others go back to idle, silently"]:::now
@@ -37,11 +37,12 @@ flowchart LR
 ```
 
 - Each satellite sends a score with its run. The score is how far the wake word is above the background noise, as in Voice Support. Plain volume is not enough, because microphone gain differs between devices.
+- Home Assistant or the voice app sets a time window, for example 1 s. It collects all satellites that report within this window. It picks the nearest one and rejects all others.
 - Home Assistant decides. It already gets every run, so satellites do not have to find or talk to each other. This is a proposal by Claude; the original idea is that the satellites communicate during wake word detection.
 
 ## Open
 
-- How long Home Assistant waits. A wait delays every wake word, also in a home with one satellite.
+- The length of the window. A fixed wait of 1 s delays every wake word, also in a home with one satellite. Voice Support also groups runs within 1 s, but does not hold the first run.
 - The wake sound must wait for the decision, or all satellites still beep.
 - Whether scores from different hardware are comparable.
 - Whether the block should apply per area instead of the whole home.
