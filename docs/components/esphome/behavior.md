@@ -15,7 +15,7 @@
 > | 🔵 | Answer audio over the open connection (state Responding) | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
 > | 🔵 | A second voice component: audio both ways, flexible events | [New ESPHome voice component](../../improvements/architecture/new-esphome-voice-component.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Components that turn an ESP32 device into an Assist satellite.
@@ -44,7 +44,7 @@ Only **one** API client can subscribe to the voice assistant; a second one is re
 
 ## State machine
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 stateDiagram-v2

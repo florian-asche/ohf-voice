@@ -6,7 +6,7 @@
 |---|---|
 | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

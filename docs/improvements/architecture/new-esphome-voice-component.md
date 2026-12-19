@@ -26,7 +26,7 @@ flowchart LR
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
 ```
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ## What it touches
 

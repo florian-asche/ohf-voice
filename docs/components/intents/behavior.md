@@ -11,7 +11,7 @@
 > | 🔵 | Sentence triggers handled by the agent | [Flexible sentence triggers](../../improvements/conversation/sentence-triggers.md) |
 > | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Sentences and matcher of the built-in conversation agent.

@@ -6,7 +6,7 @@
 |---|---|
 | A finished timer only plays a sound | The device says the timer's name |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

@@ -8,10 +8,10 @@
 > |:-:|---|---|
 > | 🟡 | Standard: audio processing moves into a voice app | [A leaner pipeline](../improvements/architecture/leaner-pipeline.md) |
 > | 🟡 | Second verification: out of preview, second check by transcript | [Wake word verification for everyone](../improvements/wake-word/verification-rollout.md) |
-> | 🟡 | Agents that hear and speak replace speech-to-text and text-to-speech | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
+> | 🟢 | Agents that hear and speak replace speech-to-text and text-to-speech | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Voice ID | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Three ways from the wake word to the answer. Step by step: [flows](flows.md). Ports and protocols: [connections](connections.md).
@@ -20,7 +20,7 @@ Three ways from the wake word to the answer. Step by step: [flows](flows.md). Po
 
 The satellite's wake word detection decides alone. Home Assistant runs speech-to-text, conversation and text-to-speech.
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
@@ -32,13 +32,15 @@ flowchart LR
   STT -.-> P["Partial transcripts"]
   S -.-> ID["Who is speaking"]
   HA -.-> AG["Agent that hears and speaks,<br/>no speech-to-text and text-to-speech"]
+  classDef done fill:#bbf7d0,stroke:#15803d,stroke-width:2px,color:#111827
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
   classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
   classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
   class S,HA,STT,C,TTS now
-  class VA,P,AG wip
+  class VA,P wip
+  class AG done
   class ID filed
   class CL gone
 ```
@@ -49,7 +51,7 @@ Details: [flow 2](flows.md#2-voice-command).
 
 The satellite also sends the 1.5 s before the wake word. The [Voice Support app](../components/voice-support/behavior.md) checks it and finds where the command begins and ends. The rest is the standard pipeline.
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

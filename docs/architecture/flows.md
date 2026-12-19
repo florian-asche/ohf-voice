@@ -10,7 +10,7 @@
 > | 🟡 | End of speech and audio clean-up move out of Home Assistant (flow 2) | [A leaner pipeline](../improvements/architecture/leaner-pipeline.md) |
 > | 🟡 | Internal URL for answers and announcements (flows 2 and 6) | [Reachable answer audio](../improvements/transport/reachable-answer-audio.md) |
 > | 🟡 | Longer conversations (flow 5) | [Follow-up conversations](../improvements/conversation/follow-ups.md) |
-> | 🟡 | Audio straight to the conversation agent (flow 2) | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
+> | 🟢 | Audio straight to the conversation agent (flow 2) | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Stop a ringing timer from Home Assistant (flow 7) | [Stop the ringing from anywhere](../improvements/timers/stop-ringing.md) |
 > | 🔵 | Sendspin ducks the room (flows 2 and 6) | [Music independent of the satellite](../improvements/architecture/separate-media-player.md) |
 > | 🔵 | Recognize the speaker (flow 2) | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
@@ -20,14 +20,14 @@
 > | 🔵 | Keep talking after the wake word (flow 2) | [New ESPHome voice component](../improvements/architecture/new-esphome-voice-component.md) |
 > | 🟣 | Timers loaded at start (flow 1) | [Timers survive a restart](../improvements/timers/survive-restart.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Step by step what happens between the applications. Ports and protocols: [connections.md](connections.md).
 
 ## 0. Voice command at a glance
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart TD
@@ -49,7 +49,7 @@ flowchart TD
 
 ## 1. Startup and discovery
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram
@@ -76,7 +76,7 @@ The LVA Peripheral Controller connects to LVA on its own and is a second ESPHome
 
 ## 2. Voice command
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram
@@ -120,8 +120,8 @@ sequenceDiagram
   rect rgba(59, 130, 246, 0.25)
   Note over S,HA: filed: keep talking after the wake word, no beep (new voice component)
   end
-  rect rgba(245, 158, 11, 0.30)
-  Note over S,HA: in progress: agents that hear and speak get the audio directly
+  rect rgba(34, 197, 94, 0.30)
+  Note over S,HA: done: agents that hear and speak get the audio directly
   end
 ```
 
@@ -134,7 +134,7 @@ sequenceDiagram
 
 ## 3. With wake word check (Voice Support)
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram
@@ -193,7 +193,7 @@ sequenceDiagram
 
 ## 5. Follow-up question
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram
@@ -212,7 +212,7 @@ On ESPHome the microphone stays closed while the answer plays, so the device doe
 
 ## 6. Announcement from an automation
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram
@@ -238,7 +238,7 @@ sequenceDiagram
 
 ## 7. Timer
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram

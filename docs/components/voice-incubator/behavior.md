@@ -10,7 +10,7 @@
 > | 🟣 | Its app timers and announcements would become the normal way | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Onboarding for new users | [Onboarding for new Voice Incubator users](../../improvements/setup/incubator-onboarding.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Experimental app that recognizes and answers voice commands itself. Not supported. Predecessor: *Voice Labs*.

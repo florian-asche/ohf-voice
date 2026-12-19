@@ -9,7 +9,7 @@
 > | 🟡 | Partial transcripts over Wyoming, if the engine supports them | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
 > | 🟡 | Without the voice app the engine has to detect the end of speech itself | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 General speech-to-text.
@@ -28,7 +28,7 @@ General speech-to-text.
 
 ## Inside
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

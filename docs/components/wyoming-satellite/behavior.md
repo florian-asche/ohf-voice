@@ -8,7 +8,7 @@
 > |:-:|---|---|
 > | 🔴 | Home Assistant deprecates Wyoming satellites | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Earlier Linux satellite; the repository is archived.

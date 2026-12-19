@@ -15,7 +15,7 @@ flowchart LR
   C["docker-compose.yml"] --> B["Build from source"] --> P["Player"]
 ```
 
-Already merged and the base for this: a configurable port ([#66](https://github.com/music-assistant/local-audio-addon/pull/66)), the control socket in its own directory ([#67](https://github.com/music-assistant/local-audio-addon/pull/67)) and an optional regular user ([#68](https://github.com/music-assistant/local-audio-addon/pull/68)).
+🟢 Done, merged and released, the base for this: a configurable port ([#66](https://github.com/music-assistant/local-audio-addon/pull/66)), the control socket in its own directory ([#67](https://github.com/music-assistant/local-audio-addon/pull/67)) and an optional regular user ([#68](https://github.com/music-assistant/local-audio-addon/pull/68)).
 
 ## 2. What changes
 
@@ -34,7 +34,7 @@ Under review: a maintainer's decision is pending. The pull request says the curr
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

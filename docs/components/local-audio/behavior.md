@@ -9,7 +9,7 @@
 > | 🟡 | Compose runs the published image by default | [Standalone Compose project as the default](../../improvements/architecture/standalone-compose.md) |
 > | 🔵 | Sendspin plays and ducks the whole room | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 Plays Music Assistant audio on the machine it runs on, through ALSA, PulseAudio or PipeWire. It is packaging around the player [sendspin-cpp-cli](https://github.com/Sendspin/sendspin-cpp-cli). Read from the repository's documentation, not tested.
 

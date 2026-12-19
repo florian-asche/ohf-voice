@@ -6,7 +6,7 @@
 |---|---|
 | Templates cannot list what is exposed to voice | `exposed_entities` template function (an earlier pull request was closed unmerged) |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

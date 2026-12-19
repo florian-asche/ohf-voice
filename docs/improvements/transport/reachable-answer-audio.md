@@ -6,7 +6,7 @@
 |---|---|
 | Satellite may get an unreachable URL and stays silent | The internal URL is preferred |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

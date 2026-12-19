@@ -10,7 +10,7 @@
 > | 🔴 | Streaming detection in Home Assistant goes away | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 > | 🔵 | Your own wake word | [Your own wake word](../../improvements/wake-word/own-wake-word.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 microWakeWord (small, on devices) and openWakeWord (on a server).
@@ -32,7 +32,7 @@ microWakeWord (small, on devices) and openWakeWord (on a server).
 
 ## How detection works
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

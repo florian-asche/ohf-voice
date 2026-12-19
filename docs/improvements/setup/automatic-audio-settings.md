@@ -11,7 +11,7 @@
 | [LVA#474](https://github.com/OHF-Voice/linux-voice-assistant/issues/474) | Guided wake word calibration, later together with microphone gain | Open |
 | [LVA#475](https://github.com/OHF-Voice/linux-voice-assistant/issues/475) | Simple sensitivity slider (0-10) with expert settings | Open, builds on the calibration |
 | [LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551) | Beamforming for multi-microphone hardware | Open, to be investigated |
-| [LVA#473](https://github.com/OHF-Voice/linux-voice-assistant/issues/473) | Detection scores exposed, the base for calibration and slider | ✅ done ([pull request](https://github.com/OHF-Voice/linux-voice-assistant/pull/504)) |
+| [LVA#473](https://github.com/OHF-Voice/linux-voice-assistant/issues/473) | Detection scores exposed, the base for calibration and slider | 🟢 done ([pull request](https://github.com/OHF-Voice/linux-voice-assistant/pull/504)) |
 
 ## 1. Current state
 
@@ -56,7 +56,7 @@ To consider: [backlog#144](https://github.com/OHF-Voice/backlog-issues/issues/14
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
