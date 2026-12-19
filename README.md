@@ -2,27 +2,28 @@
 
 <img src="docs/assets/welcome-start.svg" alt="Welcome" width="100%">
 
-# ohf-voice: target state
-
-> **You are on the branch `proposals`.** It describes how Home Assistant Voice **should** work. Nothing under [Improvements](docs/improvements/README.md) exists unless its status says so. The current state is on [`main`](https://github.com/florian-asche/ohf-voice/tree/main).
-
-Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.
-
-**Snapshot: 2026-12-19.** Written from the documentation and the default branches of the upstream repositories ([sources](docs/sources.md)). Nothing here was verified on hardware.
-
-This is a private documentation project, not an official Open Home Foundation repository.
-
-## Two branches, two questions
-
-| Branch | Question | Contains | State |
-|---|---|---|---|
-| **[`main`](https://github.com/florian-asche/ohf-voice/tree/main)** | How does it work **today**? | Applications, connections, flows | maintained |
-| **[`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals)** (you are here) | How **should** it work? | Improvement issues, suggestions, today vs. proposed | maintained |
-
-```mermaid
-flowchart LR
-  M["main<br/>today"] --> P["proposals<br/>target state, step by step"]
-```
+> [!WARNING]
+> # ohf-voice: target state
+>
+> > **You are on the branch `proposals`.** It describes how Home Assistant Voice **should** work. Nothing under [Improvements](docs/improvements/README.md) exists unless its status says so. The current state is on [`main`](https://github.com/florian-asche/ohf-voice/tree/main).
+>
+> Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.
+>
+> **Snapshot: 2026-12-19.** Written from the documentation and the default branches of the upstream repositories ([sources](docs/sources.md)). Nothing here was verified on hardware.
+>
+> This is a private documentation project, not an official Open Home Foundation repository.
+>
+> ## Two branches, two questions
+>
+> | Branch | Question | Contains | State |
+> |---|---|---|---|
+> | **[`main`](https://github.com/florian-asche/ohf-voice/tree/main)** | How does it work **today**? | Applications, connections, flows | maintained |
+> | **[`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals)** (you are here) | How **should** it work? | Improvement issues, suggestions, today vs. proposed | maintained |
+>
+> ```mermaid
+> flowchart LR
+>   M["main<br/>today"] --> P["proposals<br/>target state, step by step"]
+> ```
 
 <img src="docs/assets/welcome-end.svg" alt="Next: the target state" width="100%">
 
