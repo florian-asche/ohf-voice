@@ -1,4 +1,4 @@
-<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/README.md">🎯 Target (proposals)</a></p>
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/tree/proposals">🎯 Target (proposals)</a></p>
 
 <img src="docs/assets/welcome-start.svg" alt="Welcome" width="100%">
 
