@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
-URL = "https://github.com/florian-asche/ohf-voice/blob"
+URL = "https://github.com/florian-asche/ohf-voice"
 START = '<p align="right">🔀 '
 LABELS = {"main": "📍 Today (main)", "proposals": "🎯 Target (proposals)"}
 
@@ -22,7 +22,9 @@ def shared(path):
 
 
 def switch(branch, path):
-    parts = [f"<b>{label}</b>" if name == branch else f'<a href="{URL}/{name}/{path}">{label}</a>'
+    # The README is linked as the branch's start page: only there GitHub shows the box on the right.
+    target = lambda name: f"{URL}/tree/{name}" if path == "README.md" else f"{URL}/blob/{name}/{path}"
+    parts = [f"<b>{label}</b>" if name == branch else f'<a href="{target(name)}">{label}</a>'
              for name, label in LABELS.items()]
     return START + " · ".join(parts) + "</p>"
 
