@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108" role="img" aria-label="DOCUMENTATION">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c1e4a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+  <rect width="1000" height="108" rx="14" fill="url(#g)"/>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600" fill="#ffffff">
+  <text x="500" y="52" font-size="34">DOCUMENTATION</text>
+  <text x="500" y="82" font-size="18">How it works today: applications, connections, building blocks</text>
+  </g>
+</svg>
