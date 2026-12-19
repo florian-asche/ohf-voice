@@ -56,6 +56,8 @@ sequenceDiagram
 | Alarm during an announcement | Timer sound and announcements share one pipeline, the alarm is not ducked under the announcement | Alarm is ducked and restored afterwards |
 | Common ducking for a room or home | None | None |
 
+The two ducking levels differ, see [linux-voice-assistant#807](https://github.com/OHF-Voice/linux-voice-assistant/issues/807).
+
 Read from Voice PE `2d48808` and LVA `1c13f99`, not tested on hardware.
 
 The [Voice Incubator](../../components/voice-incubator/behavior.md) already streams (read from the code of firmware `4769443`, not tested): the app streams voice responses to the satellite, Music Assistant streams music to it via Sendspin, and the [firmware](../../components/voice-incubator-firmware/behavior.md) ducks the music on the device. Home Assistant TTS is still fetched by URL, some device sounds are local files. Its app also has voice commands that pause or change the volume of Music Assistant players by room.
