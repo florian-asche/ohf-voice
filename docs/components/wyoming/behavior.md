@@ -15,3 +15,7 @@ Protocol between Home Assistant and speech services.
 - Event groups cover audio, speech-to-text, text-to-speech, wake word, VAD, intent handling and satellites.
 - `context` can carry `conversation_id`, `device_id`, `satellite_id`.
 - **No authentication or encryption**; trusted networks only.
+
+## Status
+
+How far this page is documented and checked: deep dive [#85](https://github.com/florian-asche/ohf-voice/issues/85).

@@ -15,3 +15,7 @@ Sentences and matcher of the built-in conversation agent.
 - `intents` holds sentence templates, lists and responses per language.
 - `HassIL` matches a text against them and returns intent and slots (name, area, …); Home Assistant then runs the intent.
 - Only what matches a template is understood; for free phrasing another conversation agent is needed.
+
+## Status
+
+How far this page is documented and checked: deep dive [#82](https://github.com/florian-asche/ohf-voice/issues/82).

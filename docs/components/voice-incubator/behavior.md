@@ -66,3 +66,7 @@ flowchart TD
 - First start downloads about 530 MB of models (English).
 
 Design and measurements: [DESIGN.md](https://github.com/OHF-Voice/voice-incubator/blob/main/DESIGN.md).
+
+## Status
+
+How far this page is documented and checked: deep dive [#58](https://github.com/florian-asche/ohf-voice/issues/58).

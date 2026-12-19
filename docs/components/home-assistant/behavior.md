@@ -25,3 +25,7 @@ The hub: connects satellites and speech services.
 - `conversation` hands the text to the built-in agent ([intents](../intents/behavior.md)) or another one.
 - The `esphome` integration starts a run when the satellite asks, sends it events, manages wake word selection and timers.
 - If several satellites hear one wake word, the first one wins.
+
+## Status
+
+How far this page is documented and checked: deep dive [#46](https://github.com/florian-asche/ohf-voice/issues/46).

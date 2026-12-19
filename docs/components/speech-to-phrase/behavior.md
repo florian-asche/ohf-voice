@@ -44,3 +44,7 @@ flowchart LR
 - **End of command:** Home Assistant by default; optionally its own voice activity detection (`vad_enabled`, 0.7 s silence).
 - **Languages:** ca, cs, de, en, es, fr, it, nl; one at a time. English uses Parakeet TDT-CTC 110M, included in the image.
 - **Debug mode** shows what was heard and the score, and returns empty text so nothing is executed.
+
+## Status
+
+How far this page is documented and checked: deep dive [#76](https://github.com/florian-asche/ohf-voice/issues/76).

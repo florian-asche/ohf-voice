@@ -18,7 +18,7 @@ def git(*args):
 
 
 def shared(path):
-    return path in ("README.md", "behavior.md", "TODO.md") or (path.startswith("docs/") and path.endswith(".md"))
+    return path in ("README.md", "behavior.md") or (path.startswith("docs/") and path.endswith(".md"))
 
 
 def switch(branch, path):
