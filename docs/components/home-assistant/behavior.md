@@ -11,6 +11,7 @@
 > | 🟡 | Partial transcripts in the pipeline | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
 > | 🟡 | Internal URL for satellite media | [Reachable answer audio](../../improvements/transport/reachable-answer-audio.md) |
 > | 🟡 | Clean-up of debug recordings | [Clean up debug recordings](../../improvements/other/debug-recordings.md) |
+> | 🟡 | Conversation agents that hear and speak | [Audio in and out for conversation agents](../../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Stop a ringing timer from the UI | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
 > | 🔵 | Voice ID per person | [Set up your voice](../../improvements/voice-id/set-up-your-voice.md) |
 > | 🔵 | Activity shows who spoke | [See who spoke](../../improvements/voice-id/see-who-spoke.md) |
