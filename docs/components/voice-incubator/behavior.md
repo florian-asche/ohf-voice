@@ -8,6 +8,7 @@
 > |:-:|---|---|
 > | 🔵 | A separate Voice V2 alpha app; the incubator is an experimental app of this kind | [Voice V2 alpha](../../improvements/architecture/voice-v2-alpha.md) |
 > | 🟣 | Its app timers and announcements would become the normal way | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
+> | 🟣 | Onboarding for new users | [Onboarding for new Voice Incubator users](../../improvements/setup/incubator-onboarding.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
