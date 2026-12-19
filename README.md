@@ -52,6 +52,7 @@
 > | 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped | [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
 > | 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | After a restart Voice PE does not know its timers | Loads them at start and rings again, like LVA | – |
 > | 🔵 | **[Say which timer finished](docs/improvements/timers/name-the-timer.md)** | A finished timer only plays a sound | The device says the timer's name | [voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676) |
+> | 🟣 | **[Timers and announcements move into the voice app](docs/improvements/timers/timers-in-the-voice-app.md)** | Core handles timers and announcements | The voice app does, synchronized with Core | [comment on voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676#issuecomment-7857703536) |
 >
 > <details>
 > <summary>All 4 backlog issues of this epic: who, what it affects, state</summary>

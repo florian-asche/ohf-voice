@@ -6,6 +6,7 @@
 >
 > | | Change | Topic |
 > |:-:|---|---|
+> | 🟣 | Timers come from the voice app | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🔴 | UDP audio is deprecated (state Streaming) | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 > | 🔴 | Answer audio for `speaker:` is deprecated (state Responding) | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 > | 🟡 | Wake words from the device's own playback are ignored | [Better Voice PE audio](../../improvements/audio/voice-pe-audio.md) |

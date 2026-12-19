@@ -18,6 +18,7 @@
 > | 🔵 | Sentence triggers move to the conversation agent | [Flexible sentence triggers](../../improvements/conversation/sentence-triggers.md) |
 > | 🔵 | Template function `exposed_entities` | [Template function for exposed entities](../../improvements/other/exposed-entities.md) |
 > | 🔵 | Better setup wizard | [A better setup wizard](../../improvements/setup/setup-wizard.md) |
+> | 🟣 | Timers and announcements leave Core for the voice app | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

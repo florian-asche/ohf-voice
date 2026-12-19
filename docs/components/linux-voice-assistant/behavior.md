@@ -9,6 +9,7 @@
 > | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
 > | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
 > | 🔵 | Calibration, sensitivity slider and beamforming | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
+> | 🟣 | Timers come from the voice app, chime from the announcement pipeline | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
