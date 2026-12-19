@@ -24,3 +24,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Model
 
 - The maintainer runs the work in this repository with Claude Sonnet 5.5 at medium effort.
+
+## Scope
+
+- Only architecture topics are documented: changes to how an application is built or how it works. Organizational matters (naming, branding, repository texts) are left out, also when they are open backlog issues.
