@@ -22,4 +22,4 @@ flowchart LR
 
 Builds on [Set up your voice](set-up-your-voice.md): the Activity of a controlled device names the person who spoke.
 
-[← All improvements](../../../README.md#epic-voice-id)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-voice-id)

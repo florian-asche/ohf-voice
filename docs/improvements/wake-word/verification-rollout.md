@@ -23,4 +23,4 @@ flowchart LR
 
 [#124](https://github.com/OHF-Voice/backlog-issues/issues/124) (protocol, discovery) and [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) (Labs toggle, Voice PE beta) are still open although the app already has a protocol, discovery and the preview feature.
 
-[← All improvements](../../../README.md#epic-wake-word)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-wake-word)

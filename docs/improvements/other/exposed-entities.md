@@ -19,4 +19,4 @@ flowchart LR
   classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
 
-[← All improvements](../../../README.md#epic-other)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-other)

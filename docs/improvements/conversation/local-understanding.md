@@ -30,4 +30,4 @@ Today: [sentence templates](../../components/intents/behavior.md), optionally an
 
 Research: a fine-tuned small model as local intent engine ([#92](https://github.com/OHF-Voice/backlog-issues/issues/92)).
 
-[← All improvements](../../../README.md#epic-conversation)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-conversation)

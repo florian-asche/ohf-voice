@@ -4,7 +4,7 @@
 
 | Today | Wanted |
 |---|---|
-| New users follow written steps across three repositories | New users are onboarded in Voice Incubator |
+| New users follow written steps across three repositories | Voice Incubator guides them through setup, the first satellite, first commands and room names |
 
 ## 1. Current state
 
@@ -24,11 +24,16 @@ flowchart LR
 
 ## 2. What changes
 
-| Part | Change |
-|---|---|
-| [Voice Incubator app](../../components/voice-incubator/behavior.md) | Onboarding for new users |
+The onboarding in the [Voice Incubator app](../../components/voice-incubator/behavior.md) leads through:
 
-Open: what the onboarding covers (for example the steps above, a first satellite, first commands, names of areas and devices) and where it starts.
+| # | Step | Result |
+|:-:|---|---|
+| 1 | Setup | Language, models and integration are in place |
+| 2 | First satellite | A Voice PE is flashed, on the Wi-Fi and connected |
+| 3 | First commands | The user has commands that work |
+| 4 | Room names | Areas have the names people say |
+
+Open: where the onboarding starts, and how much of the steps done outside the app (HACS, flashing) it can take over.
 
 Related: [A better setup wizard](setup-wizard.md), [Audio settings set themselves](automatic-audio-settings.md).
 
@@ -38,11 +43,11 @@ Related: [A better setup wizard](setup-wizard.md), [Audio settings set themselve
 
 ```mermaid
 flowchart LR
-  N["New user"]:::now --> O["Onboarding in Voice Incubator"]:::idea --> R["First satellite answers"]:::now
+  N["New user"]:::now --> S["Setup"]:::idea --> F["First satellite"]:::idea --> C["First commands"]:::idea --> R["Room names"]:::idea
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
 
 A new user gets to a working voice satellite without piecing the steps together.
 
-[← All improvements](../../../README.md#epic-setup)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-setup)

@@ -24,4 +24,4 @@ With TLS in Home Assistant a satellite may receive the external URL, cannot reac
 
 Related: [Stream the answer](stream-the-answer.md).
 
-[← All improvements](../../../README.md#epic-transport)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-transport)

@@ -34,4 +34,4 @@ flowchart LR
 - [Audio in and out for conversation agents](../conversation/audio-in-audio-out.md): a continuous (full duplex) audio mode for satellites was proposed as a follow-up there.
 - [ESPHome](../../components/esphome/behavior.md) and [Voice PE](../../components/voice-pe/behavior.md) get the component.
 
-[← All improvements](../../../README.md#epic-architecture)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-architecture)

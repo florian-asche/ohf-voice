@@ -21,4 +21,4 @@ flowchart LR
 
 Further idea: [Timers and announcements move into the voice app](timers-in-the-voice-app.md).
 
-[← All improvements](../../../README.md#epic-timers)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-timers)

@@ -26,4 +26,4 @@ Builds on [Set up your voice](set-up-your-voice.md).
 - Custom sentences that react to who said them.
 - Automations that react to who is talking to a satellite.
 
-[← All improvements](../../../README.md#epic-voice-id)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-voice-id)

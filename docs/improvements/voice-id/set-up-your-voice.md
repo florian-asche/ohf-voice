@@ -28,4 +28,4 @@ The [Voice Incubator](../../components/voice-incubator/behavior.md) already iden
 - Voice prints stay local; removing Voice ID deletes them.
 - Open: where the person speaks during setup (satellite, phone or browser).
 
-[← All improvements](../../../README.md#epic-voice-id)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-voice-id)

@@ -75,4 +75,4 @@ flowchart LR
 
 A new satellite sounds right and reacts reliably without manual tuning.
 
-[← All improvements](../../../README.md#epic-setup)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-setup)

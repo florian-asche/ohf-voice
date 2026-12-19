@@ -58,4 +58,4 @@ flowchart LR
 
 "stop" means "be quiet", whatever is making the noise.
 
-[← All improvements](../../../README.md#epic-conversation)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-conversation)

@@ -31,4 +31,4 @@ The way out of Labs goes through a [new ESPHome voice component](new-esphome-voi
 
 Develop and maintain the logic of the devices at the end of the chain too: a simple documentation of how a device should react would help everyone who builds similar products for Home Assistant.
 
-[← All improvements](../../../README.md#epic-architecture)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-architecture)
