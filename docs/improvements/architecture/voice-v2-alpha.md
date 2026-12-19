@@ -21,6 +21,14 @@ flowchart LR
 
 ## Details
 
-A separate app to try reworks of conversation, speech-to-text, wake word and audio pipeline; it has to work with Voice PE. The [Voice Incubator](../../components/voice-incubator/behavior.md) is an experimental app of this kind.
+A separate app to try reworks of conversation, speech-to-text, wake word and audio pipeline; it has to work with Voice PE. The [Voice Incubator](../../components/voice-incubator/behavior.md) is an experimental app of this kind, and prototyping happens there.
+
+The way out of Labs goes through a [new ESPHome voice component](new-esphome-voice-component.md) ([status of 2026-12-16](https://github.com/orgs/OHF-Voice/projects/2/views/1?pane=info&statusUpdateId=380327)).
+
+## Documented device behavior
+
+🟣 idea by florian-asche ([comment on #84](https://github.com/OHF-Voice/backlog-issues/issues/84))
+
+Develop and maintain the logic of the devices at the end of the chain too: a simple documentation of how a device should react would help everyone who builds similar products for Home Assistant.
 
 [← All improvements](../../../README.md#epic-architecture)

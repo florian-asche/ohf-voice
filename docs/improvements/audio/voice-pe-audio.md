@@ -28,6 +28,13 @@ flowchart LR
 | Echo cancellation ignores the volume | [xmos#13](https://github.com/esphome/voice-kit-xmos-firmware/pull/13), [voice-pe#682](https://github.com/esphome/home-assistant-voice-pe/pull/682) | first merged, second open |
 | Automatic gain gets stuck | [xmos#14](https://github.com/esphome/voice-kit-xmos-firmware/pull/14) | merged 2026-12-16 |
 
+| Automatic gain should be dropped: it is usually too aggressive ([findings in #88](https://github.com/OHF-Voice/backlog-issues/issues/88)) | named in the [project status](https://github.com/orgs/OHF-Voice/projects/2/views/1?pane=info&statusUpdateId=380327) | in review |
+| Commands to hold, limit or set the gain from ESPHome | [xmos#21](https://github.com/esphome/voice-kit-xmos-firmware/pull/21), [xmos#22](https://github.com/esphome/voice-kit-xmos-firmware/pull/22) | merged |
+| Newer audio library with fixes from XMOS (`lib_voice` 2.0.0) | [xmos#24](https://github.com/esphome/voice-kit-xmos-firmware/pull/24) | being tested |
+| One echo reference channel for the mono speaker | [voice-pe#689](https://github.com/esphome/home-assistant-voice-pe/pull/689) | open |
+
+The same findings say noise suppression hurts echo cancellation and should be off while an answer or announcement plays.
+
 Merged does not mean it is in a released Voice PE firmware.
 
 [← All improvements](../../../README.md#epic-audio)

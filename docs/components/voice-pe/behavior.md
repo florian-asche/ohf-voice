@@ -12,7 +12,8 @@
 > | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
 > | 🟣 | Chime from the announcement pipeline instead of the own ringtone | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Load timers at start | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
-> | 🟣 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
+> | 🔵 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
+> | 🔵 | New voice component, confirmation sound instead of waiting for a beep | [New ESPHome voice component](../../improvements/architecture/new-esphome-voice-component.md) |
 > | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away

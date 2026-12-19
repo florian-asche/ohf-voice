@@ -9,6 +9,7 @@
 > | 🟡 | Out of preview, tested with Voice PE | [Wake word verification for everyone](../../improvements/wake-word/verification-rollout.md) |
 > | 🟡 | Takes over splitting and end of speech from Home Assistant | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
 > | 🟡 | Second check by partial transcript | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
+> | 🟡 | Only verifies the wake word for such agents | [Audio in and out for conversation agents](../../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Gain and noise filtering | [Audio processing in the app](../../improvements/audio/processing-in-app.md) |
 > | 🔵 | Voice ID | [Set up your voice](../../improvements/voice-id/set-up-your-voice.md) |
 >

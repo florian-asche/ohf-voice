@@ -135,10 +135,11 @@
 > | 🔵 | **[Ask for missing details](docs/improvements/conversation/missing-details.md)** | "Set a timer" has no duration | Assist asks "For how long?" | [#11](https://github.com/OHF-Voice/backlog-issues/issues/11) |
 > | 🔵 | **[Smarter local understanding](docs/improvements/conversation/local-understanding.md)** | Sentence templates | Local models matching the hardware | [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92) |
 > | 🔵 | **[Flexible sentence triggers](docs/improvements/conversation/sentence-triggers.md)** | Triggers match their sentences | The agent also understands similar wording | [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) |
+> | 🟡 | **[Audio in and out for conversation agents](docs/improvements/conversation/audio-in-audio-out.md)** | Agents work with text only | Agents hear and speak | [#119](https://github.com/OHF-Voice/backlog-issues/issues/119), [core#188283](https://github.com/home-assistant/core/pull/188283) |
 > | 🟣 | **[Commands depend on the context](docs/improvements/conversation/stop-by-context.md)** | "stop" or "weiter" always mean the same | The situation decides, for example whether something is playing | [intents#4289](https://github.com/OHF-Voice/intents/pull/4289) |
 >
 > <details>
-> <summary>All 5 backlog issues of this epic: who, what it affects, state</summary>
+> <summary>All 6 backlog issues of this epic: who, what it affects, state</summary>
 >
 > | Issue | Improvement | Idea by | Affects | Opened | Status |
 > |---|---|---|---|---|---|
@@ -146,6 +147,7 @@
 > | [#11](https://github.com/OHF-Voice/backlog-issues/issues/11) | Ask for missing details | jlpouffier | [Intents](docs/components/intents/behavior.md) | 2025-04-30 | Idea with proof of concept |
 > | [#85](https://github.com/OHF-Voice/backlog-issues/issues/85) | Conversation epic: local engines by hardware class | laupalombi | [Intents](docs/components/intents/behavior.md) | 2026-05-14 | Epic open |
 > | [#92](https://github.com/OHF-Voice/backlog-issues/issues/92) | Fine-tune a small language model as local intent engine | chrisuthe | [Home Assistant](docs/components/home-assistant/behavior.md) | 2026-09-16 | Research |
+> | [#119](https://github.com/OHF-Voice/backlog-issues/issues/119) | Audio input and output for conversation agents | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md) | 2026-10-26 | Closed, merged ([core#188283](https://github.com/home-assistant/core/pull/188283)), not released |
 > | [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) | Sentence triggers handled by the conversation agent | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md), [Intents](docs/components/intents/behavior.md) | 2026-11-19 | Open |
 >
 > </details>
@@ -163,6 +165,7 @@
 > | 🟡 | **[A leaner pipeline](docs/improvements/architecture/leaner-pipeline.md)** | Home Assistant processes audio itself | Audio work moves into the voice app | [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) |
 > | 🔵 | **[Music independent of the satellite](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
 > | 🔵 | **[Voice V2 alpha](docs/improvements/architecture/voice-v2-alpha.md)** | Reworks happen in the existing parts | A separate app to try them | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
+> | 🔵 | **[New ESPHome voice component](docs/improvements/architecture/new-esphome-voice-component.md)** | One turn at a time, wait for the beep | Audio streams both ways, then leaves Labs | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 >
 > <details>
 > <summary>All 3 backlog issues of this epic: who, what it affects, state</summary>
@@ -212,7 +215,7 @@
 > | | Topic | Today | Wanted | Backlog issues |
 > |:-:|---|---|---|---|
 > | 🟡 | **[Reachable answer audio](docs/improvements/transport/reachable-answer-audio.md)** | Satellite may get an unreachable URL and stays silent | The internal URL is preferred | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
-> | 🟣 | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
+> | 🔵 | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
 >
 > <details>
 > <summary>All 1 backlog issues of this epic: who, what it affects, state</summary>

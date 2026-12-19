@@ -8,6 +8,7 @@
 > |:-:|---|---|
 > | 🟡 | Standard: audio processing moves into a voice app | [A leaner pipeline](../improvements/architecture/leaner-pipeline.md) |
 > | 🟡 | Second verification: out of preview, second check by transcript | [Wake word verification for everyone](../improvements/wake-word/verification-rollout.md) |
+> | 🟡 | Agents that hear and speak replace speech-to-text and text-to-speech | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Voice ID | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
@@ -30,13 +31,14 @@ flowchart LR
   HA -.-> CL["Audio processing in Home Assistant"]
   STT -.-> P["Partial transcripts"]
   S -.-> ID["Who is speaking"]
+  HA -.-> AG["Agent that hears and speaks,<br/>no speech-to-text and text-to-speech"]
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
   classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
   classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
   class S,HA,STT,C,TTS now
-  class VA,P wip
+  class VA,P,AG wip
   class ID filed
   class CL gone
 ```
