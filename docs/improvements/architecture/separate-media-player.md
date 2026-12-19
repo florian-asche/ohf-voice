@@ -97,6 +97,29 @@ flowchart LR
 
 Without Music Assistant, the fallback server does the same with the same library.
 
+Ducking and unducking then, for the whole room:
+
+```mermaid
+sequenceDiagram
+  participant U as User
+  participant S as Voice PE
+  participant HA as Home Assistant
+  participant MA as Music Assistant
+  participant P as Other players in the room
+  U->>S: wake word
+  S->>HA: voice process starts
+  HA->>MA: speaker X in a voice process: start
+  MA->>MA: find the room of speaker X
+  MA->>S: duck (media player of the Voice PE)
+  MA->>P: duck
+  S->>HA: speech
+  HA->>S: answer, played by the voice player
+  S->>HA: voice process ends
+  HA->>MA: speaker X: end
+  MA->>S: unduck
+  MA->>P: unduck
+```
+
 ## Open questions
 
 - What does the fallback Sendspin server need to support?
