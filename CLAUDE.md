@@ -18,7 +18,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Improvement topics
 - Every topic has a diagram: what exists today neutral, new parts colored by state (🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).
-- The overview of topics is in the README on `proposals`. `main` shows no epics, topics or goals.
+- The overview of topics and issues is in the README on `proposals` ("Where it should go"); a new issue also goes into the folded issue table of its epic. `main` shows no epics, topics or goals.
 
 ## Suggestions by florian-asche
 - Each of their suggestion pages has three parts: 1. Current state, 2. What changes, 3. Target state, each state with a diagram.
