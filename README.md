@@ -34,8 +34,6 @@
 > [!TIP]
 > ## 💡 Suggestions by florian-asche
 > **[→ My own ideas and filed issues on one page](docs/improvements/florian-asche.md)**
->
-> 🔵 [Stop a ringing timer](docs/improvements/timers/stop-ringing.md) · 🔵 [Music independent of the satellite](docs/improvements/architecture/separate-media-player.md) · 🟣 [Timers survive a restart](docs/improvements/timers/survive-restart.md) · 🟣 [Stream the answer](docs/improvements/transport/stream-the-answer.md) · 🟣 [Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)
 
 > [!IMPORTANT]
 > 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
