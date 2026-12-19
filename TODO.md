@@ -1,6 +1,6 @@
 # TODO
 
-- [ ] **Design the future architecture** (on the branch `design/future-architecture`, not on `main`).
+- [ ] **Design the future architecture** (on the branch `proposals`, not on `main`).
 
 ## Current-state documentation
 

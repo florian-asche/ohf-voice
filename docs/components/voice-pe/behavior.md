@@ -74,6 +74,45 @@ idle → waiting for command → listening → thinking → replying; also not r
 
 ## Timers
 
-Ringing repeats the sound and stops after 15 minutes at the latest.
+Timers are created by voice and belong to Home Assistant. The device gets every change as an event and keeps its own copy in memory, which is what it displays and rings.
 
-Timers are kept in memory only and are not loaded from Home Assistant at start, so a restart loses them on the device (from the code, not tested).
+```mermaid
+sequenceDiagram
+  actor U as User
+  participant V as Voice PE
+  participant HA as Home Assistant
+  U->>V: "Set a timer for 5 minutes"
+  V->>HA: voice command
+  HA-->>V: timer started
+  V->>V: counts down every second, LED ring shows it
+  HA-->>V: timer updated or cancelled
+  HA-->>V: timer finished
+  V->>V: "Timer ringing" on, repeats the sound
+  U->>V: "stop", wake word or center button
+  V->>V: "Timer ringing" off
+  V-->>HA: state of the "Timer ringing" switch
+```
+
+**While running**
+
+- The LED ring empties with the remaining time. With several timers it shows the active one with the least time left.
+- A voice interaction or another LED state takes precedence over the timer display.
+- The device counts down itself, but rings only when Home Assistant sends `finished`.
+
+**While ringing**
+
+- The finished sound repeats with a pause of 500 ms, music is lowered by 20 dB and the LED ring shows the ringing effect.
+- The "stop" word is enabled, and the lowered wake word cutoffs for verification are not used.
+- Stopped by "stop", a wake word, the center button, the "Timer ringing" switch, or after 15 minutes. Stopping it does not start a voice run.
+
+**"Timer ringing" switch**
+
+- One switch for the device, not one per timer: on while ringing.
+- Turning it off in Home Assistant stops the ringing; turning it on makes the device ring.
+- The finished timer is removed from the device's list at once, so ringing is only this switch.
+
+**Restart and disconnect**
+
+Timers are kept in memory only and are not loaded from Home Assistant at start, so a restart loses them on the device. Changes made while it is disconnected are not sent later.
+
+All of this is read from the firmware code, not tested on a device.
