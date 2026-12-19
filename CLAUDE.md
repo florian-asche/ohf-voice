@@ -31,6 +31,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Issues and documentation
 - Every issue that is opened, in this repository or elsewhere (for example `OHF-Voice/backlog-issues`), gets a link to its documentation page here (today and proposal), under a "Links" section of the issue.
 - Link the `proposals` URL of the section, and only once the page is pushed there. The page links the issue in return.
+- If the issue offers no way to add that section (someone else's issue) and a comment is written there for the maintainer, the comment includes the link to the documentation of the topic.
 
 ## Planning
 - Improvements are ordered as epic → issue → sub-issue. Start with the top-level (epic) view in ["Where it should go" in the README](https://github.com/florian-asche/ohf-voice/blob/proposals/README.md#-where-it-should-go); break an epic down only when asked.
