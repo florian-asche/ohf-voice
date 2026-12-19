@@ -127,7 +127,7 @@ sequenceDiagram
 
 | Step fails | What happens |
 |---|---|
-| Another satellite heard the same wake word first | run ends with `duplicate_wake_up_detected` |
+| Another satellite heard the same wake word first | run ends with `duplicate_wake_up_detected`, see [the nearest satellite answers](../improvements/wake-word/satellite-selection.md) |
 | Nobody speaks or nothing is recognized | error `stt-no-text-recognized`, no answer |
 | A new wake word or button during the run | the satellite stops or ignores it, depending on its firmware |
 | Connection to Home Assistant lost | the satellite drops the run |

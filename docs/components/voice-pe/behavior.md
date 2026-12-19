@@ -15,6 +15,7 @@
 > | 🔵 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
 > | 🔵 | New voice component, confirmation sound instead of waiting for a beep | [New ESPHome voice component](../../improvements/architecture/new-esphome-voice-component.md) |
 > | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
+> | 🟣 | Sends a score, wake sound after the decision | [The nearest satellite answers](../../improvements/wake-word/satellite-selection.md) |
 >
 > ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

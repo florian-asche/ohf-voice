@@ -4,6 +4,7 @@ Ideas that go beyond the text of the filed backlog issues. None of them is decid
 
 | Epic | Suggestion | Idea by | Where raised | Affects | Status |
 |---|---|---|---|---|---|
+| Wake word | [The nearest satellite answers](wake-word/satellite-selection.md) | florian-asche | this repository | Home Assistant, ESPHome, all satellites | Idea |
 | Timers | [Voice PE loads its timers at start, like LVA](timers/survive-restart.md) | florian-asche | this repository | ESPHome, Voice PE | Gap seen in the code, not tested |
 | Timers | [Timers and announcements move into the voice app](timers/timers-in-the-voice-app.md) | florian-asche | [comment on voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676#issuecomment-7857703536) | Home Assistant, voice app, all satellites | Idea |
 | Audio transport | [Stream the answer audio instead of fetching and playing a file](transport/stream-the-answer.md) | florian-asche | [comment on backlog#139](https://github.com/OHF-Voice/backlog-issues/issues/139#issuecomment-7856233367) | ESPHome, Voice PE, Home Assistant | Planned with the new ESPHome voice component |
