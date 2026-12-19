@@ -4,35 +4,55 @@
 
 | Today | Wanted |
 |---|---|
-| Voice PE forgets its timers | Loads them at start and rings again, like LVA |
+| After a restart Voice PE does not know its timers | Loads them at start and rings again, like LVA |
+
+## 1. Current state
+
+Voice PE keeps timers in memory only. Home Assistant sends changes, but no list on connect. After a restart the device does not show running timers until Home Assistant sends an event for them. It rings if it is connected when the timer ends; a timer that ends while it is away does not ring. (From the code, not tested on a device.)
+
+```mermaid
+sequenceDiagram
+  participant V as Voice PE
+  participant HA as Home Assistant
+  HA-->>V: timer started
+  V->>V: restarts, timer is gone
+  V->>HA: connects
+  Note over V,HA: no timer list is sent or asked for
+  V->>V: running timer is not shown
+  HA-->>V: timer finished
+  V->>V: rings, only if connected at that moment
+```
+
+[LVA](../../components/linux-voice-assistant/behavior.md) already does it: it stores its timers and asks Home Assistant for the list after every connect (`timer_list.get_timers`, needs the option to perform Home Assistant actions).
+
+## 2. What changes
+
+| Where | Change |
+|---|---|
+| [ESPHome](../../components/esphome/behavior.md) / [Voice PE](../../components/voice-pe/behavior.md) | After connecting, ask Home Assistant for the device's timers and take them over |
+| Voice PE | A timer whose time ran out in the meantime rings |
+
+Reference: the [flow "sync with Home Assistant" in linux-voice-assistant#590](https://github.com/OHF-Voice/linux-voice-assistant/issues/590#issuecomment-7206768689) shows step by step how LVA loads and merges the list.
+
+Open: whether the device asks, as LVA does, or Home Assistant sends the list on connect. To do: confirm the current state on a device.
+
+## 3. Target state
 
 ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
 
 ```mermaid
-flowchart LR
-  B["Voice PE restarts"]:::now --> C["connects to Home Assistant"]:::now
-  C -.-> L["loads its timers"]:::idea
-  L -.-> R["rings again"]:::idea
-  TL["timer_list in Home Assistant"]:::now -.-> L
-  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
-  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
-  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
-  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+sequenceDiagram
+  participant V as Voice PE
+  participant HA as Home Assistant
+  V->>V: restarts
+  V->>HA: connects
+  rect rgba(147, 51, 234, 0.25)
+  V->>HA: get my timers (new)
+  HA-->>V: timer list (new)
+  V->>V: counts down again, rings what is due (new)
+  end
 ```
 
-## Details
-
-Idea by florian-asche: like LVA, a Voice PE should get its timers from Home Assistant when it starts, and ring again.
-
-| | Today, from the code (not tested on a device) |
-|---|---|
-| [LVA](../../components/linux-voice-assistant/behavior.md) | Stores its timers; after every connect asks Home Assistant for the list (`timer_list.get_timers`, needs the option to perform Home Assistant actions) and rings again |
-| [ESPHome](../../components/esphome/behavior.md) / [Voice PE](../../components/voice-pe/behavior.md) | Keeps timers in memory only and does not ask for them; Home Assistant sends changes only, none on connect. After a restart the device has no timers |
-
-## Reference: how LVA does it
-
-Linux Voice Assistant already solves this: the [flow \"sync with Home Assistant\" in linux-voice-assistant#590](https://github.com/OHF-Voice/linux-voice-assistant/issues/590#issuecomment-7206768689) shows step by step how the timer list is loaded after every connect, also at start, and merged with the own list.
-
-To do: confirm on a device.
+After a restart the running timers are shown again, and none is missed, on Voice PE as on LVA.
 
 [← All improvements](../../../README.md#epic-timers)

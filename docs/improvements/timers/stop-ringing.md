@@ -6,23 +6,36 @@
 |---|---|
 | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped |
 
-## Details
+## 1. Current state
 
-**Today:** a finished timer rings. `finished` is final, there is no "ringing" state, and cancelling a finished timer does nothing. Only the device can stop it (stop word, wake word, button).
+A finished timer rings. `finished` is final, there is no "ringing" state, and cancelling a finished timer does nothing. Only the device can stop it (stop word, wake word, button).
 
 ```mermaid
 sequenceDiagram
-  participant D as Dashboard or automation
+  participant U as Home Assistant UI
   participant HA as Home Assistant
   participant S as Satellite
   HA-->>S: timer finished
   S->>S: rings
-  D->>HA: cancel timer
+  U->>HA: cancel timer
   Note over HA: ignored, timer is finished
   S->>S: stopped only on the device
 ```
 
-**Proposed:** two things, nothing else.
+The "Timer ringing" switch of Voice PE ([voice-pe#677](https://github.com/esphome/home-assistant-voice-pe/pull/677)) and [LVA](../../components/linux-voice-assistant/behavior.md) stops the ringing from Home Assistant, but it belongs to the device, not to a timer. The [Incubator integration](../../components/voice-incubator-integration/behavior.md) has such a switch per area.
+
+## 2. What changes
+
+Two things, nothing else:
+
+| # | Direction | Change |
+|---|---|---|
+| 1 | Satellite → Home Assistant | When the ringing is stopped on the device, the timer in Home Assistant shows that |
+| 2 | Home Assistant → satellite | ✕ on a ringing timer stops the ringing on the device |
+
+Cancelling a running timer already works. Synchronizing after a reconnect is not part of this. How the two messages are transported is open.
+
+## 3. Target state
 
 ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
 
@@ -45,13 +58,7 @@ sequenceDiagram
   end
 ```
 
-Cancelling a running timer already works. Synchronizing after a reconnect is not part of this.
-
-**Already there:**
-
-- Voice PE: a "Timer ringing" switch in Home Assistant ([voice-pe#677](https://github.com/esphome/home-assistant-voice-pe/pull/677), merged 2026-12-03). One switch for the device, not per timer.
-- [LVA](../../components/linux-voice-assistant/behavior.md) has a "Timer ringing" switch too.
-- The [Incubator integration](../../components/voice-incubator-integration/behavior.md) has a "Timer ringing" switch per area.
+Home Assistant always knows whether a timer is still ringing, and the ringing can be stopped from both sides.
 
 Related: announcing the timer's name when it finishes ([voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676)).
 

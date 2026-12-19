@@ -16,6 +16,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - The overview of topics is in the README on `proposals`. `main` shows no epics, topics or goals.
 
 ## Suggestions by florian-asche
+- Each of their suggestion pages has three parts: 1. Current state, 2. What changes, 3. Target state, each state with a diagram.
 - A new suggestion or issue by florian-asche is also listed in `docs/improvements/florian-asche.md` on `proposals`.
 
 ## Ideas
