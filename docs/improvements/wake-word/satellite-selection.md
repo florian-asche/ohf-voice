@@ -1,6 +1,6 @@
 # The nearest satellite answers
 
-🟣 idea · Epic: 🗣️ Wake word and transcripts · Idea by: florian-asche · Not filed as a backlog issue
+🟣 idea · Epic: 🗣️ Wake word and transcripts · Idea by: florian-asche · Not filed as a backlog issue · Earlier request: [core#157762](https://github.com/home-assistant/core/issues/157762) (closed as not planned)
 
 | Today | Wanted |
 |---|---|
