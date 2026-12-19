@@ -19,7 +19,7 @@
 > | 🔵 | Template function `exposed_entities` | [Template function for exposed entities](../../improvements/other/exposed-entities.md) |
 > | 🔵 | Better setup wizard | [A better setup wizard](../../improvements/setup/setup-wizard.md) |
 > | 🟣 | Timers and announcements leave Core for the voice app | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
-> | 🟣 | "stop" handled by what is playing | ["Stop" depends on what is playing](../../improvements/conversation/stop-by-context.md) |
+> | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
