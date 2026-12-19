@@ -135,6 +135,7 @@
 > | 🔵 | **[Ask for missing details](docs/improvements/conversation/missing-details.md)** | "Set a timer" has no duration | Assist asks "For how long?" | [#11](https://github.com/OHF-Voice/backlog-issues/issues/11) |
 > | 🔵 | **[Smarter local understanding](docs/improvements/conversation/local-understanding.md)** | Sentence templates | Local models matching the hardware | [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92) |
 > | 🔵 | **[Flexible sentence triggers](docs/improvements/conversation/sentence-triggers.md)** | Triggers match their sentences | The agent also understands similar wording | [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) |
+> | 🟣 | **["Stop" depends on what is playing](docs/improvements/conversation/stop-by-context.md)** | A bare "stop" pauses media | Pauses media if something plays, otherwise cancels | [intents#4289](https://github.com/OHF-Voice/intents/pull/4289) |
 >
 > <details>
 > <summary>All 5 backlog issues of this epic: who, what it affects, state</summary>

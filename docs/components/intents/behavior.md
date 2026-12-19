@@ -9,6 +9,7 @@
 > | 🔵 | Ask for missing details | [Ask for missing details](../../improvements/conversation/missing-details.md) |
 > | 🔵 | Local engines by hardware | [Smarter local understanding](../../improvements/conversation/local-understanding.md) |
 > | 🔵 | Sentence triggers handled by the agent | [Flexible sentence triggers](../../improvements/conversation/sentence-triggers.md) |
+> | 🟣 | "stop" handled by what is playing | ["Stop" depends on what is playing](../../improvements/conversation/stop-by-context.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
