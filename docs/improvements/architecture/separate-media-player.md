@@ -63,44 +63,50 @@ The idea and the implementation in the Voice Incubator, streaming speech and mus
 
 | Part | Change |
 |---|---|
-| Ownership | The Sendspin team takes over the normal media player and develops it independently from voice |
-| Voice | Has its own player, independent from Sendspin, with the same controls and behavior |
-| Ducking | Sendspin ducks and unducks per device, per room and for the whole home. Example: an alarm rings and an announcement comes in; the alarm is ducked during the announcement and unducked afterwards |
+| Ownership | The Sendspin team also takes over the normal media player and develops it independently from voice |
+| Own player for voice | Voice has its own player, independent from Sendspin, but with the same controls and behavior |
+| Ducking | Sendspin provides ducking and unducking per device, per room and for the whole home. This is needed, for example, when an alarm is ringing and an announcement comes in: the alarm is ducked during the announcement and unducked afterwards |
 | Volume | Controlled consistently across both players |
-| Integration | The voice app reports voice activity to Home Assistant, which ducks and unducks through the server the media players are connected to (Music Assistant or fallback) |
-| Local ducking | On its own device, the voice player ducks the media player right away on the wake word |
+| Integration | Voice reports voice activity and keeps a connection to playback |
 
-### With and without Music Assistant
+### One protocol, with and without Music Assistant
 
-One protocol for both cases. The media player looks for a Music Assistant server. If there is none, it switches to a fallback mode and uses the same Sendspin protocol to connect to a minimal fallback Sendspin server, which provides control through an API. Nothing has to be developed twice, and music playback can be removed from the ESPHome protocol.
+The media player looks for a Music Assistant server. If there is none, it switches to a fallback mode and uses the same Sendspin protocol to connect to a minimal fallback Sendspin server, which provides control through an API. This avoids developing everything twice, and music playback can be removed from the ESPHome protocol.
 
-- The fallback would be a library that is included in the [Voice Incubator](../../components/voice-incubator/behavior.md), the [voice support app](../../components/voice-support/behavior.md) or [Home Assistant](../../components/home-assistant/behavior.md).
-- Because the music is streamed, playback is expected to start much faster: the whole file does not have to be downloaded first. Not verified, also not how much the current ESPHome player downloads before it starts.
+The alternative player would be a library that is included in the [Voice Incubator](../../components/voice-incubator/behavior.md), the [voice support app](../../components/voice-support/behavior.md) or [Home Assistant](../../components/home-assistant/behavior.md). Because the music is streamed, playback is expected to start much faster: the whole file does not have to be downloaded first (not verified).
 
 ## 3. Target state
 
 ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
-flowchart LR
-  MA["Music Assistant"]:::now -->|"either"| P1["Media player"]:::filed
-  FB["Fallback Sendspin server<br/>(library)"]:::filed -->|"or"| P1
-  P2["Voice player"]:::filed <--> V["Voice app"]:::now
-  P2 -->|"local ducking,<br/>same device"| P1
-  V -->|voice activity| HA["Home Assistant:<br/>rooms and home"]:::now
-  HA -->|"duck / unduck"| MA
-  HA -->|"duck / unduck"| FB
+flowchart TB
+  subgraph SS["Sendspin: one protocol"]
+    MA["Music Assistant"]:::now
+    FB["Fallback Sendspin server<br/>(library)"]:::filed
+    MP["Media player"]:::filed
+    CTL["Ducking and volume:<br/>device, room, home"]:::filed
+    MA -->|"either"| MP
+    FB -->|"or, without MA"| MP
+    CTL --> MP
+  end
+  subgraph V["Voice"]
+    APP["Voice side"]:::now
+    VP["Own voice player:<br/>speech, announcements, alarm"]:::filed
+    APP <-->|"streamed"| VP
+  end
+  APP -->|"voice activity"| CTL
+  CTL -->|"same controls"| VP
+  ESP["Music playback in the<br/>ESPHome protocol"]:::gone
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
-
-Ducking across rooms goes through Home Assistant: it knows areas and floors, and the way stays the same with and without Music Assistant.
 
 ## Open questions
 
-- Are the areas and floors of Home Assistant enough to group devices into rooms and homes?
-- Which ducking interface do Music Assistant and the fallback server offer to Home Assistant? Not checked what Music Assistant has today.
-- What does the fallback Sendspin server need to support? To play anything without Music Assistant, it has to stream the audio itself, not only control the player.
+- How are devices grouped into rooms and homes?
+- What does the fallback Sendspin server need to support?
 
 ## Discussion
 
