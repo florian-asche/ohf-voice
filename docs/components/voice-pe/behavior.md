@@ -9,7 +9,7 @@
 > | 🟡 | Fixes for echo, gain and own playback | [Better Voice PE audio](../../improvements/audio/voice-pe-audio.md) |
 > | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
 > | 🔵 | Say which timer finished | [Say which timer finished](../../improvements/timers/name-the-timer.md) |
-> | 🔵 | Music player and ducking move to Sendspin | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
+> | 🔵 | Music player and ducking move to Sendspin | [Media player independent from voice](../../improvements/architecture/separate-media-player.md) |
 > | 🟣 | Chime from the announcement pipeline instead of the own ringtone | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Load timers at start | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
 > | 🔵 | Stream the answer | [Stream the answer](../../improvements/transport/stream-the-answer.md) |

@@ -1,14 +1,14 @@
-# Music independent of the satellite
+# Media player independent from voice
 
 🔵 filed as issue · Epic: 🏗️ Architecture and media · Issues: [#132](https://github.com/OHF-Voice/backlog-issues/issues/132)
 
 | Today | Wanted |
 |---|---|
-| Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room |
+| Each satellite plays and ducks on its own | The Sendspin team owns the media player; Sendspin plays and ducks the room and the whole home |
 
 ## 1. Current state
 
-The satellite exposes the media player and owns playback, ducking and pausing. Sendspin runs beside it: LVA needs a control socket to duck it. A room with several devices has no common control.
+The satellite exposes the media player and owns playback, ducking and pausing. Music playback is a topic of its own, though: today it is almost entirely about Sendspin, and voice only needs to interact with it. Sendspin runs beside the satellite: LVA needs a control socket to duck it. A room or home with several devices has no common control for ducking or volume.
 
 ```mermaid
 flowchart LR
@@ -18,18 +18,26 @@ flowchart LR
   OTHER["Other player in the same room"]
 ```
 
+The [Voice Incubator](../../components/voice-incubator/behavior.md) already streams (read from the code of firmware `4769443`, not tested): the app streams voice responses to the satellite, Music Assistant streams music to it via Sendspin, and the [firmware](../../components/voice-incubator-firmware/behavior.md) ducks the music on the device. Home Assistant TTS is still fetched by URL, some device sounds are local files.
+
 ## 2. What changes
+
+The idea and the implementation in the Voice Incubator, streaming speech and music, are a good base. It also makes live communication in both directions possible later, see [backlog#103](https://github.com/OHF-Voice/backlog-issues/issues/103).
 
 | Part | Change |
 |---|---|
-| Voice satellite | No longer owns the media player, only reports voice activity |
-| Sendspin | Owns playback, volume, ducking and pausing |
-| ESPHome `media_player` | Moves into the Sendspin local media player app |
-| Room | A wake word on any device ducks all players of the room |
+| Ownership | The Sendspin team takes over the normal media player and develops it independently from voice |
+| Voice | Has its own player, independent from Sendspin, with the same controls and behavior |
+| Ducking | Sendspin ducks and unducks per device, per room and for the whole home. Example: an alarm rings and an announcement comes in; the alarm is ducked during the announcement and unducked afterwards |
+| Volume | Controlled consistently across both players |
+| Integration | Voice reports voice activity and keeps a connection to playback |
 
-Open: how the satellite tells Sendspin, how rooms are grouped, whether a fallback player stays for setups without Sendspin.
+### With and without Music Assistant
 
-A step already there: the [Local Audio app](../../components/local-audio/behavior.md) shares its control socket, so a voice satellite on the same host can duck and control the player.
+One protocol for both cases. The media player looks for a Music Assistant server. If there is none, it switches to a fallback mode and uses the same Sendspin protocol to connect to a minimal fallback Sendspin server, which provides control through an API. Nothing has to be developed twice, and music playback can be removed from the ESPHome protocol.
+
+- The fallback would be a library that is included in the [Voice Incubator](../../components/voice-incubator/behavior.md), the [voice support app](../../components/voice-support/behavior.md) or [Home Assistant](../../components/home-assistant/behavior.md).
+- Because the music is streamed, playback is expected to start much faster: the whole file does not have to be downloaded first. Not verified, also not how much the current ESPHome player downloads before it starts.
 
 ## 3. Target state
 
@@ -37,15 +45,31 @@ A step already there: the [Local Audio app](../../components/local-audio/behavio
 
 ```mermaid
 flowchart LR
-  W[Wake word]:::now --> S2["Satellite"]:::now
-  S2 -->|voice activity| SS2["Sendspin: playback, volume, ducking"]:::filed
-  SS2 --> P1["Player of the satellite"]:::filed
-  SS2 --> P2["Other players in the room"]:::filed
+  MA["Music Assistant"]:::now -->|Sendspin| P1["Media player"]:::filed
+  FB["Fallback Sendspin server<br/>(library)"]:::filed -.->|"Sendspin, without MA"| P1
+  V["Voice app"]:::now -->|speech| P2["Voice player"]:::filed
+  V -->|voice activity| C["Ducking and volume:<br/>device, room, home"]:::filed
+  C --> P1
+  C --> P2
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
-  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
 
-Satellite and music are independent, and the whole room gets quiet when someone speaks.
+A step already there: the [Local Audio app](../../components/local-audio/behavior.md) shares its control socket, so a voice satellite on the same host can duck and control the player.
+
+## Open questions
+
+- How are devices grouped into rooms and homes?
+- What does the fallback Sendspin server need to support? To play anything without Music Assistant, it has to stream the audio itself, not only control the player.
+
+## Discussion
+
+Concerns raised on [#132](https://github.com/OHF-Voice/backlog-issues/issues/132#issuecomment-7867522738), and the [reply](https://github.com/OHF-Voice/backlog-issues/issues/132#issuecomment-7869703187):
+
+| Concern | Answer |
+|---|---|
+| Satellite and media player share one volume | Separate players can still share the same controls |
+| Ducking would not work anymore | It becomes part of the Sendspin player, also across a room or the home |
+| No fallback when Music Assistant is offline | Fallback mode with a minimal Sendspin server, same protocol |
 
 [← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-architecture)

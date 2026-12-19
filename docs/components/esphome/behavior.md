@@ -14,6 +14,7 @@
 > | 🟣 | Load timers after connecting | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
 > | 🔵 | Answer audio over the open connection (state Responding) | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
 > | 🔵 | A second voice component: audio both ways, flexible events | [New ESPHome voice component](../../improvements/architecture/new-esphome-voice-component.md) |
+> | 🔵 | Music playback can be removed from the ESPHome protocol | [Media player independent from voice](../../improvements/architecture/separate-media-player.md) |
 >
 > ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

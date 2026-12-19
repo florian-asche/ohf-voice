@@ -7,7 +7,7 @@
 > | | Change | Topic |
 > |:-:|---|---|
 > | 🟡 | Compose runs the published image by default | [Standalone Compose project as the default](../../improvements/architecture/standalone-compose.md) |
-> | 🔵 | Sendspin plays and ducks the whole room | [Music independent of the satellite](../../improvements/architecture/separate-media-player.md) |
+> | 🔵 | Sendspin plays and ducks the whole room | [Media player independent from voice](../../improvements/architecture/separate-media-player.md) |
 >
 > ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

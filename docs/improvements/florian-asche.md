@@ -7,7 +7,7 @@ My own suggestions for Home Assistant Voice in one place. Each links to its page
 | | Suggestion | In short | Raised in |
 |:-:|---|---|---|
 | 🔵 | **[Stop a ringing timer from Home Assistant](timers/stop-ringing.md)** | ✕ in Home Assistant stops the ringing, and Home Assistant sees when it stopped | [backlog#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
-| 🔵 | **[Music independent of the satellite](architecture/separate-media-player.md)** | Sendspin plays and ducks the whole room | [backlog#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
+| 🔵 | **[Media player independent from voice](architecture/separate-media-player.md)** | Sendspin plays and ducks the room and the whole home | [backlog#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
 | 🟣 | **[Timers survive a restart](timers/survive-restart.md)** | Voice PE loads its timers at start and rings again, like LVA | this repository |
 | 🔵 | **[Stream the answer](transport/stream-the-answer.md)** | Answer audio comes over the open connection instead of a URL | [comment on backlog#139](https://github.com/OHF-Voice/backlog-issues/issues/139#issuecomment-7856233367) |
 | 🔵 | **[Audio settings set themselves](setup/automatic-audio-settings.md)** | The setup sets gain, echo cancellation, wake word sensitivity and more | [LVA#474](https://github.com/OHF-Voice/linux-voice-assistant/issues/474), [LVA#475](https://github.com/OHF-Voice/linux-voice-assistant/issues/475), [LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551) |
