@@ -166,6 +166,7 @@
 > | 🔵 | **[Music independent of the satellite](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
 > | 🔵 | **[Voice V2 alpha](docs/improvements/architecture/voice-v2-alpha.md)** | Reworks happen in the existing parts | A separate app to try them | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 > | 🔵 | **[New ESPHome voice component](docs/improvements/architecture/new-esphome-voice-component.md)** | One turn at a time, wait for the beep | Audio streams both ways, then leaves Labs | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
+> | 🟡 | **[Standalone Compose project as the default](docs/improvements/architecture/standalone-compose.md)** | Compose builds from source | Ready-to-use project with the published image | [local-audio-addon#69](https://github.com/music-assistant/local-audio-addon/pull/69) |
 >
 > <details>
 > <summary>All 3 backlog issues of this epic: who, what it affects, state</summary>

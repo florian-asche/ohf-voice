@@ -15,3 +15,4 @@ My own suggestions for Home Assistant Voice in one place. Each links to its page
 | 🟣 | **[Commands depend on the context](conversation/stop-by-context.md)** | "stop" and similar commands act by context, for example whether something is playing | [intents#4289](https://github.com/OHF-Voice/intents/pull/4289) |
 | 🟣 | **[Documented device behavior](architecture/voice-v2-alpha.md#documented-device-behavior)** | How a device should react, documented for everyone who builds one | [comment on backlog#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 | 🟣 | **[Onboarding for new Voice Incubator users](setup/incubator-onboarding.md)** | New users are onboarded in Voice Incubator | this repository |
+| 🟡 | **[Standalone Compose project as the default](architecture/standalone-compose.md)** | Local Audio runs from the published image; the same layout for all apps | [local-audio-addon#69](https://github.com/music-assistant/local-audio-addon/pull/69) |

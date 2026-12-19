@@ -11,3 +11,4 @@ Ideas that go beyond the text of the filed backlog issues. None of them is decid
 | Conversation | [Commands depend on the context](conversation/stop-by-context.md) | florian-asche | [intents#4289](https://github.com/OHF-Voice/intents/pull/4289) | Intents, Speech-to-Phrase, Home Assistant | Not filed as an issue |
 | Architecture and media | [Documented device behavior](architecture/voice-v2-alpha.md#documented-device-behavior) | florian-asche | [comment on backlog#84](https://github.com/OHF-Voice/backlog-issues/issues/84) | Satellites | Idea |
 | Device setup | [Onboarding for new Voice Incubator users](setup/incubator-onboarding.md) | florian-asche | this repository | Voice Incubator | Idea |
+| Architecture and media | [Standalone Compose project as the default](architecture/standalone-compose.md) | florian-asche | [local-audio-addon#69](https://github.com/music-assistant/local-audio-addon/pull/69) | Local Audio, later other apps | Pull request open |
