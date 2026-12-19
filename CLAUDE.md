@@ -100,3 +100,7 @@ Relevance for LVA work, confirmed by the maintainer on 2026-11-24 (not mentioned
 - no: voice-pe-alt-firmware, intents, hassil, intents-package, voice-datasets, wyoming-piper, wyoming-faster-whisper, speech-to-phrase, whisper-bidec (archived), piper1-gpl, sentence-stream, default-agent, sentence-transformers-agent, websocket-voice-assistant, icu-rbnf, gazetteer-matcher
 - undecided: app-voice-incubator, apps-experimental, apps-testing
 - also used here: https://github.com/OHF-Voice/lva-peripheral-controller
+
+## Links
+
+- Links to a branch or its overview, in chat, issues, comments and pages, use the branch start page: `https://github.com/florian-asche/ohf-voice/tree/proposals` (or `tree/main`), with `#anchor` for a section. Never `blob/<branch>/README.md`: there GitHub shows no box on the right. Single pages keep their `blob` URL.
