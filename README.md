@@ -238,6 +238,7 @@
 > |:-:|---|---|---|---|
 > | 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
 > | 🔵 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain, filters and thresholds chosen by hand | Setup measures and sets gain, echo cancellation, sensitivity and more | [LVA#474](https://github.com/OHF-Voice/linux-voice-assistant/issues/474), [LVA#475](https://github.com/OHF-Voice/linux-voice-assistant/issues/475), [LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551) |
+> | 🟣 | **[Onboarding for new Voice Incubator users](docs/improvements/setup/incubator-onboarding.md)** | Written steps, done by hand | Onboarding in Voice Incubator | – |
 >
 > <details>
 > <summary>All 4 issues of this epic: who, what it affects, state</summary>
