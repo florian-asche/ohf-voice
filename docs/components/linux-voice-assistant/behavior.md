@@ -10,6 +10,7 @@
 > | 🔵 | Music player and ducking move to Sendspin | [Media player independent from voice](../../improvements/architecture/separate-media-player.md) |
 > | 🔵 | Calibration, sensitivity slider and beamforming | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
 > | 🟣 | Timers come from the voice app, chime from the announcement pipeline | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
+> | 🟣 | Sends a score, wake sound after the decision | [The nearest satellite answers](../../improvements/wake-word/satellite-selection.md) |
 >
 > ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

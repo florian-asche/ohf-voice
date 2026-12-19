@@ -6,6 +6,7 @@ My own suggestions for Home Assistant Voice in one place. Each links to its page
 
 | | Suggestion | In short | Raised in |
 |:-:|---|---|---|
+| 🟣 | **[The nearest satellite answers](wake-word/satellite-selection.md)** | The satellite that heard the wake word best answers, also without a voice app | this repository |
 | 🔵 | **[Stop a ringing timer from Home Assistant](timers/stop-ringing.md)** | ✕ in Home Assistant stops the ringing, and Home Assistant sees when it stopped | [backlog#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
 | 🔵 | **[Media player independent from voice](architecture/separate-media-player.md)** | Sendspin plays and ducks the room and the whole home | [backlog#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
 | 🟣 | **[Timers survive a restart](timers/survive-restart.md)** | Voice PE loads its timers at start and rings again, like LVA | this repository |
