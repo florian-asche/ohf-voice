@@ -40,7 +40,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 |:-:|---|---|---|---|
 | 🟡 | **[Timers on dashboards](docs/improvements/timers/on-dashboards.md)** | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137) |
 | 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped | [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
-| 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | Voice PE forgets its timers | Loads them at start and rings again, like LVA | – |
+| 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | After a restart Voice PE does not know its timers | Loads them at start and rings again, like LVA | – |
 
 <a name="epic-wake-word"></a>
 
