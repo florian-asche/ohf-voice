@@ -115,6 +115,6 @@ sequenceDiagram
 
 **Restart and disconnect**
 
-Timers are kept in memory only and are not loaded from Home Assistant at start, so a restart loses them on the device. Changes made while it is disconnected are not sent later.
+Timers are kept in memory only and are not loaded from Home Assistant at start, so after a restart the device does not show running timers. It still rings if it is connected when Home Assistant sends `finished`. Events sent while it is disconnected are not repeated: a timer that ends then does not ring.
 
 All of this is read from the firmware code, not tested on a device.
