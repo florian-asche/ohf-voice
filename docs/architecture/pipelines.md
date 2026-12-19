@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/architecture/pipelines.md">🎯 Target (proposals)</a></p>
+
 # Voice pipelines
 
 Three ways from the wake word to the answer. Step by step: [flows](flows.md). Ports and protocols: [connections](connections.md).

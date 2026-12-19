@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/voice-incubator/behavior.md">🎯 Target (proposals)</a></p>
+
 # Voice Incubator app
 
 Experimental app that recognizes and answers voice commands itself. Not supported. Predecessor: *Voice Labs*.

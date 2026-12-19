@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/home-assistant/behavior.md">🎯 Target (proposals)</a></p>
+
 # Home Assistant (voice parts)
 
 The hub: connects satellites and speech services.

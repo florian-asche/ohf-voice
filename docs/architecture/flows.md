@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/architecture/flows.md">🎯 Target (proposals)</a></p>
+
 # Flows
 
 Step by step what happens between the applications. Ports and protocols: [connections.md](connections.md).

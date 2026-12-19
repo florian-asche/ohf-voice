@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/voice-pe/behavior.md">🎯 Target (proposals)</a></p>
+
 # Home Assistant Voice Preview Edition firmware
 
 Reference satellite: ESP32-S3 with an XMOS audio processor.

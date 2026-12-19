@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/README.md">🎯 Target (proposals)</a></p>
+
 # ohf-voice
 
 Documentation of **Home Assistant Voice**: the applications, how they are connected and how each one works.

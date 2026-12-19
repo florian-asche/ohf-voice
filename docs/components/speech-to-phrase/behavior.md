@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/speech-to-phrase/behavior.md">🎯 Target (proposals)</a></p>
+
 # Speech-to-Phrase
 
 Speech-to-text that only recognizes sentences known in advance.
