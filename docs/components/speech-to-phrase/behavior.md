@@ -7,7 +7,7 @@
 > | | Change | Topic |
 > |:-:|---|---|
 > | 🔵 | Built-in speech-to-text | [Built-in speech-to-text](../../improvements/audio/built-in-speech-to-text.md) |
-> | 🟣 | "stop" handled by what is playing | ["Stop" depends on what is playing](../../improvements/conversation/stop-by-context.md) |
+> | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
 >
 > ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

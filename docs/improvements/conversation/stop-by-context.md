@@ -1,10 +1,10 @@
-# "Stop" depends on what is playing
+# Commands depend on the context
 
 🟣 idea · Epic: 💬 Conversation · Idea by florian-asche · Raised in [intents#4289](https://github.com/OHF-Voice/intents/pull/4289) (closed, not merged)
 
 | Today | Wanted |
 |---|---|
-| A bare "stop" pauses media | "stop" pauses media if something plays, otherwise it cancels the request |
+| A short command always means the same | It depends on the situation: "stop" pauses media if something plays, otherwise it cancels the request |
 
 ## 1. Current state
 
@@ -17,6 +17,8 @@ flowchart LR
 
 ## 2. What changes
 
+Context-dependent sentences: the same short command can mean different things depending on the situation. The maintainer supports this general approach as described in a [comment by hecktech27](https://github.com/OHF-Voice/intents/pull/4289#issuecomment-6402911218). "stop" is the first case.
+
 | Priority | Condition | "stop" is handled as |
 |:-:|---|---|
 | 1 | A media player is playing | `HassMediaPause`, as today |
@@ -27,7 +29,9 @@ Nobody loses the current behavior. Explicit phrases such as "Musik stoppen" or "
 - A priority for sentences that two intents share, in the sentence files.
 - Speech-to-text and Speech-to-Phrase have to handle it too; a proof of concept is to be checked with synesthesiam.
 
-The first proposal moved "stop" to `HassNevermind` only. Reviewers objected that it replaces existing behavior. One reviewer supports the context-dependent approach and names "weiter" as a similar case.
+Second case from the [same comment](https://github.com/OHF-Voice/intents/pull/4289#issuecomment-6402911218): in German, "weiter" triggers `MediaPlay`, while `MediaNext` would be equally valid. It stayed as it was to avoid a breaking change; context could resolve this. How common such cases are in other languages is open.
+
+The first proposal moved "stop" to `HassNevermind` only. Reviewers objected that it replaces existing behavior.
 
 Related: [Music independent of the satellite](../architecture/separate-media-player.md) (who knows what is playing). [backlog#133](https://github.com/OHF-Voice/backlog-issues/issues/133) is a different topic: it moves sentence triggers to the conversation agent.
 
