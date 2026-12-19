@@ -11,12 +11,49 @@
 The satellite exposes the media player and owns playback, ducking and pausing. Music playback is a topic of its own, though: today it is almost entirely about Sendspin, and voice only needs to interact with it. In the overall architecture, two concerns are coupled: every kind of satellite has to handle music playback itself, and a room or home with several devices has no common control for ducking or volume.
 
 ```mermaid
-flowchart LR
-  W[Wake word] --> S1["Satellite"]
-  S1 --> M1["Own media player, ducking"]
-  MA["Music Assistant"] -->|Sendspin| M1
+flowchart TB
+  HA["Home Assistant"]
+  MA["Music Assistant"]
+  subgraph VPE["Voice PE (one firmware)"]
+    VA["Voice assistant"] -->|"duck / unduck"| MIX["Media player: music,<br/>announcements, timer sound"]
+    SSC["Sendspin client"] --> MIX
+    MIX --> SPK1["Speaker / jack"]
+  end
+  subgraph LVA["Linux Voice Assistant host"]
+    A["Assistant"] -->|"duck / unduck"| OWN["Own players: music,<br/>announcements, alarm"]
+    OWN --> SPK2["Speaker"]
+    A -->|"control socket:<br/>duck, play, pause, volume"| SP["Sendspin player<br/>(separate app)"]
+    SP --> SPK2
+  end
+  HA <-->|"ESPHome API: voice,<br/>media player"| VA
+  HA <-->|"ESPHome API: voice,<br/>media player"| A
+  MA -->|Sendspin| SSC
+  MA -->|Sendspin| SP
   OTHER["Other players in the room and home:<br/>no common control"]
 ```
+
+Ducking and unducking today, each device only for itself:
+
+```mermaid
+sequenceDiagram
+  participant U as User
+  participant S as Satellite
+  participant P as Music on the same device
+  participant O as Other players
+  U->>S: wake word (or a timer rings)
+  S->>P: duck
+  S->>S: listens, answers, plays the announcement or timer sound
+  S->>P: unduck
+  Note over O: keep playing at full volume
+```
+
+| | Voice PE | Linux Voice Assistant |
+|---|---|---|
+| Music from Home Assistant (URL) | Media player of the firmware | Own player |
+| Music from Music Assistant (Sendspin) | Sendspin client in the firmware | Separate Sendspin player app |
+| Ducking | Inside the firmware, music is lowered by 20 dB | Own music in LVA; Sendspin over the control socket |
+| How Sendspin is ducked | Same mixer as above | Lowers the audio stream (default), lowers the player volume, or stops and restarts it |
+| Common control for a room or home | None | None |
 
 The [Voice Incubator](../../components/voice-incubator/behavior.md) already streams (read from the code of firmware `4769443`, not tested): the app streams voice responses to the satellite, Music Assistant streams music to it via Sendspin, and the [firmware](../../components/voice-incubator-firmware/behavior.md) ducks the music on the device. Home Assistant TTS is still fetched by URL, some device sounds are local files.
 
