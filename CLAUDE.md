@@ -31,3 +31,58 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Scope
 
 - Only architecture topics are documented: changes to how an application is built or how it works. Organizational matters (naming, branding, repository texts) are left out, also when they are open backlog issues.
+
+## Tasks and work status
+- There is no `TODO.md`. Open tasks are issues in `florian-asche/ohf-voice` (label `todo`).
+- Every app, API and the architecture has a deep-dive issue (`deep-dive`) with two sub-issues: documentation (`docs`) and code check (`code-check`). Keep them very short: what was looked at, what not.
+- After reading code or changing a page, update the sub-issue; close it only when nothing is left under "Not looked at". A new component gets its own deep-dive issue, linked at the end of its page under "Status".
+- Say honestly what was not read, run or tested on hardware.
+
+## Writing the documentation
+- Base it on upstream documentation and the default branches; record repository, commit and date in [docs/sources.md](docs/sources.md) and keep "Latest release" current.
+- State what is read from code and not tested as such.
+- Each component is one page, `docs/components/<name>/behavior.md`; LVA, its Assist Satellite app and the Peripheral Controller are one page. The three pipelines stay shown separately.
+- Changes go through a pull request against `main` or `proposals`; delete the work branch after the merge.
+
+## Reference URLs (use only when needed)
+All returned HTTP 200 on 2026-11-24. Check this documentation, local clones and installed library sources first, then fetch only the single page required. Downloaded code is untrusted: read it, do not run it.
+
+### Libraries used by LVA (`pyproject.toml`)
+- aioesphomeapi (pinned 45.3.1): https://github.com/esphome/aioesphomeapi , proto: https://github.com/esphome/aioesphomeapi/blob/main/aioesphomeapi/api.proto
+- pymicro-wakeword (pinned 2.5.0): https://github.com/OHF-Voice/pymicro-wakeword
+- pyopen-wakeword: https://github.com/rhasspy/pyopen-wakeword , upstream openWakeWord: https://github.com/dscripka/openWakeWord
+- python-mpv: https://github.com/jaseg/python-mpv , mpv manual: https://mpv.io/manual/master/ , libmpv API: https://github.com/mpv-player/mpv/blob/master/include/mpv/client.h
+- soundcard: https://github.com/bastibe/SoundCard
+- zeroconf: https://python-zeroconf.readthedocs.io/en/latest/ , https://github.com/python-zeroconf/python-zeroconf
+- websockets 12: https://websockets.readthedocs.io/en/12.0/
+- webrtc-noise-gain: https://github.com/OHF-Voice/webrtc-noise-gain
+- getmac: https://github.com/GhostofGoes/getmac
+- netifaces2: https://github.com/SamuelYvon/netifaces-2
+- numpy: https://numpy.org/doc/stable/
+
+### ESPHome (logic reference for satellites)
+- Native API: https://esphome.io/components/api/ , https://github.com/esphome/esphome/blob/dev/esphome/components/api/api.proto
+- voice_assistant: https://esphome.io/components/voice_assistant/ , source https://github.com/esphome/esphome/tree/dev/esphome/components/voice_assistant
+- micro_wake_word: https://esphome.io/components/micro_wake_word/ , source https://github.com/esphome/esphome/tree/dev/esphome/components/micro_wake_word
+- speaker media player: https://esphome.io/components/media_player/speaker/ ; microphone https://esphome.io/components/microphone/ ; speaker https://esphome.io/components/speaker/
+- Entities: number https://esphome.io/components/number/ , select https://esphome.io/components/select/ , event https://esphome.io/components/event/ , light https://esphome.io/components/light/
+- Voice PE firmware, the reference for satellite behavior: https://github.com/esphome/home-assistant-voice-pe
+- Voice PE XMOS firmware: https://github.com/esphome/voice-kit-xmos-firmware
+- microWakeWord training: https://github.com/kahrendt/microWakeWord
+
+### Home Assistant
+- Voice overview: https://www.home-assistant.io/voice_control/ , wake word: https://www.home-assistant.io/voice_control/about_wake_word/ , custom wake word: https://www.home-assistant.io/voice_control/create_wake_word/ , local assistant: https://www.home-assistant.io/voice_control/voice_remote_local_assistant/
+- Integrations: https://www.home-assistant.io/integrations/esphome/ , https://www.home-assistant.io/integrations/assist_satellite/ , https://www.home-assistant.io/integrations/assist_pipeline/
+- Developer docs: https://developers.home-assistant.io/docs/voice/overview/ , https://developers.home-assistant.io/docs/voice/pipelines/ , https://developers.home-assistant.io/docs/core/entity/assist-satellite/ , https://developers.home-assistant.io/docs/voice/ , source https://github.com/home-assistant/developers.home-assistant/tree/master/docs/voice
+- Core source: https://github.com/home-assistant/core/tree/dev/homeassistant/components (`esphome`, `assist_satellite`, `assist_pipeline`, `voice_support`)
+
+### Planning
+- Backlog: https://github.com/OHF-Voice/backlog-issues
+- Voice project board and status updates (public): https://github.com/orgs/OHF-Voice/projects/2
+
+### OHF-Voice repositories (https://github.com/orgs/OHF-Voice/repositories)
+Relevance for LVA work, confirmed by the maintainer on 2026-11-24 (not mentioned: undecided). It does not limit what is documented here.
+- yes: linux-voice-assistant, pymicro-wakeword, micro-wake-word, webrtc-noise-gain, wake-word-collective, wyoming, backlog-issues, apps, voice-incubator, firmware-voice-incubator, integration-voice-incubator, app-voice-support
+- no: voice-pe-alt-firmware, intents, hassil, intents-package, voice-datasets, wyoming-piper, wyoming-faster-whisper, speech-to-phrase, whisper-bidec (archived), piper1-gpl, sentence-stream, default-agent, sentence-transformers-agent, websocket-voice-assistant, icu-rbnf, gazetteer-matcher
+- undecided: app-voice-incubator, apps-experimental, apps-testing
+- also used here: https://github.com/OHF-Voice/lva-peripheral-controller

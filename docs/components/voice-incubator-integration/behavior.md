@@ -43,3 +43,7 @@ It also offers the app streaming commands for conversation agent answers and TTS
 - Set up automatically when the app connects (single instance, nothing to enter).
 - Runs Assist's intents for the app, so the app does not reimplement them.
 - Depends on `conversation`, `intent`, `timer_list`, `tts`, `websocket_api`.
+
+## Status
+
+How far this page is documented and checked: deep dive [#61](https://github.com/florian-asche/ohf-voice/issues/61).
