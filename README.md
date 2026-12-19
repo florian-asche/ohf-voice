@@ -10,18 +10,16 @@ Documentation of **Home Assistant Voice**: the applications, how they are connec
 
 This is a private documentation project, not an official Open Home Foundation repository.
 
-## Three branches, three questions
+## Two branches, two questions
 
 | Branch | Question | Contains | State |
 |---|---|---|---|
 | **[`main`](https://github.com/florian-asche/ohf-voice/tree/main)** | How does it work **today**? | Applications, connections, flows | maintained |
 | **[`proposals`](https://github.com/florian-asche/ohf-voice/tree/proposals)** (you are here) | How **should** it work? | Improvement issues, suggestions, today vs. proposed | maintained |
-| **[`design/future-architecture`](https://github.com/florian-asche/ohf-voice/tree/design/future-architecture)** | What does the **architecture of the future** look like? | Overall design | not started |
 
 ```mermaid
 flowchart LR
   M["main<br/>today"] --> P["proposals<br/>target state, step by step"]
-  P --> D["design/future-architecture<br/>the big picture"]
 ```
 
 ## 🎯 Where it should go

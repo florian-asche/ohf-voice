@@ -3,7 +3,7 @@
 Documentation repository, see [behavior.md](behavior.md). Everything on GitHub is written in English.
 
 ## Branches
-- `main`: current state only. `proposals`: target state (everything that does not exist yet). `design/future-architecture`: overall design.
+- `main`: current state only. `proposals`: target state (everything that does not exist yet).
 - Changes reach each of them by pull request. When `main` changes, merge it into `proposals`.
 - `main` shows no epics, topics or goals, only the links to the other branches.
 
