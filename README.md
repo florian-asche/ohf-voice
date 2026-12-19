@@ -26,97 +26,102 @@ flowchart LR
 
 Everything that does not exist yet is on this branch. Start with the [overview of all improvements](docs/improvements/README.md) or the [suggestions](docs/improvements/suggestions.md).
 
-| Epic | Goal | Backlog issues |
-|---|---|---|
-| [⏱️ Timers](#epic-timers) | Timers visible and controllable in Home Assistant | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137), [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
-| [🗣️ Wake word and transcripts](#epic-wake-word) | Fewer false and missed wakes, custom wake words | [#87](https://github.com/OHF-Voice/backlog-issues/issues/87), [#113](https://github.com/OHF-Voice/backlog-issues/issues/113), [#124](https://github.com/OHF-Voice/backlog-issues/issues/124), [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) |
-| [🧑 Voice ID](#epic-voice-id) | Voice knows who is speaking | [#128](https://github.com/OHF-Voice/backlog-issues/issues/128), [#129](https://github.com/OHF-Voice/backlog-issues/issues/129), [#130](https://github.com/OHF-Voice/backlog-issues/issues/130), [#131](https://github.com/OHF-Voice/backlog-issues/issues/131) |
-| [💬 Conversation](#epic-conversation) | Follow-ups and better local understanding | [#2](https://github.com/OHF-Voice/backlog-issues/issues/2), [#11](https://github.com/OHF-Voice/backlog-issues/issues/11), [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92), [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) |
-| [🏗️ Architecture and media](#epic-architecture) | Voice in an app, media separate from the satellite | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84), [#132](https://github.com/OHF-Voice/backlog-issues/issues/132), [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) |
-| [🎚️ Audio and speech-to-text](#epic-audio) | Better captured audio and recognition | [#86](https://github.com/OHF-Voice/backlog-issues/issues/86), [#88](https://github.com/OHF-Voice/backlog-issues/issues/88), [#145](https://github.com/OHF-Voice/backlog-issues/issues/145) |
-| [📡 Audio transport](#epic-transport) | Decide how answer audio reaches the satellite | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
-| [🔧 Device setup](#epic-setup) | A satellite that sets itself up well | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
-
 🟡 in progress · 🔵 filed as issue · 🟣 idea
 
 <a name="epic-timers"></a>
 
 ### ⏱️ Timers
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[Timers on dashboards](docs/improvements/timers/on-dashboards.md)** | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app |
-| 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped |
-| 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | Voice PE forgets its timers | Loads them at start and rings again, like LVA |
+🎯 *Timers visible and controllable in Home Assistant*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Timers on dashboards](docs/improvements/timers/on-dashboards.md)** | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137) |
+| 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped | [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
+| 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | Voice PE forgets its timers | Loads them at start and rings again, like LVA | – |
 
 <a name="epic-wake-word"></a>
 
 ### 🗣️ Wake word and transcripts
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[Second check by transcript](docs/improvements/wake-word/check-by-transcript.md)** | One transcript at the end | Partial text confirms the wake word while you speak |
-| 🟡 | **[Wake word verification for everyone](docs/improvements/wake-word/verification-rollout.md)** | Voice Support as a preview feature | Tested with Voice PE firmware and rolled out |
-| 🔵 | **[Your own wake word](docs/improvements/wake-word/own-wake-word.md)** | A fixed set of words | Custom words, verification, streaming detection |
+🎯 *Fewer false and missed wakes, custom wake words*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Second check by transcript](docs/improvements/wake-word/check-by-transcript.md)** | One transcript at the end | Partial text confirms the wake word while you speak | [#113](https://github.com/OHF-Voice/backlog-issues/issues/113), [#115](https://github.com/OHF-Voice/backlog-issues/issues/115), [#116](https://github.com/OHF-Voice/backlog-issues/issues/116), [#117](https://github.com/OHF-Voice/backlog-issues/issues/117) |
+| 🟡 | **[Wake word verification for everyone](docs/improvements/wake-word/verification-rollout.md)** | Voice Support as a preview feature | Tested with Voice PE firmware and rolled out | [#124](https://github.com/OHF-Voice/backlog-issues/issues/124), [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) |
+| 🔵 | **[Your own wake word](docs/improvements/wake-word/own-wake-word.md)** | A fixed set of words | Custom words, verification, streaming detection | [#87](https://github.com/OHF-Voice/backlog-issues/issues/87) |
 
 <a name="epic-voice-id"></a>
 
 ### 🧑 Voice ID
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🔵 | **[Set up your voice](docs/improvements/voice-id/set-up-your-voice.md)** | The pipeline does not know who speaks | Each person sets up Voice ID, data stays local |
-| 🔵 | **[See who spoke](docs/improvements/voice-id/see-who-spoke.md)** | Activity shows what happened | Activity also shows who asked for it |
-| 🔵 | **[Personal commands](docs/improvements/voice-id/personal-commands.md)** | The same for everyone | Sentences and automations depend on the speaker |
+🎯 *Voice knows who is speaking*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🔵 | **[Set up your voice](docs/improvements/voice-id/set-up-your-voice.md)** | The pipeline does not know who speaks | Each person sets up Voice ID, data stays local | [#128](https://github.com/OHF-Voice/backlog-issues/issues/128) |
+| 🔵 | **[See who spoke](docs/improvements/voice-id/see-who-spoke.md)** | Activity shows what happened | Activity also shows who asked for it | [#129](https://github.com/OHF-Voice/backlog-issues/issues/129) |
+| 🔵 | **[Personal commands](docs/improvements/voice-id/personal-commands.md)** | The same for everyone | Sentences and automations depend on the speaker | [#130](https://github.com/OHF-Voice/backlog-issues/issues/130), [#131](https://github.com/OHF-Voice/backlog-issues/issues/131) |
 
 <a name="epic-conversation"></a>
 
 ### 💬 Conversation
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[Follow-up conversations](docs/improvements/conversation/follow-ups.md)** | Follow-up after a question | Talk and listen at the same time |
-| 🔵 | **[Ask for missing details](docs/improvements/conversation/missing-details.md)** | "Set a timer" has no duration | Assist asks "For how long?" |
-| 🔵 | **[Smarter local understanding](docs/improvements/conversation/local-understanding.md)** | Sentence templates | Local models matching the hardware |
-| 🔵 | **[Flexible sentence triggers](docs/improvements/conversation/sentence-triggers.md)** | Triggers match their sentences | The agent also understands similar wording |
+🎯 *Follow-ups and better local understanding*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Follow-up conversations](docs/improvements/conversation/follow-ups.md)** | Follow-up after a question | Talk and listen at the same time | [#2](https://github.com/OHF-Voice/backlog-issues/issues/2) |
+| 🔵 | **[Ask for missing details](docs/improvements/conversation/missing-details.md)** | "Set a timer" has no duration | Assist asks "For how long?" | [#11](https://github.com/OHF-Voice/backlog-issues/issues/11) |
+| 🔵 | **[Smarter local understanding](docs/improvements/conversation/local-understanding.md)** | Sentence templates | Local models matching the hardware | [#85](https://github.com/OHF-Voice/backlog-issues/issues/85), [#92](https://github.com/OHF-Voice/backlog-issues/issues/92) |
+| 🔵 | **[Flexible sentence triggers](docs/improvements/conversation/sentence-triggers.md)** | Triggers match their sentences | The agent also understands similar wording | [#133](https://github.com/OHF-Voice/backlog-issues/issues/133) |
 
 <a name="epic-architecture"></a>
 
 ### 🏗️ Architecture and media
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[A leaner pipeline](docs/improvements/architecture/leaner-pipeline.md)** | Home Assistant processes audio itself | Audio work moves into the voice app |
-| 🔵 | **[Music independent of the satellite](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room |
-| 🔵 | **[Voice V2 alpha](docs/improvements/architecture/voice-v2-alpha.md)** | Reworks happen in the existing parts | A separate app to try them |
+🎯 *Voice in an app, media separate from the satellite*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[A leaner pipeline](docs/improvements/architecture/leaner-pipeline.md)** | Home Assistant processes audio itself | Audio work moves into the voice app | [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) |
+| 🔵 | **[Music independent of the satellite](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
+| 🔵 | **[Voice V2 alpha](docs/improvements/architecture/voice-v2-alpha.md)** | Reworks happen in the existing parts | A separate app to try them | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 
 <a name="epic-audio"></a>
 
 ### 🎚️ Audio and speech-to-text
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[Better Voice PE audio](docs/improvements/audio/voice-pe-audio.md)** | "stop", echo and gain problems | Fixes in XMOS and ESPHome |
-| 🔵 | **[Audio processing in the app](docs/improvements/audio/processing-in-app.md)** | Fixed in firmware or per device | Gain and noise filtering, later speaker direction |
-| 🔵 | **[Built-in speech-to-text](docs/improvements/audio/built-in-speech-to-text.md)** | Separate speech apps | Embedded recognition and speech detection |
+🎯 *Better captured audio and recognition*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Better Voice PE audio](docs/improvements/audio/voice-pe-audio.md)** | "stop", echo and gain problems | Fixes in XMOS and ESPHome | [#145](https://github.com/OHF-Voice/backlog-issues/issues/145) |
+| 🔵 | **[Audio processing in the app](docs/improvements/audio/processing-in-app.md)** | Fixed in firmware or per device | Gain and noise filtering, later speaker direction | [#88](https://github.com/OHF-Voice/backlog-issues/issues/88), [#42](https://github.com/OHF-Voice/backlog-issues/issues/42) |
+| 🔵 | **[Built-in speech-to-text](docs/improvements/audio/built-in-speech-to-text.md)** | Separate speech apps | Embedded recognition and speech detection | [#86](https://github.com/OHF-Voice/backlog-issues/issues/86) |
 
 <a name="epic-transport"></a>
 
 ### 📡 Audio transport
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🟡 | **[Reachable answer audio](docs/improvements/transport/reachable-answer-audio.md)** | Satellite may get an unreachable URL and stays silent | The internal URL is preferred |
-| 🟣 | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection |
+🎯 *Decide how answer audio reaches the satellite*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Reachable answer audio](docs/improvements/transport/reachable-answer-audio.md)** | Satellite may get an unreachable URL and stays silent | The internal URL is preferred | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
+| 🟣 | **[Stream the answer](docs/improvements/transport/stream-the-answer.md)** | The device fetches a URL | Audio comes over the open connection | [#139](https://github.com/OHF-Voice/backlog-issues/issues/139) |
 
 <a name="epic-setup"></a>
 
 ### 🔧 Device setup
 
-| | Topic | Today | Wanted |
-|:-:|---|---|---|
-| 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience |
-| 🟣 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more |
+🎯 *A satellite that sets itself up well*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
+| 🟣 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more | – |
 
 ## Start here
 
