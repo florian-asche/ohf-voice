@@ -67,9 +67,9 @@ The idea and the implementation in the Voice Incubator, streaming speech and mus
 |---|---|
 | Ownership | The Sendspin team also takes over the normal media player and develops it independently from voice |
 | Own player for voice | Voice has its own player, independent from Sendspin, but with the same controls and behavior |
-| Ducking | Sendspin provides ducking and unducking per device, per room and for the whole home. This is needed, for example, when an alarm is ringing and an announcement comes in: the alarm is ducked during the announcement and unducked afterwards |
+| Ducking | Controlled centrally, owned by the Sendspin team: all devices of the room where speech is detected are ducked and unducked, independently of the group volume. Also an alarm is ducked during an announcement |
 | Volume | Controlled consistently across both players |
-| Integration | Voice reports voice activity and keeps a connection to playback |
+| Ducking logic | Lives in the voice support app: while a pipeline runs in a room, it ducks that room, through Music Assistant directly or through Home Assistant |\n| Groups | The groups in Music Assistant are extended to mirror the home and room structure of Home Assistant |
 
 ### One protocol, with and without Music Assistant
 
@@ -82,32 +82,17 @@ The alternative player would be a library that is included in the [Voice Incubat
 ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
-flowchart TB
-  subgraph SS["Sendspin: one protocol"]
-    MA["Music Assistant"]:::now
-    FB["Fallback Sendspin server<br/>(library)"]:::filed
-    MP["Media player"]:::filed
-    CTL["Ducking and volume:<br/>device, room, home"]:::filed
-    MA -->|"either"| MP
-    FB -->|"or, without MA"| MP
-    CTL --> MP
-  end
-  subgraph V["Voice"]
-    APP["Voice side"]:::now
-    VP["Own voice player:<br/>speech, announcements, alarm"]:::filed
-    APP <-->|"streamed"| VP
-  end
-  APP -->|"voice activity"| CTL
-  CTL -->|"same controls"| VP
-  ESP["Music playback in the<br/>ESPHome protocol"]:::gone
+flowchart LR
+  P["Voice pipeline<br/>runs in a room"]:::now --> VS["Voice support app:<br/>ducking logic"]:::filed
+  VS -->|"duck / unduck the room<br/>(directly or through Home Assistant)"| MA["Music Assistant:<br/>rooms as in Home Assistant"]:::filed
+  MA --> D["All players in the room"]:::now
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
-  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
 ```
 
 ## Open questions
 
-- How are devices grouped into rooms and homes?
+- Does the voice support app talk to Music Assistant directly or through Home Assistant?
 - What does the fallback Sendspin server need to support?
 
 ## Discussion
