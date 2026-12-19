@@ -1,6 +1,6 @@
 # Suggestions
 
-Ideas that go beyond the text of the filed backlog issues. None of them is decided or implemented. Ordered by the [epics](README.md#epics); issues and sub-issues are not planned yet.
+Ideas that go beyond the text of the filed backlog issues. None of them is decided or implemented. Ordered by the [epics](../../README.md#-where-it-should-go); issues and sub-issues are not planned yet.
 
 | Epic | Suggestion | Idea by | Where raised | Affects | Status |
 |---|---|---|---|---|---|
