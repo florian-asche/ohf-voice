@@ -43,7 +43,9 @@ flowchart LR
     SA["Script Agent"]
     SS["Sendspin<br/>playback and ducking"]
     V2["Voice V2 alpha app"]
+    LA["Local Audio player"]
   end
+  MA["Music Assistant"]
   PE <-->|"ESPHome API: stop ringing, timer list"| HA
   LVA <-->|"ESPHome API: stop ringing"| HA
   LPC <-->|peripheral API v2| LVA
@@ -59,12 +61,14 @@ flowchart LR
   PE -.->|voice activity| SS
   LVA -.->|voice activity| SS
   V2 -.-> HA
+  LVA <-->|control socket| LA
+  MA <-->|Sendspin| LA
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
   classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
   classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
-  class LPC,IS,HA,VI,TTS,SA,PE,LVA now
+  class LPC,IS,HA,VI,TTS,SA,PE,LVA,LA,MA now
   class VS,STT wip
   class SS,V2 filed
   class WW gone
@@ -88,6 +92,8 @@ The Assist Satellite app is Linux Voice Assistant running on the Home Assistant 
 | Voice Incubator → satellite | own TCP protocol | **satellite**, 6055 | mDNS `_voice-incubator._tcp` | wake word models, call audio, playback, events |
 | Voice Incubator → Home Assistant | websocket API | Home Assistant | Supervisor, or URL and token | names, actions, intents, TTS, conversation |
 | Home Assistant → Voice Incubator | Wyoming | app, 10800 | Supervisor discovery | STT, TTS, conversation for other satellites |
+| Linux Voice Assistant → [Local Audio](../components/local-audio/behavior.md) | Unix control socket, same host | `/run/sendspin-cli/socket/control.sock` | configured directory | player state, play/pause, volume; ducking |
+| Music Assistant → Local Audio | Sendspin | player, 8928 | mDNS | music |
 
 Ports are the defaults; apps run by the Supervisor may not publish them on the host.
 

@@ -316,6 +316,7 @@
 > | [Voice Incubator integration](docs/components/voice-incubator-integration/behavior.md) | Home Assistant side of the incubator | 0.3.2 |
 > | [Voice PE firmware](docs/components/voice-pe/behavior.md) | Standard firmware of the Voice Preview Edition | 26.9.0 (26.12.0 pre-release) |
 > | [Voice Incubator firmware](docs/components/voice-incubator-firmware/behavior.md) | Incubator satellite | no versioned release |
+> | [Local Audio app](docs/components/local-audio/behavior.md) | Sendspin player for Music Assistant | 0.3.4 |
 > | [Speech-to-Phrase](docs/components/speech-to-phrase/behavior.md) | Constrained speech-to-text | app 2.2.0 |
 > | [Whisper](docs/components/whisper/behavior.md) | Speech-to-text | app 3.10.0 |
 > | [Piper](docs/components/piper/behavior.md) | Text-to-speech | app 2.5.7 |

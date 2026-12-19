@@ -10,6 +10,7 @@ Read on 2026-12-18, default branch of each repository.
 | [OHF-Voice/apps-experimental](https://github.com/OHF-Voice/apps-experimental) | 4f6096e | 2026-11-09 |
 | [OHF-Voice/app-voice-incubator](https://github.com/OHF-Voice/app-voice-incubator) | a2b4cf3 | 2026-12-16 |
 | [OHF-Voice/app-voice-support](https://github.com/OHF-Voice/app-voice-support) | f0f3797 | 2026-12-17 |
+| [music-assistant/local-audio-addon](https://github.com/music-assistant/local-audio-addon) | 1f8cb5b | 2026-12-06 |
 | [home-assistant/core](https://github.com/home-assistant/core) | 97f0f6b | 2026-12-18 |
 | [OHF-Voice/default-agent](https://github.com/OHF-Voice/default-agent) | aace92c | 2026-04-01 |
 | [esphome/esphome](https://github.com/esphome/esphome) | 667b908 | 2026-12-18 |
