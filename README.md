@@ -232,14 +232,17 @@
 > | | Topic | Today | Wanted | Backlog issues |
 > |:-:|---|---|---|---|
 > | 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
-> | 🟣 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more | – |
+> | 🔵 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain, filters and thresholds chosen by hand | Setup measures and sets gain, echo cancellation, sensitivity and more | [LVA#474](https://github.com/OHF-Voice/linux-voice-assistant/issues/474), [LVA#475](https://github.com/OHF-Voice/linux-voice-assistant/issues/475), [LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551) |
 >
 > <details>
-> <summary>All 1 backlog issues of this epic: who, what it affects, state</summary>
+> <summary>All 4 issues of this epic: who, what it affects, state</summary>
 >
 > | Issue | Improvement | Idea by | Affects | Opened | Status |
 > |---|---|---|---|---|---|
 > | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) | Better voice setup wizard | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md) | 2026-12-02 | Epic open |
+> | [LVA#474](https://github.com/OHF-Voice/linux-voice-assistant/issues/474) | Guided wake word calibration | florian-asche | [LVA](docs/components/linux-voice-assistant/behavior.md) | 2026-10-25 | Open |
+> | [LVA#475](https://github.com/OHF-Voice/linux-voice-assistant/issues/475) | Simple sensitivity slider with expert settings | florian-asche | [LVA](docs/components/linux-voice-assistant/behavior.md) | 2026-10-25 | Open |
+> | [LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551) | Beamforming for multi-microphone hardware | florian-asche | [LVA](docs/components/linux-voice-assistant/behavior.md) | 2026-11-18 | Open |
 >
 > </details>
 >
