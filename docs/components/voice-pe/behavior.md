@@ -1,4 +1,4 @@
-# Home Assistant Voice Preview Edition
+# Home Assistant Voice Preview Edition firmware
 
 Reference satellite: ESP32-S3 with an XMOS audio processor.
 
