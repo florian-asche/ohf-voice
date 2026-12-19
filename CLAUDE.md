@@ -11,6 +11,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - Every page that exists on both branches has a switch at the top right. Set it with `python3 scripts/branch-switch.py main` (or `proposals`, according to the branch being changed): after adding a page, and after merging `main` into `proposals`.
 
 ## Ideas
+- Whenever the maintainer mentions an idea, a wanted change or a proposal (in chat, or in a comment to be written on an issue), it is also worked into this documentation, above all on `proposals`: topic page, overviews and the affected pages.
 - When Claude has an idea (an improvement, a design proposal), it is recorded as a GitHub issue in this repository (`florian-asche/ohf-voice`), not only mentioned in chat.
 - It is also listed in [docs/improvements/suggestions.md](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/suggestions.md) with the issue link and "Claude" as the source of the idea.
 
