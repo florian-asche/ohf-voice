@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/wyoming/behavior.md">🎯 Target (proposals)</a></p>
+
 # Wyoming protocol
 
 Protocol between Home Assistant and speech services.

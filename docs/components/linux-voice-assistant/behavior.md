@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/linux-voice-assistant/behavior.md">🎯 Target (proposals)</a></p>
+
 # Linux Voice Assistant (LVA)
 
 Voice satellite for Linux that speaks the ESPHome protocol. It comes as a program or container, as the [Assist Satellite app](#assist-satellite-app) for Home Assistant, and with the [Peripheral Controller](#peripheral-controller) for LEDs and buttons.

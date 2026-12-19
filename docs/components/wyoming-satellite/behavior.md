@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/wyoming-satellite/behavior.md">🎯 Target (proposals)</a></p>
+
 # Wyoming Satellite
 
 Earlier Linux satellite; the repository is archived.

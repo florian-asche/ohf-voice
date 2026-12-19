@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/TODO.md">🎯 Target (proposals)</a></p>
+
 # TODO
 
 - [ ] **Design the future architecture** (on the branch `proposals`, not on `main`).

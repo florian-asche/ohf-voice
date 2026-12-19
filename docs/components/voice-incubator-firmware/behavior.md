@@ -1,3 +1,5 @@
+<p align="right">🔀 <b>📍 Today (main)</b> · <a href="https://github.com/florian-asche/ohf-voice/blob/proposals/docs/components/voice-incubator-firmware/behavior.md">🎯 Target (proposals)</a></p>
+
 # Voice Incubator firmware
 
 ESPHome firmware for incubator satellites.
