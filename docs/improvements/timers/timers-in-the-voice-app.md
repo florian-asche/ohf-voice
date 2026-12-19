@@ -37,7 +37,7 @@ Related: [Say which timer finished](name-the-timer.md), [Stop the ringing from a
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

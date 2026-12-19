@@ -6,7 +6,7 @@
 |---|---|
 | Assist debug recordings stay on disk | Old recordings are cleaned up |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

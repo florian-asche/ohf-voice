@@ -37,7 +37,7 @@ Cancelling a running timer already works. Synchronizing after a reconnect is not
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram

@@ -11,12 +11,13 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - Every page that exists on both branches has a switch at the top right. Set it with `python3 scripts/branch-switch.py main` (or `proposals`, according to the branch being changed): after adding a page, and after merging `main` into `proposals`.
 
 ## Marking changes
-- Every page under `docs/architecture/` and `docs/components/` on `proposals` starts with "What changes here" (or "nothing planned"), and its diagrams color what changes (🟡 in progress, 🔵 filed, 🟣 idea, 🔴 goes away).
+- Every page under `docs/architecture/` and `docs/components/` on `proposals` starts with "What changes here" (or "nothing planned"), and its diagrams color what changes (🟢 done, 🟡 in progress, 🔵 filed, 🟣 idea, 🔴 goes away).
 - A new or changed topic is also marked on the pages it affects. After merging `main`, keep the colored diagrams and carry over the changes from `main`.
+- 🟢 done: merged upstream or closed as completed. Say in the text if it is not released yet; once released it belongs on `main` as current state.
 - Every open improvement issue within the scope (see "Scope") belongs to a topic.
 
 ## Improvement topics
-- Every topic has a diagram: what exists today neutral, new parts colored by state (🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
+- Every topic has a diagram: what exists today neutral, new parts colored by state (🟢 done, 🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).
 - The overview of topics and issues is in the README on `proposals` ("Where it should go"); a new issue also goes into the folded issue table of its epic. `main` shows no epics, topics or goals.
 

@@ -16,7 +16,7 @@
 > | 🔵 | New voice component, confirmation sound instead of waiting for a beep | [New ESPHome voice component](../../improvements/architecture/new-esphome-voice-component.md) |
 > | 🟣 | Audio settings set themselves | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Reference satellite: ESP32-S3 with an XMOS audio processor.
@@ -39,7 +39,7 @@ Described here: the default branch of the firmware.
 
 ## Inside
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
@@ -74,7 +74,7 @@ flowchart LR
 
 ## What happens on a wake word
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart TD
@@ -115,7 +115,7 @@ idle → waiting for command → listening → thinking → replying; also not r
 
 Timers are created by voice and belong to Home Assistant. The device gets every change as an event and keeps its own copy in memory, which is what it displays and rings.
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram

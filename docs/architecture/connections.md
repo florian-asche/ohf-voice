@@ -16,14 +16,14 @@
 > | 🔵 | Audio streams both ways between satellite and Home Assistant | [New ESPHome voice component](../improvements/architecture/new-esphome-voice-component.md) |
 > | 🟣 | Voice app synchronizes timers with Core and proxies announcements | [Timers and announcements move into the voice app](../improvements/timers/timers-in-the-voice-app.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 The **satellite** is the device in the room. Home Assistant is the hub for most applications; the Voice Incubator app talks to its satellites directly.
 
 ## Map
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

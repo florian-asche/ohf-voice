@@ -11,7 +11,7 @@
 > | 🟡 | Partial transcripts in the pipeline | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
 > | 🟡 | Internal URL for satellite media | [Reachable answer audio](../../improvements/transport/reachable-answer-audio.md) |
 > | 🟡 | Clean-up of debug recordings | [Clean up debug recordings](../../improvements/other/debug-recordings.md) |
-> | 🟡 | Conversation agents that hear and speak | [Audio in and out for conversation agents](../../improvements/conversation/audio-in-audio-out.md) |
+> | 🟢 | Conversation agents that hear and speak | [Audio in and out for conversation agents](../../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Stop a ringing timer from the UI | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
 > | 🔵 | Voice ID per person | [Set up your voice](../../improvements/voice-id/set-up-your-voice.md) |
 > | 🔵 | Activity shows who spoke | [See who spoke](../../improvements/voice-id/see-who-spoke.md) |
@@ -22,7 +22,7 @@
 > | 🟣 | Timers and announcements leave Core for the voice app | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 The hub: connects satellites and speech services.

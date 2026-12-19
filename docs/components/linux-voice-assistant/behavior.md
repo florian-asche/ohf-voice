@@ -11,7 +11,7 @@
 > | 🔵 | Calibration, sensitivity slider and beamforming | [Audio settings set themselves](../../improvements/setup/automatic-audio-settings.md) |
 > | 🟣 | Timers come from the voice app, chime from the announcement pipeline | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Voice satellite for Linux that speaks the ESPHome protocol. It comes as a program or container, as the [Assist Satellite app](#assist-satellite-app) for Home Assistant, and with the [Peripheral Controller](#peripheral-controller) for LEDs and buttons.
@@ -33,7 +33,7 @@ Voice satellite for Linux that speaks the ESPHome protocol. It comes as a progra
 
 ## Inside
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

@@ -9,7 +9,7 @@
 > | 🔵 | Built-in speech-to-text | [Built-in speech-to-text](../../improvements/audio/built-in-speech-to-text.md) |
 > | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
 >
-> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+> ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 
 Speech-to-text that only recognizes sentences known in advance.
@@ -29,7 +29,7 @@ Speech-to-text that only recognizes sentences known in advance.
 
 ## Inside
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
