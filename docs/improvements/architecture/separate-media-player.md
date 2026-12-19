@@ -29,6 +29,8 @@ flowchart LR
 
 Open: how the satellite tells Sendspin, how rooms are grouped, whether a fallback player stays for setups without Sendspin.
 
+A step already there: the [Local Audio app](../../components/local-audio/behavior.md) shares its control socket, so a voice satellite on the same host can duck and control the player.
+
 ## 3. Target state
 
 ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
