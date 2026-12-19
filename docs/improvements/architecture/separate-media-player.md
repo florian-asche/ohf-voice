@@ -52,7 +52,8 @@ sequenceDiagram
 | Music from Home Assistant (URL) | Media player of the firmware | Own player |
 | Music from Music Assistant (Sendspin) | Sendspin client in the firmware | Separate Sendspin player app |
 | Ducking | Inside the firmware, music is lowered by 20 dB | Own music to 50 % (or paused); Sendspin to 50 % |
-| How Sendspin is ducked | Same mixer as above | Lowers its stream in PulseAudio/PipeWire (default), or over the control socket: lowers the group volume, or stops and restarts it |\n| Alarm during an announcement | Timer sound and announcements share one pipeline, the alarm is not ducked under the announcement | Alarm is ducked and restored afterwards |
+| How Sendspin is ducked | Same mixer as above | Lowers its stream in PulseAudio/PipeWire (default), or over the control socket: lowers the group volume, or stops and restarts it |
+| Alarm during an announcement | Timer sound and announcements share one pipeline, the alarm is not ducked under the announcement | Alarm is ducked and restored afterwards |
 | Common ducking for a room or home | None | None |
 
 Read from Voice PE `2d48808` and LVA `1c13f99`, not tested on hardware.
@@ -67,9 +68,12 @@ The idea and the implementation in the Voice Incubator, streaming speech and mus
 |---|---|
 | Ownership | The Sendspin team also takes over the normal media player and develops it independently from voice |
 | Own player for voice | Voice has its own player, independent from Sendspin, but with the same controls and behavior |
-| Ducking | Controlled centrally, owned by the Sendspin team: all devices of the room where speech is detected are ducked and unducked, independently of the group volume. Also an alarm is ducked during an announcement |
+| Ducking | Controlled centrally, owned by the Sendspin team, independently of the group volume. All players of the room where speech is detected are ducked and unducked. Also an alarm is ducked during an announcement |
 | Volume | Controlled consistently across both players |
-| Ducking logic | Lives in the voice support app: while a pipeline runs in a room, it ducks that room, through Music Assistant directly or through Home Assistant |\n| Groups | The groups in Music Assistant are extended to mirror the home and room structure of Home Assistant |
+| Ducking logic | Lives in Music Assistant, built as a Sendspin library that the fallback server uses too, so both behave the same |
+| Integration | Home Assistant tells Music Assistant which speaker is in a voice process, and when it starts and ends. It knows device and area, also for announcements and timers |
+| Ducking depth | Adjustable: a default, optionally per room or player |
+| Groups | The groups in Music Assistant are extended to mirror the home and room structure of Home Assistant |
 
 ### One protocol, with and without Music Assistant
 
@@ -83,16 +87,16 @@ The alternative player would be a library that is included in the [Voice Incubat
 
 ```mermaid
 flowchart LR
-  P["Voice pipeline<br/>runs in a room"]:::now --> VS["Voice support app:<br/>ducking logic"]:::filed
-  VS -->|"duck / unduck the room<br/>(directly or through Home Assistant)"| MA["Music Assistant:<br/>rooms as in Home Assistant"]:::filed
-  MA --> D["All players in the room"]:::now
+  HA["Home Assistant:<br/>speaker X in a voice process,<br/>start / end"]:::now --> MA["Music Assistant:<br/>ducking logic,<br/>rooms as in Home Assistant"]:::filed
+  MA -->|"duck / unduck"| D["All players in the room"]:::now
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
 ```
 
+Without Music Assistant, the fallback server does the same with the same library.
+
 ## Open questions
 
-- Does the voice support app talk to Music Assistant directly or through Home Assistant?
 - What does the fallback Sendspin server need to support?
 
 ## Discussion
