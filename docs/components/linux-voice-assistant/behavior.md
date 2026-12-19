@@ -44,7 +44,8 @@ flowchart LR
 
 - Appears in Home Assistant as an ESPHome device.
 - Up to two wake words (microWakeWord or openWakeWord), each with its own sensitivity and assistant.
-- Music is ducked (or paused) during a conversation or ringing timer, never ended by the assistant.
+- Music is ducked to 50 % (or paused) during a conversation, announcement or ringing timer, never ended by the assistant. A ringing timer is ducked too during a conversation or announcement.
+- A Sendspin player next to it is ducked through its PulseAudio/PipeWire stream (default), or over the control socket (group volume, or stop and restart).
 - The stop word counts only while a reply, announcement or timer is audible.
 - Timers ring also without Home Assistant.
 - If the microphone fails or stalls, LVA tries to reopen it or exits so Docker or systemd restarts it.

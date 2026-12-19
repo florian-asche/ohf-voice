@@ -41,6 +41,7 @@ sequenceDiagram
 
 ## Behavior
 
+- Music comes from Music Assistant through a Sendspin client on the device. It is lowered by 20 dB, not paused, during a call, a ringing timer, an announcement and the intercom.
 - A call starts with a wake word, the button (`manual`), a follow-up or "stop".
 - Pre-roll of 1.5 s ends at the detection.
 - Without a hang-up the satellite ends the call itself after 30 s.
