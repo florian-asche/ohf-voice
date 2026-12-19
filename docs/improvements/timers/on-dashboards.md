@@ -30,4 +30,4 @@ flowchart LR
 Done: in-memory timer list ([#134](https://github.com/OHF-Voice/backlog-issues/issues/134)), list property on assist satellites ([#136](https://github.com/OHF-Voice/backlog-issues/issues/136)), voice intents ([core#193493](https://github.com/home-assistant/core/pull/193493)), ESPHome ([core#193495](https://github.com/home-assistant/core/pull/193495)), Wyoming ([core#193494](https://github.com/home-assistant/core/pull/193494)).
 Open: VoIP ([core#193496](https://github.com/home-assistant/core/pull/193496)), mobile app ([core#193497](https://github.com/home-assistant/core/pull/193497)).
 
-[← All improvements](../../../README.md#epic-timers)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-timers)

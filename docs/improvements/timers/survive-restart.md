@@ -55,4 +55,4 @@ sequenceDiagram
 
 After a restart the running timers are shown again, and none is missed, on Voice PE as on LVA.
 
-[← All improvements](../../../README.md#epic-timers)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-timers)

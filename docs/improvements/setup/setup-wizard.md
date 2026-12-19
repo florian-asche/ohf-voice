@@ -22,4 +22,4 @@ flowchart LR
 
 The voice setup wizard takes over the improvements already made elsewhere, for example in ESPHome.
 
-[← All improvements](../../../README.md#epic-setup)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-setup)

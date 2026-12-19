@@ -46,4 +46,4 @@ flowchart LR
 
 Satellite and music are independent, and the whole room gets quiet when someone speaks.
 
-[← All improvements](../../../README.md#epic-architecture)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-architecture)

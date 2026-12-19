@@ -37,4 +37,4 @@ The same findings say noise suppression hurts echo cancellation and should be of
 
 Merged does not mean it is in a released Voice PE firmware.
 
-[← All improvements](../../../README.md#epic-audio)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-audio)

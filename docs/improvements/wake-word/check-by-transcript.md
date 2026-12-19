@@ -36,4 +36,4 @@ flowchart LR
 | Wyoming | [#116](https://github.com/OHF-Voice/backlog-issues/issues/116) | open |
 | HA Link | [#117](https://github.com/OHF-Voice/backlog-issues/issues/117) | open |
 
-[← All improvements](../../../README.md#epic-wake-word)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-wake-word)

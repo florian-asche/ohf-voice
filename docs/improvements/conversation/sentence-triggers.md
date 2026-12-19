@@ -22,4 +22,4 @@ flowchart LR
 
 Today the pipeline matches sentence triggers and the agent does not know them. If the agent matches them, "it's time for bed" also fires a trigger for "it's bedtime".
 
-[← All improvements](../../../README.md#epic-conversation)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-conversation)

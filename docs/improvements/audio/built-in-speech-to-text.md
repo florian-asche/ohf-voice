@@ -22,4 +22,4 @@ flowchart LR
 
 Embedded [Speech-to-Phrase](../../components/speech-to-phrase/behavior.md) and voice activity detection.
 
-[← All improvements](../../../README.md#epic-audio)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-audio)

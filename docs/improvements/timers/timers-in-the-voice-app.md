@@ -52,4 +52,4 @@ flowchart LR
 
 One place decides what a timer does and what the satellite says.
 
-[← All improvements](../../../README.md#epic-timers)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-timers)

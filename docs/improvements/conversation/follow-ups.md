@@ -25,4 +25,4 @@ If the answer is a question, the satellite listens again ([flow 5](../../archite
 
 Long term: a conversation like a phone call, where both sides can talk, listen and interrupt.
 
-[← All improvements](../../../README.md#epic-conversation)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-conversation)

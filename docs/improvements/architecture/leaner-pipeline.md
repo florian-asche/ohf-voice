@@ -41,4 +41,4 @@ flowchart LR
 
 All listed PRs are open.
 
-[← All improvements](../../../README.md#epic-architecture)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-architecture)

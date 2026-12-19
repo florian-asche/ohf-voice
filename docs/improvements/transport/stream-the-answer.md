@@ -52,4 +52,4 @@ sequenceDiagram
 
 One connection, no URL the device has to reach: the problem of [backlog#139](https://github.com/OHF-Voice/backlog-issues/issues/139) cannot occur for answers.
 
-[← All improvements](../../../README.md#epic-transport)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-transport)

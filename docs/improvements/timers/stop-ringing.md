@@ -62,4 +62,4 @@ Home Assistant always knows whether a timer is still ringing, and the ringing ca
 
 Related: announcing the timer's name when it finishes ([voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676)).
 
-[← All improvements](../../../README.md#epic-timers)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-timers)

@@ -24,4 +24,4 @@ flowchart LR
 
 Custom wake words, verification and streaming detection for Voice V2. Not worked on immediately. Note that [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) removes streaming detection in Home Assistant, see [architecture](../architecture/leaner-pipeline.md).
 
-[← All improvements](../../../README.md#epic-wake-word)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-wake-word)

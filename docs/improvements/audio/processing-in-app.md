@@ -23,4 +23,4 @@ flowchart LR
 
 Fixed gain, WebRTC gain control and noise filtering, as [LVA](../../components/linux-voice-assistant/behavior.md) does; speaker identification and beamforming ([LVA#551](https://github.com/OHF-Voice/linux-voice-assistant/issues/551)) later. Also to evaluate: the XMOS XVF3800 audio chip ([#42](https://github.com/OHF-Voice/backlog-issues/issues/42)).
 
-[← All improvements](../../../README.md#epic-audio)
+[← All improvements](https://github.com/florian-asche/ohf-voice/tree/proposals#epic-audio)
