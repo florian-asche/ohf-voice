@@ -99,6 +99,8 @@ Without Music Assistant, the fallback server does the same with the same library
 
 Ducking and unducking then, for the whole room:
 
+🟣 Idea: in addition to the central ducking of the room, the device that hears the wake word ducks its own player right away, without waiting for the way through Home Assistant and Music Assistant.
+
 ```mermaid
 sequenceDiagram
   participant U as User
@@ -107,6 +109,9 @@ sequenceDiagram
   participant MA as Music Assistant
   participant P as Other players in the room
   U->>S: wake word
+  rect rgba(147, 51, 234, 0.25)
+  S->>S: idea: duck locally right away
+  end
   S->>HA: voice process starts
   HA->>MA: speaker X in a voice process: start
   MA->>MA: find the room of speaker X
