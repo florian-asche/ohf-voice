@@ -30,7 +30,7 @@ A second opinion on what satellites hear: was it the wake word, and where does t
 
 | With | How | Data |
 |---|---|---|
-| Home Assistant (`voice_support` integration) | `GET /info`, one websocket `/run` per interaction, port 10900 | in: `run-start`, 16 kHz audio; out: `wake-word-end` or `-rejected`, `stt-vad-start`, `-waiting`, `-end` |
+| Home Assistant (`voice_support` integration) | `GET /info`, one websocket `/run` per interaction, port 10900 | in: `run-start`, 16 kHz audio; out: `wake-word-end` or `-rejected`, `stt-vad-start`, `-waiting` (not yet released), `-end` |
 | Browser | web page through ingress | settings, recordings for debugging |
 
 It never talks to satellites directly. Home Assistant asks a satellite for the audio from before the wake word only if the app knows **every** active wake word.
@@ -69,7 +69,7 @@ flowchart LR
 ## Behavior
 
 - Answers within 1.5 s; on any failure the detection stands.
-- Sensitivity: *Fewer false wakes*, *Balanced*, *Fewer misses*, also per wake word.
+- Sensitivity: *Fewer false wakes*, *Balanced*, *Fewer misses*, also per wake word (not yet released).
 - Knows Okay Nabu, Hey Jarvis, Hey Mycroft.
 - First start downloads about 174 MB of model.
 - Also available as standalone container.
