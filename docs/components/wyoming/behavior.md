@@ -2,6 +2,17 @@
 
 # Wyoming protocol
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Partial transcripts | [Second check by transcript](../../improvements/wake-word/check-by-transcript.md) |
+> | 🟡 | Timer lists (done for Wyoming), rest of the integrations open | [Timers on dashboards](../../improvements/timers/on-dashboards.md) |
+> | 🔴 | Wyoming satellites are deprecated | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Protocol between Home Assistant and speech services.
 
 | | |

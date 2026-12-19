@@ -6,7 +6,7 @@
 |---|---|
 | The pipeline does not know who speaks | Each person sets up Voice ID, data stays local |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

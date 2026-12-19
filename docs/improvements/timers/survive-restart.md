@@ -38,7 +38,7 @@ Open: whether the device asks, as LVA does, or Home Assistant sends the list on 
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 sequenceDiagram

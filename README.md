@@ -28,7 +28,7 @@ flowchart LR
 
 Everything that does not exist yet is on this branch. Start with the [overview of all improvements](docs/improvements/README.md) or the [suggestions](docs/improvements/suggestions.md).
 
-🟡 in progress · 🔵 filed as issue · 🟣 idea
+🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 <a name="epic-timers"></a>
 
@@ -41,6 +41,7 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 | 🟡 | **[Timers on dashboards](docs/improvements/timers/on-dashboards.md)** | ESPHome and Wyoming timers are in Home Assistant | Also VoIP and the mobile app | [#66](https://github.com/OHF-Voice/backlog-issues/issues/66), [#135](https://github.com/OHF-Voice/backlog-issues/issues/135), [#137](https://github.com/OHF-Voice/backlog-issues/issues/137) |
 | 🔵 | **[Stop the ringing from anywhere](docs/improvements/timers/stop-ringing.md)** | Only the device knows and stops the ringing | ✕ in Home Assistant stops it, and Home Assistant sees when it stopped | [#138](https://github.com/OHF-Voice/backlog-issues/issues/138) |
 | 🟣 | **[Timers survive a restart](docs/improvements/timers/survive-restart.md)** | After a restart Voice PE does not know its timers | Loads them at start and rings again, like LVA | – |
+| 🔵 | **[Say which timer finished](docs/improvements/timers/name-the-timer.md)** | A finished timer only plays a sound | The device says the timer's name | [voice-pe#676](https://github.com/esphome/home-assistant-voice-pe/issues/676) |
 
 <a name="epic-wake-word"></a>
 
@@ -124,6 +125,18 @@ Everything that does not exist yet is on this branch. Start with the [overview o
 |:-:|---|---|---|---|
 | 🔵 | **[A better setup wizard](docs/improvements/setup/setup-wizard.md)** | Wizard lags behind ESPHome | Matches the current experience | [#140](https://github.com/OHF-Voice/backlog-issues/issues/140) |
 | 🟣 | **[Audio settings set themselves](docs/improvements/setup/automatic-audio-settings.md)** | Gain and filters chosen by hand | Setup measures and sets gain, echo cancellation and more | – |
+
+<a name="epic-other"></a>
+
+### 🧰 Other
+
+🎯 *Smaller improvements around voice*
+
+| | Topic | Today | Wanted | Backlog issues |
+|:-:|---|---|---|---|
+| 🟡 | **[Clean up debug recordings](docs/improvements/other/debug-recordings.md)** | Assist debug recordings stay on disk | Old recordings are cleaned up | [#96](https://github.com/OHF-Voice/backlog-issues/issues/96), [core#183621](https://github.com/home-assistant/core/pull/183621) |
+| 🔵 | **[Template function for exposed entities](docs/improvements/other/exposed-entities.md)** | Templates cannot list what is exposed to voice | `exposed_entities` template function (an earlier pull request was closed unmerged) | [#83](https://github.com/OHF-Voice/backlog-issues/issues/83) |
+| 🔵 | **[Name the Open Home Foundation](docs/improvements/other/open-home-naming.md)** | Repositories do not say they belong to the Open Home Foundation | Organization and repositories say so | [#78](https://github.com/OHF-Voice/backlog-issues/issues/78) |
 
 ## Start here
 

@@ -31,7 +31,7 @@ Open: how the satellite tells Sendspin, how rooms are grouped, whether a fallbac
 
 ## 3. Target state
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

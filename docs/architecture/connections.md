@@ -2,9 +2,26 @@
 
 # Applications and their connections
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🟡 | Voice Support takes over more audio work and becomes required | [A leaner pipeline](../improvements/architecture/leaner-pipeline.md) |
+> | 🟡 | Partial transcripts from speech-to-text | [Second check by transcript](../improvements/wake-word/check-by-transcript.md) |
+> | 🔴 | Streaming wake word detection in Home Assistant (openWakeWord); only verification stays | [A leaner pipeline](../improvements/architecture/leaner-pipeline.md) |
+> | 🔵 | Sendspin owns playback and ducking | [Music independent of the satellite](../improvements/architecture/separate-media-player.md) |
+> | 🔵 | Stop a ringing timer over the satellite connection | [Stop the ringing from anywhere](../improvements/timers/stop-ringing.md) |
+> | 🔵 | A separate Voice V2 alpha app | [Voice V2 alpha](../improvements/architecture/voice-v2-alpha.md) |
+> | 🔵 | Voice ID in the voice app | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 The **satellite** is the device in the room. Home Assistant is the hub for most applications; the Voice Incubator app talks to its satellites directly.
 
 ## Map
+
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
@@ -16,15 +33,17 @@ flowchart LR
   end
   HA["Home Assistant"]
   subgraph Apps["Apps next to Home Assistant"]
-    VS["Voice Support"]
+    VS["Voice Support<br/>verification, later audio processing and Voice ID"]
     VI["Voice Incubator"]
-    STT["Whisper / Speech-to-Phrase"]
+    STT["Whisper / Speech-to-Phrase<br/>partial transcripts"]
     TTS["Piper"]
-    WW["openWakeWord"]
+    WW["openWakeWord<br/>streaming detection"]
     SA["Script Agent"]
+    SS["Sendspin<br/>playback and ducking"]
+    V2["Voice V2 alpha app"]
   end
-  PE <-->|ESPHome API| HA
-  LVA <-->|ESPHome API| HA
+  PE <-->|"ESPHome API: stop ringing, timer list"| HA
+  LVA <-->|"ESPHome API: stop ringing"| HA
   LPC <-->|peripheral API v2| LVA
   LPC <-->|ESPHome API| HA
   HA <-->|"websocket /run"| VS
@@ -35,6 +54,18 @@ flowchart LR
   IS <-->|own TCP protocol| VI
   VI <-->|websocket API| HA
   HA <-->|Wyoming| VI
+  PE -.->|voice activity| SS
+  LVA -.->|voice activity| SS
+  V2 -.-> HA
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class LPC,IS,HA,VI,TTS,SA,PE,LVA now
+  class VS,STT wip
+  class SS,V2 filed
+  class WW gone
 ```
 
 The Assist Satellite app is Linux Voice Assistant running on the Home Assistant machine.

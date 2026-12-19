@@ -2,6 +2,20 @@
 
 # ESPHome voice assistant
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🔴 | UDP audio is deprecated (state Streaming) | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+> | 🔴 | Answer audio for `speaker:` is deprecated (state Responding) | [A leaner pipeline](../../improvements/architecture/leaner-pipeline.md) |
+> | 🟡 | Wake words from the device's own playback are ignored | [Better Voice PE audio](../../improvements/audio/voice-pe-audio.md) |
+> | 🔵 | Stop a ringing timer, both directions | [Stop the ringing from anywhere](../../improvements/timers/stop-ringing.md) |
+> | 🟣 | Load timers after connecting | [Timers survive a restart](../../improvements/timers/survive-restart.md) |
+> | 🟣 | Answer audio over the open connection (state Responding) | [Stream the answer](../../improvements/transport/stream-the-answer.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Components that turn an ESP32 device into an Assist satellite.
 
 | | |
@@ -28,6 +42,8 @@ Only **one** API client can subscribe to the voice assistant; a second one is re
 
 ## State machine
 
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
 ```mermaid
 stateDiagram-v2
   [*] --> Idle
@@ -42,6 +58,13 @@ stateDiagram-v2
   ResponseFinished --> Idle
   ResponseFinished --> StartMicrophone: follow-up question
   Streaming --> Idle: stop, error or rejected
+  classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
+  classDef wip fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111827
+  classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
+  classDef idea fill:#e9d5ff,stroke:#7e22ce,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  classDef gone fill:#fecaca,stroke:#b91c1c,stroke-width:2px,stroke-dasharray:5 3,color:#111827
+  class Streaming wip
+  class Responding idea
 ```
 
 State names are simplified.

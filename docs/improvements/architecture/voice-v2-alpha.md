@@ -6,7 +6,7 @@
 |---|---|
 | Reworks happen in the existing parts | A separate app to try them |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

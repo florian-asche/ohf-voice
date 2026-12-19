@@ -6,7 +6,7 @@
 |---|---|
 | Activity shows what happened | Activity also shows who asked for it |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

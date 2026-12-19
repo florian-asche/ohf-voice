@@ -2,6 +2,15 @@
 
 # Voice Incubator app
 
+> **What changes here**
+>
+> | | Change | Topic |
+> |:-:|---|---|
+> | 🔵 | A separate Voice V2 alpha app; the incubator is an experimental app of this kind | [Voice V2 alpha](../../improvements/architecture/voice-v2-alpha.md) |
+>
+> ⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
+
+
 Experimental app that recognizes and answers voice commands itself. Not supported. Predecessor: *Voice Labs*.
 
 | | |

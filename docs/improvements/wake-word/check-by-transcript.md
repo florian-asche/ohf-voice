@@ -12,7 +12,7 @@
 
 **Proposed:** speech-to-text sends partial text while the user speaks, and the wake phrase in it confirms the detection.
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR

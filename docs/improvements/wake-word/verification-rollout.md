@@ -6,7 +6,7 @@
 |---|---|
 | Voice Support as a preview feature | Tested with Voice PE firmware and rolled out |
 
-⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea
+⬜ exists today · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 
 ```mermaid
 flowchart LR
