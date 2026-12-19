@@ -170,3 +170,7 @@ sequenceDiagram
 Timers are kept in memory only and are not loaded from Home Assistant at start, so after a restart the device does not show running timers. It still rings if it is connected when Home Assistant sends `finished`. Events sent while it is disconnected are not repeated: a timer that ends then does not ring.
 
 All of this is read from the firmware code, not tested on a device.
+
+## Status
+
+How far this page is documented and checked: deep dive [#52](https://github.com/florian-asche/ohf-voice/issues/52).

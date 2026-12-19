@@ -53,3 +53,7 @@ sequenceDiagram
 - Built for the Voice PE; ESP32-S3-BOX-3 is planned, Linux is possible by protocol but does not exist yet.
 
 Specification: [PROTOCOL.md](https://github.com/OHF-Voice/firmware-voice-incubator/blob/main/PROTOCOL.md).
+
+## Status
+
+How far this page is documented and checked: deep dive [#64](https://github.com/florian-asche/ohf-voice/issues/64), device protocol [#100](https://github.com/florian-asche/ohf-voice/issues/100).

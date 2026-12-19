@@ -61,3 +61,7 @@ The name "Whisper" is broader than the model: with `auto` the backend depends on
 - By default the whole audio is transcribed after it ends; Home Assistant finds the end of the command. With server-side endpointing the server does.
 - **Name biasing** and `initial_prompt` work only for Whisper backends and some others, not for every model in the table.
 - With faster-whisper, segments with low probability can be dropped to avoid invented sentences from noise.
+
+## Status
+
+How far this page is documented and checked: deep dive [#70](https://github.com/florian-asche/ohf-voice/issues/70).

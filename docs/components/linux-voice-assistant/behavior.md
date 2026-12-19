@@ -130,3 +130,7 @@ Both connections are independent: LPC works without LVA, and what cannot be deli
 - Device types: ReSpeaker 2mic and 4mic HATs, ReSpeaker USB Mic Array, Jabra Speak 410, Satellite1 HAT.
 - With the child lock on, nothing is sent to LVA; presses are still reported to Home Assistant.
 - Upstream notes that the drivers were largely not yet tried on hardware.
+
+## Status
+
+How far this page is documented and checked: deep dive [#49](https://github.com/florian-asche/ohf-voice/issues/49), Peripheral API [#94](https://github.com/florian-asche/ohf-voice/issues/94).

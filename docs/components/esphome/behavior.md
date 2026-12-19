@@ -81,3 +81,7 @@ State names are simplified.
 - **Conversation id:** kept for follow-ups and reset after a timeout.
 - **Timers:** the component keeps the list sent by Home Assistant and ticks it locally.
 - **Triggers** for YAML include `on_listening`, `on_stt_vad_start`/`_end`, `on_intent_progress`, `on_tts_start`, `on_end`, `on_error`, `on_wake_word_rejected`, `on_timer_*`.
+
+## Status
+
+How far this page is documented and checked: deep dive [#43](https://github.com/florian-asche/ohf-voice/issues/43).

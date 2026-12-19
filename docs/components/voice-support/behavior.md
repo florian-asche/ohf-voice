@@ -74,3 +74,7 @@ flowchart LR
 - Also available as standalone container.
 
 Measurements and details: [upstream README](https://github.com/OHF-Voice/app-voice-support/blob/main/voice_support/README.md).
+
+## Status
+
+How far this page is documented and checked: deep dive [#55](https://github.com/florian-asche/ohf-voice/issues/55), protocol [#97](https://github.com/florian-asche/ohf-voice/issues/97).

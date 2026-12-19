@@ -33,3 +33,7 @@ flowchart LR
 - Voices per language, downloaded on demand.
 - Experimental backend `omnivoice`: more languages and voice cloning, much slower; downloaded when selected.
 - The Voice Incubator brings its own Piper.
+
+## Status
+
+How far this page is documented and checked: deep dive [#73](https://github.com/florian-asche/ohf-voice/issues/73).

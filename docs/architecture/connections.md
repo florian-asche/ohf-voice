@@ -120,3 +120,7 @@ Port 6055 appears twice with different meanings: LVA's peripheral API and the in
 - [Voice Incubator PROTOCOL.md](https://github.com/OHF-Voice/firmware-voice-incubator/blob/main/PROTOCOL.md) (its introduction says protocol 2, its `HELLO` table and `CONFIG` section say 3)
 - [LVA peripheral API](https://github.com/OHF-Voice/linux-voice-assistant/tree/main/docs/peripheral_api)
 - [Wyoming](../components/wyoming/behavior.md)
+
+## Status
+
+How far this page is documented and checked: architecture [#103](https://github.com/florian-asche/ohf-voice/issues/103), ESPHome voice API [#91](https://github.com/florian-asche/ohf-voice/issues/91), hardware check [#107](https://github.com/florian-asche/ohf-voice/issues/107), media playback [#109](https://github.com/florian-asche/ohf-voice/issues/109).

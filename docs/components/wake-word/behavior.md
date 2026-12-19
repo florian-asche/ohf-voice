@@ -55,3 +55,7 @@ flowchart LR
 - **microWakeWord:** 40 spectrogram features per 10 ms; detection when the average over a sliding window reaches the cutoff. Models are trained from synthetic samples.
 - **openWakeWord app:** `threshold` (higher: fewer activations) and `trigger_level` (activations needed); own models in `/share/openwakeword`.
 - Voice Support knows only microWakeWord phrases; an active openWakeWord turns verification off.
+
+## Status
+
+How far this page is documented and checked: deep dive [#67](https://github.com/florian-asche/ohf-voice/issues/67).

@@ -22,3 +22,7 @@ Earlier Linux satellite; the repository is archived.
 
 - Linux program that exposed microphone and speaker to Home Assistant over Wyoming, with optional local wake word.
 - Its successor on Linux is [LVA](../linux-voice-assistant/behavior.md), which uses the ESPHome protocol.
+
+## Status
+
+How far this page is documented and checked: deep dive [#88](https://github.com/florian-asche/ohf-voice/issues/88).
