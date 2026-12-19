@@ -12,7 +12,7 @@
 > | 🟡 | Longer conversations (flow 5) | [Follow-up conversations](../improvements/conversation/follow-ups.md) |
 > | 🟢 | Audio straight to the conversation agent (flow 2) | [Audio in and out for conversation agents](../improvements/conversation/audio-in-audio-out.md) |
 > | 🔵 | Stop a ringing timer from Home Assistant (flow 7) | [Stop the ringing from anywhere](../improvements/timers/stop-ringing.md) |
-> | 🔵 | Sendspin ducks the room (flows 2 and 6) | [Music independent of the satellite](../improvements/architecture/separate-media-player.md) |
+> | 🔵 | Sendspin ducks the room (flows 2 and 6) | [Media player independent from voice](../improvements/architecture/separate-media-player.md) |
 > | 🔵 | Recognize the speaker (flow 2) | [Set up your voice](../improvements/voice-id/set-up-your-voice.md) |
 > | 🔵 | Ask for missing details (flow 2) | [Ask for missing details](../improvements/conversation/missing-details.md) |
 > | 🟣 | Voice app handles announcements and timers (flows 6 and 7) | [Timers and announcements move into the voice app](../improvements/timers/timers-in-the-voice-app.md) |

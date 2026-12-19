@@ -21,6 +21,7 @@
 > | 🔵 | Better setup wizard | [A better setup wizard](../../improvements/setup/setup-wizard.md) |
 > | 🟣 | Timers and announcements leave Core for the voice app | [Timers and announcements move into the voice app](../../improvements/timers/timers-in-the-voice-app.md) |
 > | 🟣 | Commands like "stop" handled by context | [Commands depend on the context](../../improvements/conversation/stop-by-context.md) |
+> | 🔵 | Could include the fallback Sendspin server as a library | [Media player independent from voice](../../improvements/architecture/separate-media-player.md) |
 >
 > ⬜ exists today · 🟢 done · 🟡 in progress · 🔵 filed as issue · 🟣 idea · 🔴 goes away
 

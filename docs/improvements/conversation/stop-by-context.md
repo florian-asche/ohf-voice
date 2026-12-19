@@ -40,7 +40,7 @@ Second case from the [same comment](https://github.com/OHF-Voice/intents/pull/42
 
 The first proposal moved "stop" to `HassNevermind` only. Reviewers objected that it replaces existing behavior.
 
-Related: [Music independent of the satellite](../architecture/separate-media-player.md) (who knows what is playing). [backlog#133](https://github.com/OHF-Voice/backlog-issues/issues/133) is a different topic: it moves sentence triggers to the conversation agent.
+Related: [Media player independent from voice](../architecture/separate-media-player.md) (who knows what is playing). [backlog#133](https://github.com/OHF-Voice/backlog-issues/issues/133) is a different topic: it moves sentence triggers to the conversation agent.
 
 ## 3. Target state
 

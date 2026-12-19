@@ -163,7 +163,7 @@
 > | | Topic | Today | Wanted | Backlog issues |
 > |:-:|---|---|---|---|
 > | 🟡 | **[A leaner pipeline](docs/improvements/architecture/leaner-pipeline.md)** | Home Assistant processes audio itself | Audio work moves into the voice app | [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) |
-> | 🔵 | **[Music independent of the satellite](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the whole room | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
+> | 🔵 | **[Media player independent from voice](docs/improvements/architecture/separate-media-player.md)** | Each satellite plays and ducks on its own | Sendspin plays and ducks the room and the whole home | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) |
 > | 🔵 | **[Voice V2 alpha](docs/improvements/architecture/voice-v2-alpha.md)** | Reworks happen in the existing parts | A separate app to try them | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 > | 🔵 | **[New ESPHome voice component](docs/improvements/architecture/new-esphome-voice-component.md)** | One turn at a time, wait for the beep | Audio streams both ways, then leaves Labs | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) |
 > | 🟡 | **[Standalone Compose project as the default](docs/improvements/architecture/standalone-compose.md)** | Compose builds from source | Ready-to-use project with the published image | [local-audio-addon#69](https://github.com/music-assistant/local-audio-addon/pull/69) |
@@ -174,7 +174,7 @@
 > | Issue | Improvement | Idea by | Affects | Opened | Status |
 > |---|---|---|---|---|---|
 > | [#84](https://github.com/OHF-Voice/backlog-issues/issues/84) | Voice V2 alpha: separate app for reworks | laupalombi | [Incubator](docs/components/voice-incubator/behavior.md), [Voice PE](docs/components/voice-pe/behavior.md) | 2026-05-14 | Open |
-> | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) | Separate the media player from the satellite | florian-asche | [LVA](docs/components/linux-voice-assistant/behavior.md), [ESPHome](docs/components/esphome/behavior.md), [Voice PE](docs/components/voice-pe/behavior.md) | 2026-11-19 | Proposal |
+> | [#132](https://github.com/OHF-Voice/backlog-issues/issues/132) | Develop the media player independently from voice | florian-asche | [LVA](docs/components/linux-voice-assistant/behavior.md), [ESPHome](docs/components/esphome/behavior.md), [Voice PE](docs/components/voice-pe/behavior.md) | 2026-11-19 | Proposal |
 > | [#144](https://github.com/OHF-Voice/backlog-issues/issues/144) | Deprecate and transform parts of voice pipelines | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md), [ESPHome](docs/components/esphome/behavior.md), [Wyoming](docs/components/wyoming/behavior.md), [Voice Support](docs/components/voice-support/behavior.md) | 2026-12-10 | PRs open ([core#197777](https://github.com/home-assistant/core/pull/197777), [core#197779](https://github.com/home-assistant/core/pull/197779), [core#197780](https://github.com/home-assistant/core/pull/197780), [core#197781](https://github.com/home-assistant/core/pull/197781)) |
 >
 > </details>
