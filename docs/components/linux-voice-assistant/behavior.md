@@ -65,7 +65,7 @@ Runs LVA on a Home Assistant OS machine with a USB microphone and speaker.
 |---|---|
 | Home Assistant | ESPHome API, port 6053, Supervisor discovery |
 | Peripherals | websocket, port 6055, on **all addresses** by default, without authentication |
-| Local Audio (Sendspin) app | control socket under `/run/sendspin-cli` |
+| [Local Audio (Sendspin) app](../local-audio/behavior.md) | control socket `control.sock`; the app reads it through the config folders of other apps |
 
 ### Behavior
 
