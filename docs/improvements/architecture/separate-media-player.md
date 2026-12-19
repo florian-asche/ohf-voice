@@ -30,7 +30,8 @@ The idea and the implementation in the Voice Incubator, streaming speech and mus
 | Voice | Has its own player, independent from Sendspin, with the same controls and behavior |
 | Ducking | Sendspin ducks and unducks per device, per room and for the whole home. Example: an alarm rings and an announcement comes in; the alarm is ducked during the announcement and unducked afterwards |
 | Volume | Controlled consistently across both players |
-| Integration | Voice reports voice activity and keeps a connection to playback |
+| Integration | The voice app reports voice activity to Home Assistant, which ducks and unducks through the server the media players are connected to (Music Assistant or fallback) |
+| Local ducking | On its own device, the voice player ducks the media player right away on the wake word |
 
 ### With and without Music Assistant
 
@@ -45,19 +46,23 @@ One protocol for both cases. The media player looks for a Music Assistant server
 
 ```mermaid
 flowchart LR
-  MA["Music Assistant"]:::now -->|Sendspin| P1["Media player"]:::filed
-  FB["Fallback Sendspin server<br/>(library)"]:::filed -.->|"Sendspin, without MA"| P1
-  V["Voice app"]:::now -->|speech| P2["Voice player"]:::filed
-  V -->|voice activity| C["Ducking and volume:<br/>device, room, home"]:::filed
-  C --> P1
-  C --> P2
+  MA["Music Assistant"]:::now -->|"either"| P1["Media player"]:::filed
+  FB["Fallback Sendspin server<br/>(library)"]:::filed -->|"or"| P1
+  P2["Voice player"]:::filed <--> V["Voice app"]:::now
+  P2 -->|"local ducking,<br/>same device"| P1
+  V -->|voice activity| HA["Home Assistant:<br/>rooms and home"]:::now
+  HA -->|"duck / unduck"| MA
+  HA -->|"duck / unduck"| FB
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
 ```
 
+Ducking across rooms goes through Home Assistant: it knows areas and floors, and the way stays the same with and without Music Assistant.
+
 ## Open questions
 
-- How are devices grouped into rooms and homes?
+- Are the areas and floors of Home Assistant enough to group devices into rooms and homes?
+- Which ducking interface do Music Assistant and the fallback server offer to Home Assistant? Not checked what Music Assistant has today.
 - What does the fallback Sendspin server need to support? To play anything without Music Assistant, it has to stream the audio itself, not only control the player.
 
 ## Discussion
