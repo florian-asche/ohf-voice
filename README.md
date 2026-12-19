@@ -79,6 +79,7 @@
 > | 🟡 | **[Second check by transcript](docs/improvements/wake-word/check-by-transcript.md)** | One transcript at the end | Partial text confirms the wake word while you speak | [#113](https://github.com/OHF-Voice/backlog-issues/issues/113), [#115](https://github.com/OHF-Voice/backlog-issues/issues/115), [#116](https://github.com/OHF-Voice/backlog-issues/issues/116), [#117](https://github.com/OHF-Voice/backlog-issues/issues/117) |
 > | 🟡 | **[Wake word verification for everyone](docs/improvements/wake-word/verification-rollout.md)** | Voice Support as a preview feature | Tested with Voice PE firmware and rolled out | [#124](https://github.com/OHF-Voice/backlog-issues/issues/124), [#125](https://github.com/OHF-Voice/backlog-issues/issues/125) |
 > | 🔵 | **[Your own wake word](docs/improvements/wake-word/own-wake-word.md)** | A fixed set of words | Custom words, verification, streaming detection | [#87](https://github.com/OHF-Voice/backlog-issues/issues/87) |
+> | 🟣 | **[The nearest satellite answers](docs/improvements/wake-word/satellite-selection.md)** | The first satellite answers, except with a voice app | The satellite that heard you best answers | not filed |
 >
 > <details>
 > <summary>All 7 backlog issues of this epic: who, what it affects, state</summary>
