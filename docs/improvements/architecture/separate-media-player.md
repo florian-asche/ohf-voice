@@ -8,14 +8,14 @@
 
 ## 1. Current state
 
-The satellite exposes the media player and owns playback, ducking and pausing. Music playback is a topic of its own, though: today it is almost entirely about Sendspin, and voice only needs to interact with it. Sendspin runs beside the satellite: LVA needs a control socket to duck it. A room or home with several devices has no common control for ducking or volume.
+The satellite exposes the media player and owns playback, ducking and pausing. Music playback is a topic of its own, though: today it is almost entirely about Sendspin, and voice only needs to interact with it. In the overall architecture, two concerns are coupled: every kind of satellite has to handle music playback itself, and a room or home with several devices has no common control for ducking or volume.
 
 ```mermaid
 flowchart LR
   W[Wake word] --> S1["Satellite"]
   S1 --> M1["Own media player, ducking"]
-  S1 -. control socket .-> SS["Sendspin app"]
-  OTHER["Other player in the same room"]
+  MA["Music Assistant"] -->|Sendspin| M1
+  OTHER["Other players in the room and home:<br/>no common control"]
 ```
 
 The [Voice Incubator](../../components/voice-incubator/behavior.md) already streams (read from the code of firmware `4769443`, not tested): the app streams voice responses to the satellite, Music Assistant streams music to it via Sendspin, and the [firmware](../../components/voice-incubator-firmware/behavior.md) ducks the music on the device. Home Assistant TTS is still fetched by URL, some device sounds are local files.
@@ -54,8 +54,6 @@ flowchart LR
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
   classDef filed fill:#bfdbfe,stroke:#1d4ed8,stroke-width:2px,color:#111827
 ```
-
-A step already there: the [Local Audio app](../../components/local-audio/behavior.md) shares its control socket, so a voice satellite on the same host can duck and control the player.
 
 ## Open questions
 
