@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/sources.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Sources
 
 Read on 2026-12-18, default branch of each repository.

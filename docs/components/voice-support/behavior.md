@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/voice-support/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Voice Support app
 
 A second opinion on what satellites hear: was it the wake word, and where does the command begin and end.

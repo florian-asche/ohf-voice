@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/script-agent/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Script Agent
 
 Local conversation agent that runs your scripts, powered by an LLM.

@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/intents/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Intents and HassIL
 
 Sentences and matcher of the built-in conversation agent.

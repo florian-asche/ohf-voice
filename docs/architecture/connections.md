@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/architecture/connections.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Applications and their connections
 
 The **satellite** is the device in the room. Home Assistant is the hub for most applications; the Voice Incubator app talks to its satellites directly.

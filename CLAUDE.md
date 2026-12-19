@@ -7,6 +7,9 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - Changes reach each of them by pull request. When `main` changes, merge it into `proposals`.
 - `main` shows no epics, topics or goals, only the links to the other branches.
 
+## Branch switch
+- Every page that exists on both branches has a switch at the top right. Set it with `python3 scripts/branch-switch.py main` (or `proposals`, according to the branch being changed): after adding a page, and after merging `main` into `proposals`.
+
 ## Improvement topics
 - Every topic has a diagram: what exists today neutral, new parts colored by state (🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
 - Every topic is its own file: `docs/improvements/<epic>/<topic>.md` (state, today, wanted, details).

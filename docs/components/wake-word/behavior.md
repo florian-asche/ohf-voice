@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/wake-word/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Wake word engines
 
 microWakeWord (small, on devices) and openWakeWord (on a server).

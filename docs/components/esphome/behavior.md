@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/esphome/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # ESPHome voice assistant
 
 Components that turn an ESP32 device into an Assist satellite.

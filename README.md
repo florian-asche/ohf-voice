@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/README.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # ohf-voice: target state
 
 > 💡 **[Suggestions by florian-asche](docs/improvements/florian-asche.md):** my own ideas and filed issues on one page.

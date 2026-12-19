@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/whisper/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Whisper
 
 General speech-to-text.

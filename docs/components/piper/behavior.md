@@ -1,3 +1,5 @@
+<p align="right">🔀 <a href="https://github.com/florian-asche/ohf-voice/blob/main/docs/components/piper/behavior.md">📍 Today (main)</a> · <b>🎯 Target (proposals)</b></p>
+
 # Piper
 
 Local text-to-speech.
