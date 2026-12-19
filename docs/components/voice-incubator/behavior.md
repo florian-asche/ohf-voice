@@ -57,6 +57,7 @@ flowchart TD
 - **Commands:** made by the user or from a library; for the whole home or one area; optionally with a confirmation.
 - **Areas:** an area's own command wins over the whole home's.
 - **People:** enrolled voices make "my list" or "remind me" personal.
+- **Music** on Music Assistant players: search and play, pause, skip, volume, move to another room. The app controls the players, it does not stream the music.
 - **Timers and alarms** per area, also reminders, announcements, intercom (audio relayed between two satellites).
 - **Night mode and do not disturb** per area.
 - **Sessions:** every call with each step and its duration.

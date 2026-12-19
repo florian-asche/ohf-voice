@@ -37,6 +37,7 @@ flowchart LR
 
 - The XMOS chip has its own firmware (1.3.1), which the ESP32 updates.
 - The media player mixes music and announcements; music is lowered by 20 dB during interactions.
+- Announcements and the timer sound share one announcement pipeline; only the music pipeline (URL and Sendspin) is ducked.
 
 ## Wake words
 

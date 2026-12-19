@@ -27,6 +27,8 @@ sequenceDiagram
   I-->>Au: matched answer
 ```
 
+It looks up the satellite's player in Music Assistant (its Sendspin client); Music Assistant creates that player.
+
 It also offers the app streaming commands for conversation agent answers and TTS on a media player.
 
 ## What it creates
@@ -36,7 +38,6 @@ It also offers the app streaming commands for conversation agent answers and TTS
 - Per area three switches: **Timer ringing**, **Do not disturb**, **Night mode**.
 - Triggers such as `voice_incubator.timer_finished`.
 - The action `voice_incubator.ask_question`.
-- The satellite's Music Assistant player, through its Sendspin client.
 
 ## Behavior
 
