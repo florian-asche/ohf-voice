@@ -19,4 +19,4 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 - Link the `proposals` URL of the section, and only once the page is pushed there. The page links the issue in return.
 
 ## Planning
-- Improvements are ordered as epic → issue → sub-issue. Start with the top-level (epic) view in [docs/improvements/README.md](https://github.com/florian-asche/ohf-voice/blob/proposals/docs/improvements/README.md); break an epic down only when asked.
+- Improvements are ordered as epic → issue → sub-issue. Start with the top-level (epic) view in ["Where it should go" in the README](https://github.com/florian-asche/ohf-voice/blob/proposals/README.md#-where-it-should-go); break an epic down only when asked.
