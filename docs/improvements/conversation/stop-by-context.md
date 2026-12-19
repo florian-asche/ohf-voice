@@ -19,10 +19,17 @@ flowchart LR
 
 Context-dependent sentences: the same short command can mean different things depending on the situation. The maintainer supports this general approach as described in a [comment by hecktech27](https://github.com/OHF-Voice/intents/pull/4289#issuecomment-6402911218). "stop" is the first case.
 
+The rule, in the maintainer's words:
+
+- Music is playing in the **area** that was spoken in: certain commands are active and preferred.
+- No music is playing there: they are not.
+
+What plays in other areas does not count. Which commands belong to the music set is open.
+
 | Priority | Condition | "stop" is handled as |
 |:-:|---|---|
-| 1 | A media player is playing | `HassMediaPause`, as today |
-| 2 | Nothing is playing | `HassNevermind`, the request is cancelled |
+| 1 | A media player in the same area is playing | `HassMediaPause`, as today |
+| 2 | Nothing is playing in that area | `HassNevermind`, the request is cancelled |
 
 Nobody loses the current behavior. Explicit phrases such as "Musik stoppen" or "Pause" stay as they are.
 
@@ -42,7 +49,7 @@ Related: [Music independent of the satellite](../architecture/separate-media-pla
 ```mermaid
 flowchart LR
   S["Spoken: stop"]:::now --> I["Intent matching"]:::now
-  I --> Q{"Is media playing?"}:::idea
+  I --> Q{"Is media playing in this area?"}:::idea
   Q -->|yes| P["HassMediaPause"]:::now
   Q -->|no| N["HassNevermind"]:::idea
   classDef now fill:#f3f4f6,stroke:#6b7280,color:#111827
