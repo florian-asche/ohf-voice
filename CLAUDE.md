@@ -13,7 +13,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Marking changes
 - Every page under `docs/architecture/` and `docs/components/` on `proposals` starts with "What changes here" (or "nothing planned"), and its diagrams color what changes (🟡 in progress, 🔵 filed, 🟣 idea, 🔴 goes away).
 - A new or changed topic is also marked on the pages it affects. After merging `main`, keep the colored diagrams and carry over the changes from `main`.
-- Every open improvement issue belongs to a topic.
+- Every open improvement issue within the scope (see "Scope") belongs to a topic.
 
 ## Improvement topics
 - Every topic has a diagram: what exists today neutral, new parts colored by state (🟡 in progress, 🔵 filed, 🟣 idea), with the legend above it.
@@ -38,3 +38,7 @@ Documentation repository, see [behavior.md](behavior.md). Everything on GitHub i
 ## Model
 
 - The maintainer runs the work in this repository with Claude Sonnet 5.5 at medium effort.
+
+## Scope
+
+- Only architecture topics are documented: changes to how an application is built or how it works. Organizational matters (naming, branding, repository texts) are left out, also when they are open backlog issues.

@@ -258,14 +258,12 @@
 > |:-:|---|---|---|---|
 > | 🟡 | **[Clean up debug recordings](docs/improvements/other/debug-recordings.md)** | Assist debug recordings stay on disk | Old recordings are cleaned up | [#96](https://github.com/OHF-Voice/backlog-issues/issues/96), [core#183621](https://github.com/home-assistant/core/pull/183621) |
 > | 🔵 | **[Template function for exposed entities](docs/improvements/other/exposed-entities.md)** | Templates cannot list what is exposed to voice | `exposed_entities` template function (an earlier pull request was closed unmerged) | [#83](https://github.com/OHF-Voice/backlog-issues/issues/83) |
-> | 🔵 | **[Name the Open Home Foundation](docs/improvements/other/open-home-naming.md)** | Repositories do not say they belong to the Open Home Foundation | Organization and repositories say so | [#78](https://github.com/OHF-Voice/backlog-issues/issues/78) |
 >
 > <details>
-> <summary>All 3 backlog issues of this epic: who, what it affects, state</summary>
+> <summary>All 2 backlog issues of this epic: who, what it affects, state</summary>
 >
 > | Issue | Improvement | Idea by | Affects | Opened | Status |
 > |---|---|---|---|---|---|
-> | [#78](https://github.com/OHF-Voice/backlog-issues/issues/78) | Name the Open Home Foundation in OHF-Voice repositories | Hedda | – | 2026-01-19 | Open |
 > | [#83](https://github.com/OHF-Voice/backlog-issues/issues/83) | Template function `exposed_entities` | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md) | 2026-05-12 | Open; [core#170456](https://github.com/home-assistant/core/pull/170456) closed unmerged |
 > | [#96](https://github.com/OHF-Voice/backlog-issues/issues/96) | Clean up Assist debug recordings | synesthesiam | [Home Assistant](docs/components/home-assistant/behavior.md) | 2026-09-29 | PR open ([core#183621](https://github.com/home-assistant/core/pull/183621)) |
 >
